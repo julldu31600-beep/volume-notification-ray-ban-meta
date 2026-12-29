@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Haut-parleur et barres de volume, en orange sur fond sombre. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Haut-parleur -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M24,44 L38,44 L56,30 L56,78 L38,64 L24,64 Z" />
+    <!-- Barres de volume croissantes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,62 L70,62 L70,46 L64,46 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,62 L80,62 L80,38 L74,38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,62 L90,62 L90,30 L84,30 Z" />
+</vector>

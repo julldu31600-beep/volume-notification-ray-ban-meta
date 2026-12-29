@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="fr.julien.volumes"
+    android:versionCode="3"
+    android:versionName="1.2">
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+
+    <!-- Régler les volumes système ne demande aucune permission.
+         BLUETOOTH_CONNECT sert uniquement à afficher le nom de l'appareil
+         Bluetooth connecté (les lunettes) ; refusée, l'app marche pareil. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- RECEIVE_SMS (v1.2) : sert uniquement à baisser le volume dès
+         l'arrivée d'un SMS, avant la notification et donc avant la
+         lecture dans les lunettes. Le contenu du SMS n'est jamais lu,
+         ni stocké, ni affiché. Demandée dans l'app, avec explication. -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/AppTheme"
+        android:allowBackup="true"
+        android:supportsRtl="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Baisse automatique à l'arrivée d'un message : écoute les
+             notifications SMS/WhatsApp/Messenger. L'accès est accordé
+             par Julien dans les réglages Android ; seul le nombre de
+             caractères est lu, jamais le contenu stocké ou affiché. -->
+        <service
+            android:name=".MessageListenerService"
+            android:label="Volumes — baisse messages"
+            android:exported="true"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- Déclencheur précoce SMS : ce broadcast arrive avant la
+             notification, donc avant la lecture Meta. Priorité haute
+             pour passer tôt ; le contenu du SMS n'est pas lu. -->
+        <receiver
+            android:name=".SmsReceiver"
+            android:exported="true">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Alarme de restauration du volume (filet de sécurité). -->
+        <receiver
+            android:name=".RestoreReceiver"
+            android:exported="false" />
+    </application>
+</manifest>
