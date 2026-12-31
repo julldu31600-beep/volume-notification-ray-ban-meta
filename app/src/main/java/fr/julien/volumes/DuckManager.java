@@ -38,6 +38,19 @@ final class DuckManager {
 
     private DuckManager() {}
 
+    /** Libellé de source dans la langue affichée (le code reçu, lui,
+     *  ne change pas : "broadcast SMS", "notification", "simulation"). */
+    private static String sourceLabel(Context context, String source) {
+        Context localized = Lang.wrap(context);
+        if ("broadcast SMS".equals(source)) {
+            return localized.getString(R.string.source_sms_broadcast);
+        }
+        if ("simulation".equals(source)) {
+            return localized.getString(R.string.source_simulation);
+        }
+        return localized.getString(R.string.source_notification);
+    }
+
     static boolean bluetoothConnected(Context context) {
         AudioManager audio = (AudioManager) context.getSystemService(Context.AUDIO_SERVICE);
         if (audio == null) return false;
@@ -72,9 +85,10 @@ final class DuckManager {
             long callbackTime = System.currentTimeMillis();
             if (Prefs.onlyBluetooth(context) && !bluetoothConnected(context)) {
                 if (!simulated) {
-                    Prefs.journal(context, appLabel + " (" + source + ") événement à "
-                            + Prefs.time(eventTimeMillis)
-                            + " : baisse ignorée, aucun Bluetooth connecté");
+                    Prefs.journal(context, Lang.wrap(context).getString(
+                            R.string.journal_no_bluetooth,
+                            appLabel, sourceLabel(context, source),
+                            Prefs.time(context, eventTimeMillis)));
                 }
                 return null;
             }
@@ -96,9 +110,8 @@ final class DuckManager {
                     // Julien a touché au volume pendant la baisse : son niveau
                     // actuel devient la nouvelle référence à restaurer.
                     original = current;
-                    Prefs.journal(context, appLabel
-                            + " : volume modifié à la main, nouveau niveau gardé "
-                            + "comme référence");
+                    Prefs.journal(context, Lang.wrap(context).getString(
+                            R.string.journal_manual_new_reference, appLabel));
                 } else {
                     original = prefs.getInt(Prefs.DUCK_ORIGINAL, current);
                 }
@@ -112,8 +125,8 @@ final class DuckManager {
             try {
                 audio.setStreamVolume(AudioManager.STREAM_MUSIC, applied, 0);
             } catch (SecurityException e) {
-                Prefs.journal(context, appLabel
-                        + " : le téléphone a refusé la baisse");
+                Prefs.journal(context, Lang.wrap(context).getString(
+                        R.string.journal_refused_duck, appLabel));
                 return null;
             }
 
@@ -132,19 +145,20 @@ final class DuckManager {
 
             int remaining = (int) Math.max(1, Math.round((deadline - now) / 1000f));
             long appliedTime = System.currentTimeMillis();
-            Prefs.journal(context, appLabel + " (" + source + ")"
-                    + (simulated ? " (simulation)" : "")
-                    + " événement à " + Prefs.time(eventTimeMillis)
-                    + ", reçu par Volumes à " + Prefs.time(callbackTime)
-                    + ", baisse appliquée à " + Prefs.time(appliedTime)
-                    + " (écart événement→baisse "
-                    + Math.max(0, appliedTime - eventTimeMillis) + " ms)"
-                    + (wasActive ? ", prolongation" : "")
-                    + " : " + Prefs.targetPercent(context)
-                    + " % pendant " + remaining + " s, restauration prévue à "
-                    + Prefs.time(deadline));
-            return "Volume baissé à " + Prefs.targetPercent(context)
-                    + " % pendant " + remaining + " s";
+            Context localized = Lang.wrap(context);
+            Prefs.journal(context, localized.getString(
+                    R.string.journal_duck,
+                    appLabel, sourceLabel(context, source),
+                    simulated ? localized.getString(R.string.simulation_suffix) : "",
+                    Prefs.time(context, eventTimeMillis),
+                    Prefs.time(context, callbackTime),
+                    Prefs.time(context, appliedTime),
+                    Math.max(0, appliedTime - eventTimeMillis),
+                    wasActive ? localized.getString(R.string.extension_suffix) : "",
+                    Prefs.targetPercent(context), remaining,
+                    Prefs.time(context, deadline)));
+            return localized.getString(R.string.duck_toast,
+                    Prefs.targetPercent(context), remaining);
         }
     }
 
@@ -176,18 +190,19 @@ final class DuckManager {
             if (current != applied) {
                 // Julien a réglé le volume lui-même pendant la baisse :
                 // on n'écrase pas son choix.
-                Prefs.journal(context,
-                        "Volume modifié à la main pendant la baisse : "
-                                + "restauration abandonnée, ton niveau est gardé");
+                Prefs.journal(context, Lang.wrap(context).getString(
+                        R.string.journal_manual_restore_abandoned));
                 return;
             }
             try {
                 audio.setStreamVolume(AudioManager.STREAM_MUSIC, original, 0);
-                Prefs.journal(context, "Volume restauré à "
-                        + Prefs.time(System.currentTimeMillis())
-                        + " (prévu à " + Prefs.time(deadline) + ")");
+                Prefs.journal(context, Lang.wrap(context).getString(
+                        R.string.journal_restored,
+                        Prefs.time(context, System.currentTimeMillis()),
+                        Prefs.time(context, deadline)));
             } catch (SecurityException e) {
-                Prefs.journal(context, "Le téléphone a refusé la restauration");
+                Prefs.journal(context, Lang.wrap(context).getString(
+                        R.string.journal_refused_restore));
             }
         }
     }

@@ -1,4 +1,84 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Default language: English. French lives in values-fr.
+     In automatic mode Android picks French on a French phone and
+     English everywhere else; the in-app selector can force either. -->
 <resources>
     <string name="app_name">Volumes</string>
+
+    <string name="intro">Each slider controls a different phone sound. Lower notifications without touching music or YouTube.</string>
+
+    <string name="language_title">Language</string>
+    <string name="language_auto">Automatic (phone language)</string>
+    <string name="language_french">Français</string>
+    <string name="language_english">English</string>
+
+    <string name="stream_notifications">Notifications</string>
+    <string name="stream_notifications_desc">Messages, e-mails, app alerts</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Music, YouTube, videos, games</string>
+    <string name="stream_ringtone">Ringtone</string>
+    <string name="stream_ringtone_desc">Incoming calls</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Alarms and timers</string>
+    <string name="stream_calls">Calls</string>
+    <string name="stream_calls_desc">Voice during a phone call</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Refresh</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Phone in silent mode: notifications and ringtone will make no sound, whatever the slider says.</string>
+    <string name="mode_vibrate">Phone in vibrate mode: notifications and ringtone vibrate without ringing.</string>
+    <string name="mode_normal">Phone in sound mode.</string>
+
+    <string name="output_bluetooth">Audio output: Bluetooth. The sliders control the sound in that device.</string>
+    <string name="output_bluetooth_named">Audio output: Bluetooth — %1$s. The sliders control the sound in that device.</string>
+    <string name="output_wired">Audio output: wired headset connected.</string>
+    <string name="output_speaker">Audio output: phone speaker.</string>
+
+    <string name="note">Good to know: on some phones, the manufacturer links notifications and ringtone. If moving one moves the other after a refresh, the phone keeps them together and no app can separate them. Media, however, stays independent.\n\nBluetooth: the sliders control the active output, glasses included, and the Test button plays through that output. Some Bluetooth devices sync their own volume with the media stream (absolute volume): music and glasses can then move together, but notifications remain adjustable separately.</string>
+
+    <string name="auto_title">Automatic ducking for messages</string>
+    <string name="auto_desc">When a message arrives, the volume drops by itself while the glasses read it out, then returns to where it was. Music or YouTube dips too during those few seconds. Message content is never read, stored or displayed: for an SMS, only the arrival event is used; for other apps, only the text length is used to estimate the duration.\n\nSMS: with the SMS permission below, the duck starts as soon as the SMS arrives, before the notification and therefore before the glasses start reading. Without it, the duck may land after the readout.\nWhatsApp and Messenger: there is no signal earlier than the notification, and Meta AI receives it at the same time as Volumes. The first part of the readout may therefore stay loud; no app can guarantee getting there first.</string>
+    <string name="auto_enable">Enable automatic ducking</string>
+    <string name="target_label">Volume during readout</string>
+    <string name="only_bluetooth">Only with Bluetooth glasses</string>
+
+    <string name="access_button">Grant notification access</string>
+    <string name="access_fallback">Open Settings &gt; Apps &gt; Special access &gt; Notification access, then enable Volumes.</string>
+    <string name="access_granted">Notification access: granted. The duck can detect incoming messages.</string>
+    <string name="access_not_granted">Notification access: not granted yet. Without it, the app cannot see messages arriving (the simulation still works).</string>
+
+    <string name="sms_button">Allow SMS detection</string>
+    <string name="sms_already">SMS detection is already allowed.</string>
+    <string name="sms_granted">SMS detection: allowed. The duck starts as soon as the SMS arrives, before the glasses read it out. SMS content is never read.</string>
+    <string name="sms_not_granted">SMS detection: not allowed yet. Without it, the SMS duck only starts at the notification and may land after the readout. This permission is only used to lower the volume in time: SMS content is never read, stored or displayed.</string>
+
+    <string name="simulate_button">Simulate a message (6 s duck)</string>
+    <string name="simulation_label">Simulation</string>
+    <string name="simulate_no_bluetooth">No Bluetooth device connected: connect your glasses, or uncheck “Only with Bluetooth glasses”.</string>
+    <string name="simulate_failed">The duck could not be applied.</string>
+
+    <string name="journal_title">Diagnostic journal (precise times and gaps — never content)</string>
+    <string name="journal_empty">No duck yet.</string>
+    <string name="hyperos_note">On a Redmi, essential to avoid arriving late: battery “No restrictions” and autostart for Volumes, otherwise HyperOS delays the listener and the duck lands after the readout. If notification access is refused with a message about restricted settings: Settings &gt; Apps &gt; Volumes &gt; ⋮ &gt; “Allow restricted settings”, then come back and grant access.</string>
+
+    <string name="volume_refused">The phone is refusing this setting for now (Do Not Disturb mode?).</string>
+    <string name="no_default_sound">No default sound found for this test.</string>
+    <string name="test_sound_failed">Could not play the test sound.</string>
+
+    <string name="source_sms_broadcast">SMS broadcast</string>
+    <string name="source_notification">notification</string>
+    <string name="source_simulation">simulation</string>
+    <string name="simulation_suffix"> (simulation)</string>
+    <string name="extension_suffix">, extended</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) event at %3$s: duck skipped, no Bluetooth connected</string>
+    <string name="journal_manual_new_reference">%1$s: volume changed by hand, new level kept as the reference</string>
+    <string name="journal_refused_duck">%1$s: the phone refused the duck</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s event at %4$s, received by Volumes at %5$s, duck applied at %6$s (event→duck gap %7$d ms)%8$s: %9$d%% for %10$d s, restore scheduled at %11$s</string>
+    <string name="duck_toast">Volume lowered to %1$d%% for %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volume changed by hand during the duck: restore abandoned, your level is kept</string>
+    <string name="journal_restored">Volume restored at %1$s (scheduled for %2$s)</string>
+    <string name="journal_refused_restore">The phone refused the restore</string>
 </resources>

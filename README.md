@@ -5,6 +5,12 @@
 An Android app that temporarily lowers the Bluetooth/media volume when a
 message arrives, so smart-glasses message readout stays discreet.
 
+**Version 1.3** adds a bilingual interface (English/French): the app
+follows your phone language automatically — French on a French phone,
+English otherwise — and a language selector in the app
+(Automatic / Français / English) can force either one. Nothing else
+changed: same detection, same ducking, same restore.
+
 ## The problem
 
 With Ray-Ban Meta glasses, listening to music or YouTube comfortably means
@@ -118,13 +124,13 @@ build-tools 34.0.0 and platform android-34.
 ANDROID_HOME=$HOME/Android/Sdk bash build.sh
 ```
 
-The APK lands in `build/volumes-v1-2.apk`, signed with a local debug
+The APK lands in `build/volumes-v1-3.apk`, signed with a local debug
 keystore generated on first run (`debug.keystore`, standard debug
 passwords). Everyone signs with their own key; keep the same keystore to
 install later builds over earlier ones. A debug-signed APK is for personal
 testing, not the Play Store.
 
-Install it with `adb install build/volumes-v1-2.apk`, or copy it to the
+Install it with `adb install build/volumes-v1-3.apk`, or copy it to the
 phone and open it from the file manager (allow installation from that
 source; expect a Play Protect prompt for a sideloaded app).
 
@@ -152,7 +158,8 @@ table:
 - Per-app or per-contact duck levels, quiet hours, duck only above a
   media-volume threshold.
 - A Gradle build and a signed release APK for non-developers.
-- Translations: the app UI is currently in French.
+- More translations: the UI is bilingual English/French since 1.3;
+  other languages are welcome.
 
 ## License
 

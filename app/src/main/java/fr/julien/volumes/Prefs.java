@@ -15,6 +15,7 @@ final class Prefs {
     static final String APP_SMS = "auto_app_sms";
     static final String APP_WHATSAPP = "auto_app_whatsapp";
     static final String APP_MESSENGER = "auto_app_messenger";
+    static final String LANGUAGE = "language";   // auto / fr / en (v1.3)
 
     static final String DUCK_ACTIVE = "duck_active";
     static final String DUCK_ORIGINAL = "duck_original";
@@ -39,15 +40,18 @@ final class Prefs {
      * Journal volontairement pauvre : heure, application et durée seulement.
      * Jamais le contenu d'un message.
      */
-    /** Heure précise au millième, pour mesurer les écarts de timing. */
-    static String time(long millis) {
-        return new SimpleDateFormat("HH:mm:ss,SSS", Locale.FRANCE)
+    /** Heure précise au millième, pour mesurer les écarts de timing.
+     *  Séparateur selon la langue affichée (virgule en français). */
+    static String time(Context context, long millis) {
+        boolean english = Lang.isEnglish(context);
+        return new SimpleDateFormat(english ? "HH:mm:ss.SSS" : "HH:mm:ss,SSS",
+                english ? Locale.US : Locale.FRANCE)
                 .format(new Date(millis));
     }
 
     static synchronized void journal(Context context, String line) {
         SharedPreferences prefs = get(context);
-        String entry = time(System.currentTimeMillis()) + " — " + line;
+        String entry = time(context, System.currentTimeMillis()) + " — " + line;
         String old = prefs.getString(JOURNAL, "");
         String[] lines = old.isEmpty() ? new String[0] : old.split("\n");
         StringBuilder sb = new StringBuilder(entry);
@@ -60,6 +64,7 @@ final class Prefs {
 
     static String journalText(Context context) {
         String text = get(context).getString(JOURNAL, "");
-        return text.isEmpty() ? "Aucune baisse pour le moment." : text;
+        return text.isEmpty()
+                ? Lang.wrap(context).getString(R.string.journal_empty) : text;
     }
 }

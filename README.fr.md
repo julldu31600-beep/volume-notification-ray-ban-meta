@@ -6,6 +6,13 @@ Une application Android qui baisse temporairement le volume
 Bluetooth/média à l'arrivée d'un message, pour que la lecture des
 messages dans des lunettes connectées reste discrète.
 
+**Version 1.3** : interface bilingue français/anglais. L'application
+suit automatiquement la langue du téléphone — français sur un téléphone
+en français, anglais sinon — et un sélecteur dans l'application
+(Automatique / Français / English) permet de forcer l'une ou l'autre.
+Rien d'autre ne change : même détection, même baisse, même
+restauration.
+
 ## Le problème
 
 Avec des Ray-Ban Meta, écouter de la musique ou YouTube confortablement
@@ -127,13 +134,13 @@ build-tools 34.0.0 et la plateforme android-34.
 ANDROID_HOME=$HOME/Android/Sdk bash build.sh
 ```
 
-L'APK arrive dans `build/volumes-v1-2.apk`, signé avec un keystore debug
+L'APK arrive dans `build/volumes-v1-3.apk`, signé avec un keystore debug
 local généré au premier lancement (`debug.keystore`, mots de passe debug
 standard). Chacun signe avec sa propre clé ; gardez le même keystore pour
 installer les versions suivantes par-dessus. Un APK signé en debug est
 pour les tests personnels, pas pour le Play Store.
 
-Installez-le avec `adb install build/volumes-v1-2.apk`, ou copiez-le sur
+Installez-le avec `adb install build/volumes-v1-3.apk`, ou copiez-le sur
 le téléphone et ouvrez-le depuis le gestionnaire de fichiers (autoriser
 l'installation depuis cette source ; un avertissement Play Protect est
 normal pour une application installée hors store).
@@ -166,8 +173,8 @@ journal. Idées sur la table :
   calmes, baisse seulement au-delà d'un seuil de volume média.
 - Une compilation Gradle et un APK de release signé pour les
   non-développeurs.
-- Traductions : l'interface de l'application est pour l'instant en
-  français.
+- Autres traductions : l'interface est bilingue français/anglais
+  depuis la 1.3 ; d'autres langues sont bienvenues.
 
 ## Licence
 

@@ -28,6 +28,8 @@ import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
 import android.widget.LinearLayout;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
 import android.widget.ScrollView;
 import android.widget.SeekBar;
 import android.widget.Switch;
@@ -38,10 +40,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Volumes : un curseur par flux audio système.
- * Le but premier : régler les notifications sans toucher au volume
- * média (musique, YouTube). Aucun service, aucune permission :
- * l'app règle les volumes du système et se ferme.
+ * Volumes : un curseur par flux audio système, plus la baisse
+ * automatique à l'arrivée d'un message (voir DuckManager).
+ * Interface bilingue français/anglais depuis la v1.3 : textes dans
+ * les ressources (values = anglais, values-fr = français), langue
+ * automatique (celle du téléphone) ou forcée via le sélecteur.
  */
 public class MainActivity extends Activity {
 
@@ -51,17 +54,17 @@ public class MainActivity extends Activity {
 
     private static class StreamDef {
         final int stream;
-        final String label;
-        final String desc;
+        final int labelRes;
+        final int descRes;
         final int testType;      // type RingtoneManager, -1 = pas de test
         final int testUsage;     // AudioAttributes usage pour le test
         SeekBar bar;
         TextView value;
 
-        StreamDef(int stream, String label, String desc, int testType, int testUsage) {
+        StreamDef(int stream, int labelRes, int descRes, int testType, int testUsage) {
             this.stream = stream;
-            this.label = label;
-            this.desc = desc;
+            this.labelRes = labelRes;
+            this.descRes = descRes;
             this.testType = testType;
             this.testUsage = testUsage;
         }
@@ -110,33 +113,40 @@ public class MainActivity extends Activity {
     };
 
     @Override
+    protected void attachBaseContext(Context newBase) {
+        // Langue forcée éventuelle (v1.3) ; en mode automatique, le
+        // contexte est inchangé et Android choisit selon le téléphone.
+        super.attachBaseContext(Lang.wrap(newBase));
+    }
+
+    @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         audio = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
 
         streams.add(new StreamDef(AudioManager.STREAM_NOTIFICATION,
-                "Notifications",
-                "Messages, e-mails, alertes des applications",
+                R.string.stream_notifications,
+                R.string.stream_notifications_desc,
                 RingtoneManager.TYPE_NOTIFICATION,
                 AudioAttributes.USAGE_NOTIFICATION));
         streams.add(new StreamDef(AudioManager.STREAM_MUSIC,
-                "Média",
-                "Musique, YouTube, vidéos, jeux",
+                R.string.stream_media,
+                R.string.stream_media_desc,
                 RingtoneManager.TYPE_NOTIFICATION,
                 AudioAttributes.USAGE_MEDIA));
         streams.add(new StreamDef(AudioManager.STREAM_RING,
-                "Sonnerie",
-                "Appels entrants",
+                R.string.stream_ringtone,
+                R.string.stream_ringtone_desc,
                 RingtoneManager.TYPE_RINGTONE,
                 AudioAttributes.USAGE_NOTIFICATION_RINGTONE));
         streams.add(new StreamDef(AudioManager.STREAM_ALARM,
-                "Alarme",
-                "Réveils et minuteurs",
+                R.string.stream_alarm,
+                R.string.stream_alarm_desc,
                 RingtoneManager.TYPE_ALARM,
                 AudioAttributes.USAGE_ALARM));
         streams.add(new StreamDef(AudioManager.STREAM_VOICE_CALL,
-                "Appels",
-                "Voix pendant un appel téléphonique",
+                R.string.stream_calls,
+                R.string.stream_calls_desc,
                 -1, 0));
 
         setContentView(buildUi());
@@ -192,8 +202,7 @@ public class MainActivity extends Activity {
         root.addView(title);
 
         TextView intro = new TextView(this);
-        intro.setText("Chaque curseur règle un son différent du téléphone. "
-                + "Baisse les notifications sans toucher à la musique ou à YouTube.");
+        intro.setText(R.string.intro);
         intro.setTextSize(15);
         intro.setTextColor(MUTED);
         intro.setPadding(0, dp(6), 0, dp(4));
@@ -211,6 +220,8 @@ public class MainActivity extends Activity {
         outputText.setPadding(0, 0, 0, dp(10));
         root.addView(outputText);
 
+        root.addView(buildLanguageCard());
+
         for (StreamDef def : streams) {
             root.addView(buildCard(def));
         }
@@ -218,7 +229,7 @@ public class MainActivity extends Activity {
         root.addView(buildAutoCard());
 
         Button refresh = new Button(this);
-        refresh.setText("Actualiser");
+        refresh.setText(R.string.refresh_button);
         refresh.setAllCaps(false);
         refresh.setTextSize(16);
         LinearLayout.LayoutParams rp = new LinearLayout.LayoutParams(
@@ -231,23 +242,66 @@ public class MainActivity extends Activity {
         root.addView(refresh);
 
         TextView note = new TextView(this);
-        note.setText("À savoir : sur certains téléphones, le constructeur lie "
-                + "les notifications et la sonnerie. Si bouger l'un bouge "
-                + "l'autre après actualisation, c'est le téléphone qui les "
-                + "garde ensemble, et aucune application ne peut les séparer. "
-                + "Le média, lui, reste indépendant.\n\n"
-                + "Bluetooth : les curseurs règlent la sortie active, "
-                + "lunettes comprises, et le bouton Tester joue dans cette "
-                + "sortie. Certains appareils Bluetooth synchronisent leur "
-                + "propre volume avec le flux média (volume absolu) : la "
-                + "musique et les lunettes peuvent alors bouger ensemble, "
-                + "mais les notifications restent réglables séparément.");
+        note.setText(R.string.note);
         note.setTextSize(13);
         note.setTextColor(MUTED);
         note.setPadding(0, dp(16), 0, 0);
         root.addView(note);
 
         return scroll;
+    }
+
+    /** Sélecteur de langue (v1.3) : automatique / français / anglais.
+     *  Le changement est enregistré puis l'écran est recréé dans la
+     *  nouvelle langue ; réglages et état de baisse sont intacts. */
+    private View buildLanguageCard() {
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setBackgroundColor(CARD);
+        int pad = dp(16);
+        card.setPadding(pad, dp(12), pad, dp(12));
+        LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        cp.bottomMargin = dp(12);
+        card.setLayoutParams(cp);
+
+        TextView label = new TextView(this);
+        label.setText(R.string.language_title);
+        label.setTextSize(19);
+        label.setTypeface(Typeface.DEFAULT_BOLD);
+        label.setTextColor(Color.WHITE);
+        card.addView(label);
+
+        RadioGroup group = new RadioGroup(this);
+        group.setOrientation(RadioGroup.VERTICAL);
+        final String[] modes = {Lang.AUTO, Lang.FRENCH, Lang.ENGLISH};
+        int[] labels = {R.string.language_auto,
+                R.string.language_french, R.string.language_english};
+        String current = Lang.mode(this);
+        for (int i = 0; i < modes.length; i++) {
+            RadioButton button = new RadioButton(this);
+            button.setId(View.generateViewId());
+            button.setTag(modes[i]);
+            button.setText(labels[i]);
+            button.setTextSize(16);
+            button.setTextColor(Color.WHITE);
+            button.setChecked(modes[i].equals(current));
+            group.addView(button);
+        }
+        group.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
+            @Override public void onCheckedChanged(RadioGroup g, int checkedId) {
+                View chosen = g.findViewById(checkedId);
+                if (chosen == null) return;
+                String mode = (String) chosen.getTag();
+                if (mode.equals(Lang.mode(MainActivity.this))) return;
+                Prefs.get(MainActivity.this).edit()
+                        .putString(Prefs.LANGUAGE, mode).apply();
+                recreate();
+            }
+        });
+        card.addView(group);
+        return card;
     }
 
     private View buildCard(final StreamDef def) {
@@ -272,14 +326,14 @@ public class MainActivity extends Activity {
                 0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
 
         TextView label = new TextView(this);
-        label.setText(def.label);
+        label.setText(def.labelRes);
         label.setTextSize(19);
         label.setTypeface(Typeface.DEFAULT_BOLD);
         label.setTextColor(Color.WHITE);
         labels.addView(label);
 
         TextView desc = new TextView(this);
-        desc.setText(def.desc);
+        desc.setText(def.descRes);
         desc.setTextSize(13);
         desc.setTextColor(MUTED);
         labels.addView(desc);
@@ -294,7 +348,7 @@ public class MainActivity extends Activity {
 
         if (def.testType >= 0) {
             Button test = new Button(this);
-            test.setText("Tester");
+            test.setText(R.string.test_button);
             test.setAllCaps(false);
             test.setTextSize(14);
             LinearLayout.LayoutParams tp = new LinearLayout.LayoutParams(
@@ -359,36 +413,21 @@ public class MainActivity extends Activity {
         card.setLayoutParams(cp);
 
         TextView label = new TextView(this);
-        label.setText("Baisse automatique messages");
+        label.setText(R.string.auto_title);
         label.setTextSize(19);
         label.setTypeface(Typeface.DEFAULT_BOLD);
         label.setTextColor(Color.WHITE);
         card.addView(label);
 
         TextView desc = new TextView(this);
-        desc.setText("Quand un message arrive, le volume baisse tout seul "
-                + "le temps que les lunettes le lisent, puis revient comme "
-                + "avant. La musique ou YouTube baisse aussi pendant ces "
-                + "quelques secondes. Le contenu des messages n'est jamais "
-                + "lu, stocké ni affiché : pour un SMS, seul l'événement "
-                + "d'arrivée est utilisé ; pour les autres applications, "
-                + "seule la longueur du texte sert à estimer la durée.\n\n"
-                + "SMS : avec la permission SMS ci-dessous, la baisse "
-                + "part dès l'arrivée du SMS, avant la notification et "
-                + "donc avant la lecture des lunettes. Sans elle, la "
-                + "baisse risque d'arriver après la lecture.\n"
-                + "WhatsApp et Messenger : il n'existe pas de signal plus "
-                + "précoce que la notification, et Meta AI la reçoit en "
-                + "même temps que Volumes. La première partie de la "
-                + "lecture peut donc rester forte ; aucune application ne "
-                + "peut garantir de passer avant.");
+        desc.setText(R.string.auto_desc);
         desc.setTextSize(13);
         desc.setTextColor(MUTED);
         desc.setPadding(0, dp(4), 0, dp(8));
         card.addView(desc);
 
         autoSwitch = new Switch(this);
-        autoSwitch.setText("Activer la baisse automatique");
+        autoSwitch.setText(R.string.auto_enable);
         autoSwitch.setTextSize(16);
         autoSwitch.setTextColor(Color.WHITE);
         autoSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
@@ -406,7 +445,7 @@ public class MainActivity extends Activity {
         targetHeader.setGravity(Gravity.CENTER_VERTICAL);
         targetHeader.setPadding(0, dp(12), 0, 0);
         TextView targetLabel = new TextView(this);
-        targetLabel.setText("Volume pendant la lecture");
+        targetLabel.setText(R.string.target_label);
         targetLabel.setTextSize(16);
         targetLabel.setTextColor(Color.WHITE);
         targetLabel.setLayoutParams(new LinearLayout.LayoutParams(
@@ -426,7 +465,7 @@ public class MainActivity extends Activity {
         targetBar.setPadding(dp(8), dp(18), dp(8), dp(14));
         targetBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override public void onProgressChanged(SeekBar bar, int progress, boolean fromUser) {
-                targetValue.setText(progress + " %");
+                targetValue.setText(getString(R.string.percent_value, progress));
                 if (fromUser && !updatingAuto) {
                     Prefs.get(MainActivity.this).edit()
                             .putInt(Prefs.TARGET_PERCENT, progress).apply();
@@ -437,8 +476,8 @@ public class MainActivity extends Activity {
         });
         card.addView(targetBar);
 
-        onlyBluetoothBox = buildCheckBox("Seulement avec les lunettes Bluetooth",
-                Prefs.ONLY_BLUETOOTH);
+        onlyBluetoothBox = buildCheckBox(
+                getString(R.string.only_bluetooth), Prefs.ONLY_BLUETOOTH);
         card.addView(onlyBluetoothBox);
         smsBox = buildCheckBox("SMS", Prefs.APP_SMS);
         card.addView(smsBox);
@@ -453,7 +492,7 @@ public class MainActivity extends Activity {
         card.addView(accessText);
 
         Button access = new Button(this);
-        access.setText("Donner l'accès aux notifications");
+        access.setText(R.string.access_button);
         access.setAllCaps(false);
         access.setTextSize(15);
         access.setLayoutParams(new LinearLayout.LayoutParams(
@@ -465,8 +504,7 @@ public class MainActivity extends Activity {
                             Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS));
                 } catch (Exception e) {
                     Toast.makeText(MainActivity.this,
-                            "Ouvre Paramètres > Applications > Accès spécial "
-                                    + "> Accès aux notifications, puis active Volumes.",
+                            R.string.access_fallback,
                             Toast.LENGTH_LONG).show();
                 }
             }
@@ -479,7 +517,7 @@ public class MainActivity extends Activity {
         card.addView(smsPermissionText);
 
         Button smsPermission = new Button(this);
-        smsPermission.setText("Autoriser la détection des SMS");
+        smsPermission.setText(R.string.sms_button);
         smsPermission.setAllCaps(false);
         smsPermission.setTextSize(15);
         smsPermission.setLayoutParams(new LinearLayout.LayoutParams(
@@ -489,7 +527,7 @@ public class MainActivity extends Activity {
                 if (checkSelfPermission(Manifest.permission.RECEIVE_SMS)
                         == PackageManager.PERMISSION_GRANTED) {
                     Toast.makeText(MainActivity.this,
-                            "La détection des SMS est déjà autorisée.",
+                            R.string.sms_already,
                             Toast.LENGTH_SHORT).show();
                     return;
                 }
@@ -502,7 +540,7 @@ public class MainActivity extends Activity {
         card.addView(smsPermission);
 
         Button simulate = new Button(this);
-        simulate.setText("Simuler un message (baisse de 6 s)");
+        simulate.setText(R.string.simulate_button);
         simulate.setAllCaps(false);
         simulate.setTextSize(15);
         LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(
@@ -513,15 +551,14 @@ public class MainActivity extends Activity {
             @Override public void onClick(View v) {
                 long now = System.currentTimeMillis();
                 String result = DuckManager.trigger(
-                        MainActivity.this, "Simulation", "simulation",
+                        MainActivity.this,
+                        getString(R.string.simulation_label), "simulation",
                         now, 6, true);
                 if (result == null) {
                     Toast.makeText(MainActivity.this,
                             Prefs.onlyBluetooth(MainActivity.this)
-                                    ? "Aucun appareil Bluetooth connecté : "
-                                            + "connecte tes lunettes, ou décoche "
-                                            + "« Seulement avec les lunettes Bluetooth »."
-                                    : "La baisse n'a pas pu s'appliquer.",
+                                    ? R.string.simulate_no_bluetooth
+                                    : R.string.simulate_failed,
                             Toast.LENGTH_LONG).show();
                 } else {
                     Toast.makeText(MainActivity.this, result,
@@ -533,7 +570,7 @@ public class MainActivity extends Activity {
         card.addView(simulate);
 
         TextView journalLabel = new TextView(this);
-        journalLabel.setText("Journal de diagnostic (heures précises et écarts — jamais le contenu)");
+        journalLabel.setText(R.string.journal_title);
         journalLabel.setTextSize(13);
         journalLabel.setTypeface(Typeface.DEFAULT_BOLD);
         journalLabel.setTextColor(Color.WHITE);
@@ -546,15 +583,7 @@ public class MainActivity extends Activity {
         card.addView(journalText);
 
         TextView hyperos = new TextView(this);
-        hyperos.setText("Sur ton Redmi, indispensable pour ne pas arriver "
-                + "en retard : batterie « Sans restriction » et démarrage "
-                + "automatique pour Volumes, sinon HyperOS retarde "
-                + "l'écouteur et la baisse arrive après la lecture. "
-                + "Si l'accès aux notifications est refusé "
-                + "avec un message sur les paramètres restreints : "
-                + "Paramètres > Applications > Volumes > ⋮ > "
-                + "« Autoriser les paramètres restreints », puis reviens "
-                + "donner l'accès.");
+        hyperos.setText(R.string.hyperos_note);
         hyperos.setTextSize(13);
         hyperos.setTextColor(MUTED);
         hyperos.setPadding(0, dp(12), 0, 0);
@@ -599,7 +628,8 @@ public class MainActivity extends Activity {
         updatingAuto = true;
         autoSwitch.setChecked(Prefs.enabled(this));
         targetBar.setProgress(Prefs.targetPercent(this));
-        targetValue.setText(Prefs.targetPercent(this) + " %");
+        targetValue.setText(getString(
+                R.string.percent_value, Prefs.targetPercent(this)));
         onlyBluetoothBox.setChecked(Prefs.onlyBluetooth(this));
         smsBox.setChecked(Prefs.appSms(this));
         whatsappBox.setChecked(Prefs.appWhatsapp(this));
@@ -608,25 +638,15 @@ public class MainActivity extends Activity {
 
         boolean granted = listenerAccessGranted();
         accessText.setText(granted
-                ? "Accès aux notifications : accordé. La baisse peut "
-                        + "détecter l'arrivée des messages."
-                : "Accès aux notifications : pas encore accordé. Sans lui, "
-                        + "l'application ne voit pas arriver les messages "
-                        + "(la simulation, elle, fonctionne).");
+                ? R.string.access_granted
+                : R.string.access_not_granted);
         accessText.setTextColor(granted ? ACCENT : Color.parseColor("#FF8A80"));
 
         boolean smsGranted = checkSelfPermission(Manifest.permission.RECEIVE_SMS)
                 == PackageManager.PERMISSION_GRANTED;
         smsPermissionText.setText(smsGranted
-                ? "Détection des SMS : autorisée. La baisse part dès "
-                        + "l'arrivée du SMS, avant la lecture des lunettes. "
-                        + "Le contenu des SMS n'est jamais lu."
-                : "Détection des SMS : pas encore autorisée. Sans elle, "
-                        + "la baisse SMS ne part qu'à la notification et "
-                        + "risque d'arriver après la lecture. Cette "
-                        + "permission sert uniquement à baisser le volume "
-                        + "à temps : le contenu des SMS n'est jamais lu, "
-                        + "ni stocké, ni affiché.");
+                ? R.string.sms_granted
+                : R.string.sms_not_granted);
         smsPermissionText.setTextColor(
                 smsGranted ? ACCENT : Color.parseColor("#FF8A80"));
 
@@ -640,9 +660,7 @@ public class MainActivity extends Activity {
             audio.setStreamVolume(def.stream, level, 0);
         } catch (SecurityException e) {
             // Peut arriver si le mode Ne pas déranger verrouille la sonnerie.
-            Toast.makeText(this,
-                    "Le téléphone refuse ce réglage pour le moment "
-                            + "(mode Ne pas déranger ?).",
+            Toast.makeText(this, R.string.volume_refused,
                     Toast.LENGTH_LONG).show();
             refreshAll(-1);
         }
@@ -666,20 +684,19 @@ public class MainActivity extends Activity {
     private void updateValue(StreamDef def, int level) {
         int max = Math.max(1, audio.getStreamMaxVolume(def.stream));
         int percent = Math.round(level * 100f / max);
-        def.value.setText(percent + " %  (" + level + "/" + max + ")");
+        def.value.setText(getString(
+                R.string.stream_value, percent, level, max));
     }
 
     private void updateModeText() {
         int mode = audio.getRingerMode();
         String text;
         if (mode == AudioManager.RINGER_MODE_SILENT) {
-            text = "Téléphone en mode silencieux : notifications et sonnerie "
-                    + "ne feront aucun bruit, quel que soit le curseur.";
+            text = getString(R.string.mode_silent);
         } else if (mode == AudioManager.RINGER_MODE_VIBRATE) {
-            text = "Téléphone en mode vibreur : notifications et sonnerie "
-                    + "vibrent sans sonner.";
+            text = getString(R.string.mode_vibrate);
         } else {
-            text = "Téléphone en mode sonore.";
+            text = getString(R.string.mode_normal);
         }
         modeText.setText(text);
     }
@@ -711,13 +728,13 @@ public class MainActivity extends Activity {
         }
         String text;
         if (bluetooth) {
-            text = "Sortie audio : Bluetooth"
-                    + (bluetoothName != null ? " — " + bluetoothName : "")
-                    + ". Les curseurs règlent le son dans cet appareil.";
+            text = bluetoothName != null
+                    ? getString(R.string.output_bluetooth_named, bluetoothName)
+                    : getString(R.string.output_bluetooth);
         } else if (wired) {
-            text = "Sortie audio : casque filaire connecté.";
+            text = getString(R.string.output_wired);
         } else {
-            text = "Sortie audio : haut-parleur du téléphone.";
+            text = getString(R.string.output_speaker);
         }
         outputText.setText(text);
     }
@@ -728,13 +745,13 @@ public class MainActivity extends Activity {
         stopTest();
         Uri uri = RingtoneManager.getDefaultUri(def.testType);
         if (uri == null) {
-            Toast.makeText(this, "Aucun son par défaut trouvé pour ce test.",
+            Toast.makeText(this, R.string.no_default_sound,
                     Toast.LENGTH_SHORT).show();
             return;
         }
         Ringtone ringtone = RingtoneManager.getRingtone(this, uri);
         if (ringtone == null) {
-            Toast.makeText(this, "Impossible de jouer le son de test.",
+            Toast.makeText(this, R.string.test_sound_failed,
                     Toast.LENGTH_SHORT).show();
             return;
         }

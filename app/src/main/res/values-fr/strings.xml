@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Langue française. L'anglais est la langue par défaut (values) ;
+     en mode automatique, Android choisit le français sur un téléphone
+     en français et l'anglais ailleurs. Le sélecteur dans l'app peut
+     forcer l'une ou l'autre. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Chaque curseur règle un son différent du téléphone. Baisse les notifications sans toucher à la musique ou à YouTube.</string>
+
+    <string name="language_title">Langue</string>
+    <string name="language_auto">Automatique (langue du téléphone)</string>
+    <string name="language_french">Français</string>
+    <string name="language_english">English</string>
+
+    <string name="stream_notifications">Notifications</string>
+    <string name="stream_notifications_desc">Messages, e-mails, alertes des applications</string>
+    <string name="stream_media">Média</string>
+    <string name="stream_media_desc">Musique, YouTube, vidéos, jeux</string>
+    <string name="stream_ringtone">Sonnerie</string>
+    <string name="stream_ringtone_desc">Appels entrants</string>
+    <string name="stream_alarm">Alarme</string>
+    <string name="stream_alarm_desc">Réveils et minuteurs</string>
+    <string name="stream_calls">Appels</string>
+    <string name="stream_calls_desc">Voix pendant un appel téléphonique</string>
+
+    <string name="test_button">Tester</string>
+    <string name="refresh_button">Actualiser</string>
+    <string name="percent_value">%1$d %%</string>
+    <string name="stream_value">%1$d %%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Téléphone en mode silencieux : notifications et sonnerie ne feront aucun bruit, quel que soit le curseur.</string>
+    <string name="mode_vibrate">Téléphone en mode vibreur : notifications et sonnerie vibrent sans sonner.</string>
+    <string name="mode_normal">Téléphone en mode sonore.</string>
+
+    <string name="output_bluetooth">Sortie audio : Bluetooth. Les curseurs règlent le son dans cet appareil.</string>
+    <string name="output_bluetooth_named">Sortie audio : Bluetooth — %1$s. Les curseurs règlent le son dans cet appareil.</string>
+    <string name="output_wired">Sortie audio : casque filaire connecté.</string>
+    <string name="output_speaker">Sortie audio : haut-parleur du téléphone.</string>
+
+    <string name="note">À savoir : sur certains téléphones, le constructeur lie les notifications et la sonnerie. Si bouger l’un bouge l’autre après actualisation, c’est le téléphone qui les garde ensemble, et aucune application ne peut les séparer. Le média, lui, reste indépendant.\n\nBluetooth : les curseurs règlent la sortie active, lunettes comprises, et le bouton Tester joue dans cette sortie. Certains appareils Bluetooth synchronisent leur propre volume avec le flux média (volume absolu) : la musique et les lunettes peuvent alors bouger ensemble, mais les notifications restent réglables séparément.</string>
+
+    <string name="auto_title">Baisse automatique messages</string>
+    <string name="auto_desc">Quand un message arrive, le volume baisse tout seul le temps que les lunettes le lisent, puis revient comme avant. La musique ou YouTube baisse aussi pendant ces quelques secondes. Le contenu des messages n’est jamais lu, stocké ni affiché : pour un SMS, seul l’événement d’arrivée est utilisé ; pour les autres applications, seule la longueur du texte sert à estimer la durée.\n\nSMS : avec la permission SMS ci-dessous, la baisse part dès l’arrivée du SMS, avant la notification et donc avant la lecture des lunettes. Sans elle, la baisse risque d’arriver après la lecture.\nWhatsApp et Messenger : il n’existe pas de signal plus précoce que la notification, et Meta AI la reçoit en même temps que Volumes. La première partie de la lecture peut donc rester forte ; aucune application ne peut garantir de passer avant.</string>
+    <string name="auto_enable">Activer la baisse automatique</string>
+    <string name="target_label">Volume pendant la lecture</string>
+    <string name="only_bluetooth">Seulement avec les lunettes Bluetooth</string>
+
+    <string name="access_button">Donner l’accès aux notifications</string>
+    <string name="access_fallback">Ouvre Paramètres &gt; Applications &gt; Accès spécial &gt; Accès aux notifications, puis active Volumes.</string>
+    <string name="access_granted">Accès aux notifications : accordé. La baisse peut détecter l’arrivée des messages.</string>
+    <string name="access_not_granted">Accès aux notifications : pas encore accordé. Sans lui, l’application ne voit pas arriver les messages (la simulation, elle, fonctionne).</string>
+
+    <string name="sms_button">Autoriser la détection des SMS</string>
+    <string name="sms_already">La détection des SMS est déjà autorisée.</string>
+    <string name="sms_granted">Détection des SMS : autorisée. La baisse part dès l’arrivée du SMS, avant la lecture des lunettes. Le contenu des SMS n’est jamais lu.</string>
+    <string name="sms_not_granted">Détection des SMS : pas encore autorisée. Sans elle, la baisse SMS ne part qu’à la notification et risque d’arriver après la lecture. Cette permission sert uniquement à baisser le volume à temps : le contenu des SMS n’est jamais lu, ni stocké, ni affiché.</string>
+
+    <string name="simulate_button">Simuler un message (baisse de 6 s)</string>
+    <string name="simulation_label">Simulation</string>
+    <string name="simulate_no_bluetooth">Aucun appareil Bluetooth connecté : connecte tes lunettes, ou décoche « Seulement avec les lunettes Bluetooth ».</string>
+    <string name="simulate_failed">La baisse n’a pas pu s’appliquer.</string>
+
+    <string name="journal_title">Journal de diagnostic (heures précises et écarts — jamais le contenu)</string>
+    <string name="journal_empty">Aucune baisse pour le moment.</string>
+    <string name="hyperos_note">Sur ton Redmi, indispensable pour ne pas arriver en retard : batterie « Sans restriction » et démarrage automatique pour Volumes, sinon HyperOS retarde l’écouteur et la baisse arrive après la lecture. Si l’accès aux notifications est refusé avec un message sur les paramètres restreints : Paramètres &gt; Applications &gt; Volumes &gt; ⋮ &gt; « Autoriser les paramètres restreints », puis reviens donner l’accès.</string>
+
+    <string name="volume_refused">Le téléphone refuse ce réglage pour le moment (mode Ne pas déranger ?).</string>
+    <string name="no_default_sound">Aucun son par défaut trouvé pour ce test.</string>
+    <string name="test_sound_failed">Impossible de jouer le son de test.</string>
+
+    <string name="source_sms_broadcast">broadcast SMS</string>
+    <string name="source_notification">notification</string>
+    <string name="source_simulation">simulation</string>
+    <string name="simulation_suffix"> (simulation)</string>
+    <string name="extension_suffix">, prolongation</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) événement à %3$s : baisse ignorée, aucun Bluetooth connecté</string>
+    <string name="journal_manual_new_reference">%1$s : volume modifié à la main, nouveau niveau gardé comme référence</string>
+    <string name="journal_refused_duck">%1$s : le téléphone a refusé la baisse</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s événement à %4$s, reçu par Volumes à %5$s, baisse appliquée à %6$s (écart événement→baisse %7$d ms)%8$s : %9$d %% pendant %10$d s, restauration prévue à %11$s</string>
+    <string name="duck_toast">Volume baissé à %1$d %% pendant %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volume modifié à la main pendant la baisse : restauration abandonnée, ton niveau est gardé</string>
+    <string name="journal_restored">Volume restauré à %1$s (prévu à %2$s)</string>
+    <string name="journal_refused_restore">Le téléphone a refusé la restauration</string>
+</resources>
