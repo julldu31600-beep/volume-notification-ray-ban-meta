@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bahasa Melayu. Sejak v1.4, bahasa sentiasa automatik:
+     aplikasi mengikut bahasa telefon, sandaran bahasa Inggeris. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Setiap gelangsar mengawal bunyi telefon yang berbeza. Rendahkan pemberitahuan tanpa menyentuh muzik atau YouTube.</string>
+
+    <string name="language_title">Bahasa</string>
+    <string name="language_detected">Automatik — bahasa telefon: %1$s</string>
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_open">Buka tetapan</string>
+    <string name="back_button">Kembali</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Penurunan automatik memerlukan kebenaran untuk berfungsi. Ketik untuk membuka Tetapan.</string>
+
+    <string name="stream_notifications">Pemberitahuan</string>
+    <string name="stream_notifications_desc">Mesej, e-mel, amaran aplikasi</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Muzik, YouTube, video, permainan</string>
+    <string name="stream_ringtone">Nada dering</string>
+    <string name="stream_ringtone_desc">Panggilan masuk</string>
+    <string name="stream_alarm">Penggera</string>
+    <string name="stream_alarm_desc">Penggera dan pemasa</string>
+    <string name="stream_calls">Panggilan</string>
+    <string name="stream_calls_desc">Suara semasa panggilan telefon</string>
+
+    <string name="test_button">Uji</string>
+    <string name="refresh_button">Muat semula</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefon dalam mod senyap: pemberitahuan dan nada dering tidak akan berbunyi, walau apa pun kedudukan gelangsar.</string>
+    <string name="mode_vibrate">Telefon dalam mod getaran: pemberitahuan dan nada dering bergetar tanpa berdering.</string>
+    <string name="mode_normal">Telefon dalam mod bunyi.</string>
+
+    <string name="output_bluetooth">Output audio: Bluetooth. Gelangsar mengawal bunyi pada peranti itu.</string>
+    <string name="output_bluetooth_named">Output audio: Bluetooth — %1$s. Gelangsar mengawal bunyi pada peranti itu.</string>
+    <string name="output_wired">Output audio: set kepala berwayar disambungkan.</string>
+    <string name="output_speaker">Output audio: pembesar suara telefon.</string>
+
+    <string name="note">Perlu diketahui: pada sesetengah telefon, pengeluar memautkan pemberitahuan dan nada dering. Jika menggerakkan satu menggerakkan yang lain selepas muat semula, telefon mengekalkannya bersama dan tiada aplikasi boleh memisahkannya. Media, bagaimanapun, kekal bebas.\n\nBluetooth: gelangsar mengawal output aktif, termasuk cermin mata, dan butang Uji dimainkan melalui output itu. Sesetengah peranti Bluetooth menyegerakkan kelantangan sendiri dengan aliran media (kelantangan mutlak): muzik dan cermin mata kemudiannya boleh bergerak bersama, tetapi pemberitahuan kekal boleh dilaraskan secara berasingan.</string>
+
+    <string name="auto_title">Penurunan automatik untuk mesej</string>
+    <string name="auto_desc">Apabila mesej tiba, kelantangan menurun dengan sendiri semasa cermin mata membacakannya, kemudian kembali ke paras asal. Muzik atau YouTube turut merendah selama beberapa saat itu. Kandungan mesej tidak pernah dibaca, disimpan atau dipaparkan: untuk SMS, hanya peristiwa ketibaan digunakan; untuk aplikasi lain, hanya panjang teks digunakan untuk menganggar tempoh.\n\nSMS: dengan kebenaran SMS dalam Tetapan, penurunan bermula sebaik sahaja SMS tiba, sebelum pemberitahuan dan oleh itu sebelum cermin mata mula membaca. Tanpanya, penurunan mungkin berlaku selepas bacaan.\nWhatsApp dan Messenger: tiada isyarat lebih awal daripada pemberitahuan, dan Meta AI menerimanya pada masa yang sama dengan Volumes. Bahagian awal bacaan oleh itu mungkin kekal kuat; tiada aplikasi boleh menjamin sampai dahulu.</string>
+    <string name="auto_enable">Dayakan penurunan automatik</string>
+    <string name="target_label">Kelantangan semasa bacaan</string>
+    <string name="only_bluetooth">Hanya dengan cermin mata Bluetooth</string>
+
+    <string name="access_button">Beri akses pemberitahuan</string>
+    <string name="access_fallback">Buka Tetapan &gt; Aplikasi &gt; Akses khas &gt; Akses pemberitahuan, kemudian dayakan Volumes.</string>
+    <string name="access_granted">Akses pemberitahuan: diberikan. Penurunan boleh mengesan mesej masuk.</string>
+    <string name="access_not_granted">Akses pemberitahuan: belum diberikan. Tanpanya, aplikasi tidak dapat melihat mesej yang tiba (simulasi masih berfungsi).</string>
+
+    <string name="sms_button">Benarkan pengesanan SMS</string>
+    <string name="sms_already">Pengesanan SMS sudah dibenarkan.</string>
+    <string name="sms_granted">Pengesanan SMS: dibenarkan. Penurunan bermula sebaik sahaja SMS tiba, sebelum cermin mata membacakannya. Kandungan SMS tidak pernah dibaca.</string>
+    <string name="sms_not_granted">Pengesanan SMS: belum dibenarkan. Tanpanya, penurunan SMS hanya bermula pada pemberitahuan dan mungkin berlaku selepas bacaan. Kebenaran ini hanya digunakan untuk menurunkan kelantangan tepat pada masanya: kandungan SMS tidak pernah dibaca, disimpan atau dipaparkan.</string>
+
+    <string name="simulate_button">Simulasikan mesej (penurunan 6 s)</string>
+    <string name="simulation_label">Simulasi</string>
+    <string name="simulate_no_bluetooth">Tiada peranti Bluetooth disambungkan: sambungkan cermin mata anda, atau nyahtanda “Hanya dengan cermin mata Bluetooth”.</string>
+    <string name="simulate_failed">Penurunan tidak dapat digunakan.</string>
+
+    <string name="journal_title">Jurnal diagnostik (masa dan jurang yang tepat — tidak sekali-kali kandungan)</string>
+    <string name="journal_empty">Belum ada penurunan.</string>
+    <string name="hyperos_note">Pada Redmi, penting untuk mengelak kelewatan: bateri “Tiada sekatan” dan mula automatik untuk Volumes, jika tidak HyperOS melambatkan pendengar dan penurunan berlaku selepas bacaan. Jika akses pemberitahuan ditolak dengan mesej tentang tetapan terhad: Tetapan &gt; Aplikasi &gt; Volumes &gt; ⋮ &gt; “Benarkan tetapan terhad”, kemudian kembali dan beri akses.</string>
+
+    <string name="volume_refused">Telefon menolak tetapan ini buat masa ini (mod Jangan Ganggu?).</string>
+    <string name="no_default_sound">Tiada bunyi lalai ditemui untuk ujian ini.</string>
+    <string name="test_sound_failed">Tidak dapat memainkan bunyi ujian.</string>
+
+    <string name="source_sms_broadcast">Siaran SMS</string>
+    <string name="source_notification">pemberitahuan</string>
+    <string name="source_simulation">simulasi</string>
+    <string name="simulation_suffix"> (simulasi)</string>
+    <string name="extension_suffix">, dilanjutkan</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) peristiwa pada %3$s: penurunan dilangkau, tiada Bluetooth disambungkan</string>
+    <string name="journal_manual_new_reference">%1$s: kelantangan diubah secara manual, paras baharu disimpan sebagai rujukan</string>
+    <string name="journal_refused_duck">%1$s: telefon menolak penurunan</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s peristiwa pada %4$s, diterima oleh Volumes pada %5$s, penurunan digunakan pada %6$s (jurang peristiwa→penurunan %7$d ms)%8$s: %9$d%% selama %10$d s, pemulihan dijadualkan pada %11$s</string>
+    <string name="duck_toast">Kelantangan diturunkan kepada %1$d%% selama %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Kelantangan diubah secara manual semasa penurunan: pemulihan dibatalkan, paras anda dikekalkan</string>
+    <string name="journal_restored">Kelantangan dipulihkan pada %1$s (dijadualkan untuk %2$s)</string>
+    <string name="journal_refused_restore">Telefon menolak pemulihan</string>
+</resources>

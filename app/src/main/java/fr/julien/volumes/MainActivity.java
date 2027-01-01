@@ -25,11 +25,8 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
-import android.widget.CheckBox;
 import android.widget.CompoundButton;
 import android.widget.LinearLayout;
-import android.widget.RadioButton;
-import android.widget.RadioGroup;
 import android.widget.ScrollView;
 import android.widget.SeekBar;
 import android.widget.Switch;
@@ -42,9 +39,11 @@ import java.util.List;
 /**
  * Volumes : un curseur par flux audio système, plus la baisse
  * automatique à l'arrivée d'un message (voir DuckManager).
- * Interface bilingue français/anglais depuis la v1.3 : textes dans
- * les ressources (values = anglais, values-fr = français), langue
- * automatique (celle du téléphone) ou forcée via le sélecteur.
+ * Écran principal épuré depuis la v1.4 : les cinq curseurs, plus
+ * l'interrupteur de baisse automatique et son curseur. Tout le reste
+ * (applications concernées, simulation, autorisations, journal,
+ * conseils) vit dans SettingsActivity, derrière la roue crantée.
+ * Langue toujours automatique : celle du téléphone, repli anglais.
  */
 public class MainActivity extends Activity {
 
@@ -72,19 +71,11 @@ public class MainActivity extends Activity {
 
     private final List<StreamDef> streams = new ArrayList<>();
     private AudioManager audio;
-    private TextView modeText;
-    private TextView outputText;
+    private TextView warningText;
     // Section « Baisse automatique messages » (v1.1)
     private Switch autoSwitch;
     private SeekBar targetBar;
     private TextView targetValue;
-    private CheckBox onlyBluetoothBox;
-    private CheckBox smsBox;
-    private CheckBox whatsappBox;
-    private CheckBox messengerBox;
-    private TextView accessText;
-    private TextView smsPermissionText;
-    private TextView journalText;
     private boolean updatingAuto;
     private int draggingStream = -1;
     private Ringtone playing;
@@ -111,13 +102,6 @@ public class MainActivity extends Activity {
             refreshAll(-1);
         }
     };
-
-    @Override
-    protected void attachBaseContext(Context newBase) {
-        // Langue forcée éventuelle (v1.3) ; en mode automatique, le
-        // contexte est inchangé et Android choisit selon le téléphone.
-        super.attachBaseContext(Lang.wrap(newBase));
-    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -194,114 +178,67 @@ public class MainActivity extends Activity {
         root.setPadding(pad, pad, pad, pad);
         scroll.addView(root);
 
+        // En-tête : titre + petite roue crantée vers les réglages.
+        LinearLayout header = new LinearLayout(this);
+        header.setOrientation(LinearLayout.HORIZONTAL);
+        header.setGravity(Gravity.CENTER_VERTICAL);
         TextView title = new TextView(this);
         title.setText("Volumes");
         title.setTextSize(30);
         title.setTypeface(Typeface.DEFAULT_BOLD);
         title.setTextColor(Color.WHITE);
-        root.addView(title);
+        title.setLayoutParams(new LinearLayout.LayoutParams(
+                0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+        header.addView(title);
+        Button gear = new Button(this);
+        gear.setText("\u2699");
+        gear.setTextSize(22);
+        gear.setTextColor(MUTED);
+        gear.setBackgroundColor(Color.TRANSPARENT);
+        gear.setContentDescription(getString(R.string.settings_open));
+        gear.setLayoutParams(new LinearLayout.LayoutParams(dp(52), dp(52)));
+        gear.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) {
+                startActivity(new Intent(
+                        MainActivity.this, SettingsActivity.class));
+            }
+        });
+        header.addView(gear);
+        LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        hp.bottomMargin = dp(12);
+        header.setLayoutParams(hp);
+        root.addView(header);
 
-        TextView intro = new TextView(this);
-        intro.setText(R.string.intro);
-        intro.setTextSize(15);
-        intro.setTextColor(MUTED);
-        intro.setPadding(0, dp(6), 0, dp(4));
-        root.addView(intro);
-
-        modeText = new TextView(this);
-        modeText.setTextSize(14);
-        modeText.setTextColor(ACCENT);
-        modeText.setPadding(0, dp(2), 0, dp(2));
-        root.addView(modeText);
-
-        outputText = new TextView(this);
-        outputText.setTextSize(14);
-        outputText.setTextColor(MUTED);
-        outputText.setPadding(0, 0, 0, dp(10));
-        root.addView(outputText);
-
-        root.addView(buildLanguageCard());
+        // Bandeau discret, visible seulement si la baisse automatique
+        // est activée mais qu'une autorisation indispensable manque.
+        warningText = new TextView(this);
+        warningText.setText(R.string.permission_warning);
+        warningText.setTextSize(14);
+        warningText.setTextColor(Color.parseColor("#FF8A80"));
+        warningText.setBackgroundColor(CARD);
+        warningText.setPadding(dp(14), dp(12), dp(14), dp(12));
+        LinearLayout.LayoutParams wp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        wp.bottomMargin = dp(12);
+        warningText.setLayoutParams(wp);
+        warningText.setVisibility(View.GONE);
+        warningText.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) {
+                startActivity(new Intent(
+                        MainActivity.this, SettingsActivity.class));
+            }
+        });
+        root.addView(warningText);
 
         for (StreamDef def : streams) {
             root.addView(buildCard(def));
         }
 
         root.addView(buildAutoCard());
-
-        Button refresh = new Button(this);
-        refresh.setText(R.string.refresh_button);
-        refresh.setAllCaps(false);
-        refresh.setTextSize(16);
-        LinearLayout.LayoutParams rp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, dp(52));
-        rp.topMargin = dp(6);
-        refresh.setLayoutParams(rp);
-        refresh.setOnClickListener(new View.OnClickListener() {
-            @Override public void onClick(View v) { refreshAll(-1); }
-        });
-        root.addView(refresh);
-
-        TextView note = new TextView(this);
-        note.setText(R.string.note);
-        note.setTextSize(13);
-        note.setTextColor(MUTED);
-        note.setPadding(0, dp(16), 0, 0);
-        root.addView(note);
-
         return scroll;
-    }
-
-    /** Sélecteur de langue (v1.3) : automatique / français / anglais.
-     *  Le changement est enregistré puis l'écran est recréé dans la
-     *  nouvelle langue ; réglages et état de baisse sont intacts. */
-    private View buildLanguageCard() {
-        LinearLayout card = new LinearLayout(this);
-        card.setOrientation(LinearLayout.VERTICAL);
-        card.setBackgroundColor(CARD);
-        int pad = dp(16);
-        card.setPadding(pad, dp(12), pad, dp(12));
-        LinearLayout.LayoutParams cp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT);
-        cp.bottomMargin = dp(12);
-        card.setLayoutParams(cp);
-
-        TextView label = new TextView(this);
-        label.setText(R.string.language_title);
-        label.setTextSize(19);
-        label.setTypeface(Typeface.DEFAULT_BOLD);
-        label.setTextColor(Color.WHITE);
-        card.addView(label);
-
-        RadioGroup group = new RadioGroup(this);
-        group.setOrientation(RadioGroup.VERTICAL);
-        final String[] modes = {Lang.AUTO, Lang.FRENCH, Lang.ENGLISH};
-        int[] labels = {R.string.language_auto,
-                R.string.language_french, R.string.language_english};
-        String current = Lang.mode(this);
-        for (int i = 0; i < modes.length; i++) {
-            RadioButton button = new RadioButton(this);
-            button.setId(View.generateViewId());
-            button.setTag(modes[i]);
-            button.setText(labels[i]);
-            button.setTextSize(16);
-            button.setTextColor(Color.WHITE);
-            button.setChecked(modes[i].equals(current));
-            group.addView(button);
-        }
-        group.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
-            @Override public void onCheckedChanged(RadioGroup g, int checkedId) {
-                View chosen = g.findViewById(checkedId);
-                if (chosen == null) return;
-                String mode = (String) chosen.getTag();
-                if (mode.equals(Lang.mode(MainActivity.this))) return;
-                Prefs.get(MainActivity.this).edit()
-                        .putString(Prefs.LANGUAGE, mode).apply();
-                recreate();
-            }
-        });
-        card.addView(group);
-        return card;
     }
 
     private View buildCard(final StreamDef def) {
@@ -412,20 +349,6 @@ public class MainActivity extends Activity {
         cp.bottomMargin = dp(12);
         card.setLayoutParams(cp);
 
-        TextView label = new TextView(this);
-        label.setText(R.string.auto_title);
-        label.setTextSize(19);
-        label.setTypeface(Typeface.DEFAULT_BOLD);
-        label.setTextColor(Color.WHITE);
-        card.addView(label);
-
-        TextView desc = new TextView(this);
-        desc.setText(R.string.auto_desc);
-        desc.setTextSize(13);
-        desc.setTextColor(MUTED);
-        desc.setPadding(0, dp(4), 0, dp(8));
-        card.addView(desc);
-
         autoSwitch = new Switch(this);
         autoSwitch.setText(R.string.auto_enable);
         autoSwitch.setTextSize(16);
@@ -476,135 +399,7 @@ public class MainActivity extends Activity {
         });
         card.addView(targetBar);
 
-        onlyBluetoothBox = buildCheckBox(
-                getString(R.string.only_bluetooth), Prefs.ONLY_BLUETOOTH);
-        card.addView(onlyBluetoothBox);
-        smsBox = buildCheckBox("SMS", Prefs.APP_SMS);
-        card.addView(smsBox);
-        whatsappBox = buildCheckBox("WhatsApp", Prefs.APP_WHATSAPP);
-        card.addView(whatsappBox);
-        messengerBox = buildCheckBox("Messenger", Prefs.APP_MESSENGER);
-        card.addView(messengerBox);
-
-        accessText = new TextView(this);
-        accessText.setTextSize(14);
-        accessText.setPadding(0, dp(12), 0, dp(6));
-        card.addView(accessText);
-
-        Button access = new Button(this);
-        access.setText(R.string.access_button);
-        access.setAllCaps(false);
-        access.setTextSize(15);
-        access.setLayoutParams(new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, dp(52)));
-        access.setOnClickListener(new View.OnClickListener() {
-            @Override public void onClick(View v) {
-                try {
-                    startActivity(new Intent(
-                            Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS));
-                } catch (Exception e) {
-                    Toast.makeText(MainActivity.this,
-                            R.string.access_fallback,
-                            Toast.LENGTH_LONG).show();
-                }
-            }
-        });
-        card.addView(access);
-
-        smsPermissionText = new TextView(this);
-        smsPermissionText.setTextSize(14);
-        smsPermissionText.setPadding(0, dp(12), 0, dp(6));
-        card.addView(smsPermissionText);
-
-        Button smsPermission = new Button(this);
-        smsPermission.setText(R.string.sms_button);
-        smsPermission.setAllCaps(false);
-        smsPermission.setTextSize(15);
-        smsPermission.setLayoutParams(new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, dp(52)));
-        smsPermission.setOnClickListener(new View.OnClickListener() {
-            @Override public void onClick(View v) {
-                if (checkSelfPermission(Manifest.permission.RECEIVE_SMS)
-                        == PackageManager.PERMISSION_GRANTED) {
-                    Toast.makeText(MainActivity.this,
-                            R.string.sms_already,
-                            Toast.LENGTH_SHORT).show();
-                    return;
-                }
-                // Sert uniquement à baisser le volume à temps, dès
-                // l'arrivée du SMS. Le contenu n'est jamais lu.
-                requestPermissions(
-                        new String[]{Manifest.permission.RECEIVE_SMS}, 2);
-            }
-        });
-        card.addView(smsPermission);
-
-        Button simulate = new Button(this);
-        simulate.setText(R.string.simulate_button);
-        simulate.setAllCaps(false);
-        simulate.setTextSize(15);
-        LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, dp(52));
-        sp.topMargin = dp(8);
-        simulate.setLayoutParams(sp);
-        simulate.setOnClickListener(new View.OnClickListener() {
-            @Override public void onClick(View v) {
-                long now = System.currentTimeMillis();
-                String result = DuckManager.trigger(
-                        MainActivity.this,
-                        getString(R.string.simulation_label), "simulation",
-                        now, 6, true);
-                if (result == null) {
-                    Toast.makeText(MainActivity.this,
-                            Prefs.onlyBluetooth(MainActivity.this)
-                                    ? R.string.simulate_no_bluetooth
-                                    : R.string.simulate_failed,
-                            Toast.LENGTH_LONG).show();
-                } else {
-                    Toast.makeText(MainActivity.this, result,
-                            Toast.LENGTH_SHORT).show();
-                }
-                refreshAll(-1);
-            }
-        });
-        card.addView(simulate);
-
-        TextView journalLabel = new TextView(this);
-        journalLabel.setText(R.string.journal_title);
-        journalLabel.setTextSize(13);
-        journalLabel.setTypeface(Typeface.DEFAULT_BOLD);
-        journalLabel.setTextColor(Color.WHITE);
-        journalLabel.setPadding(0, dp(14), 0, dp(4));
-        card.addView(journalLabel);
-
-        journalText = new TextView(this);
-        journalText.setTextSize(13);
-        journalText.setTextColor(MUTED);
-        card.addView(journalText);
-
-        TextView hyperos = new TextView(this);
-        hyperos.setText(R.string.hyperos_note);
-        hyperos.setTextSize(13);
-        hyperos.setTextColor(MUTED);
-        hyperos.setPadding(0, dp(12), 0, 0);
-        card.addView(hyperos);
-
         return card;
-    }
-
-    private CheckBox buildCheckBox(String text, final String prefKey) {
-        CheckBox box = new CheckBox(this);
-        box.setText(text);
-        box.setTextSize(16);
-        box.setTextColor(Color.WHITE);
-        box.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
-            @Override public void onCheckedChanged(CompoundButton b, boolean checked) {
-                if (updatingAuto) return;
-                Prefs.get(MainActivity.this).edit()
-                        .putBoolean(prefKey, checked).apply();
-            }
-        });
-        return box;
     }
 
     /** L'accès aux notifications est-il accordé à Volumes ? */
@@ -630,27 +425,20 @@ public class MainActivity extends Activity {
         targetBar.setProgress(Prefs.targetPercent(this));
         targetValue.setText(getString(
                 R.string.percent_value, Prefs.targetPercent(this)));
-        onlyBluetoothBox.setChecked(Prefs.onlyBluetooth(this));
-        smsBox.setChecked(Prefs.appSms(this));
-        whatsappBox.setChecked(Prefs.appWhatsapp(this));
-        messengerBox.setChecked(Prefs.appMessenger(this));
         updatingAuto = false;
 
-        boolean granted = listenerAccessGranted();
-        accessText.setText(granted
-                ? R.string.access_granted
-                : R.string.access_not_granted);
-        accessText.setTextColor(granted ? ACCENT : Color.parseColor("#FF8A80"));
-
-        boolean smsGranted = checkSelfPermission(Manifest.permission.RECEIVE_SMS)
+        // Bandeau seulement en cas de vrai problème : baisse activée
+        // mais le canal choisi ne peut pas être détecté.
+        boolean smsGranted = checkSelfPermission(
+                Manifest.permission.RECEIVE_SMS)
                 == PackageManager.PERMISSION_GRANTED;
-        smsPermissionText.setText(smsGranted
-                ? R.string.sms_granted
-                : R.string.sms_not_granted);
-        smsPermissionText.setTextColor(
-                smsGranted ? ACCENT : Color.parseColor("#FF8A80"));
-
-        journalText.setText(Prefs.journalText(this));
+        boolean needsListener = Prefs.appWhatsapp(this)
+                || Prefs.appMessenger(this);
+        boolean problem = Prefs.enabled(this) && (
+                (!Prefs.appSms(this) && !needsListener)
+                || (Prefs.appSms(this) && !smsGranted)
+                || (needsListener && !listenerAccessGranted()));
+        warningText.setVisibility(problem ? View.VISIBLE : View.GONE);
     }
 
     // ------------------------------------------------------------- Volumes
@@ -676,8 +464,6 @@ public class MainActivity extends Activity {
             def.bar.setProgress(current);
             updateValue(def, current);
         }
-        updateModeText();
-        updateOutputText();
         updateAutoSection();
     }
 
@@ -686,57 +472,6 @@ public class MainActivity extends Activity {
         int percent = Math.round(level * 100f / max);
         def.value.setText(getString(
                 R.string.stream_value, percent, level, max));
-    }
-
-    private void updateModeText() {
-        int mode = audio.getRingerMode();
-        String text;
-        if (mode == AudioManager.RINGER_MODE_SILENT) {
-            text = getString(R.string.mode_silent);
-        } else if (mode == AudioManager.RINGER_MODE_VIBRATE) {
-            text = getString(R.string.mode_vibrate);
-        } else {
-            text = getString(R.string.mode_normal);
-        }
-        modeText.setText(text);
-    }
-
-    /** Affiche la sortie audio active : Bluetooth connecté ou haut-parleur. */
-    private void updateOutputText() {
-        if (outputText == null) return;
-        String bluetoothName = null;
-        boolean bluetooth = false;
-        boolean wired = false;
-        AudioDeviceInfo[] devices =
-                audio.getDevices(AudioManager.GET_DEVICES_OUTPUTS);
-        for (AudioDeviceInfo device : devices) {
-            int type = device.getType();
-            if (type == AudioDeviceInfo.TYPE_BLUETOOTH_A2DP
-                    || type == AudioDeviceInfo.TYPE_BLUETOOTH_SCO
-                    || type == AudioDeviceInfo.TYPE_BLE_HEADSET
-                    || type == AudioDeviceInfo.TYPE_BLE_SPEAKER) {
-                bluetooth = true;
-                CharSequence name = device.getProductName();
-                if (name != null && name.length() > 0) {
-                    bluetoothName = name.toString();
-                }
-            } else if (type == AudioDeviceInfo.TYPE_WIRED_HEADSET
-                    || type == AudioDeviceInfo.TYPE_WIRED_HEADPHONES
-                    || type == AudioDeviceInfo.TYPE_USB_HEADSET) {
-                wired = true;
-            }
-        }
-        String text;
-        if (bluetooth) {
-            text = bluetoothName != null
-                    ? getString(R.string.output_bluetooth_named, bluetoothName)
-                    : getString(R.string.output_bluetooth);
-        } else if (wired) {
-            text = getString(R.string.output_wired);
-        } else {
-            text = getString(R.string.output_speaker);
-        }
-        outputText.setText(text);
     }
 
     // ---------------------------------------------------------------- Test

@@ -7,7 +7,7 @@
 #     Point ANDROID_HOME (or ANDROID_SDK_ROOT) at your SDK, e.g.:
 #       ANDROID_HOME=$HOME/Android/Sdk ./build.sh
 #
-# The APK is written to build/volumes-v1-3.apk and signed with a local
+# The APK is written to build/volumes-v1-4.apk and signed with a local
 # debug keystore (debug.keystore, generated on first run if missing).
 # Everyone signs with their own key: a debug-signed APK is for personal
 # testing, not for the Play Store. Keep the same keystore if you want to
@@ -34,7 +34,7 @@ fi
 
 APP="$PWD/app/src/main"
 BUILD="$PWD/build"
-OUT_APK="$BUILD/volumes-v1-3.apk"
+OUT_APK="$BUILD/volumes-v1-4.apk"
 KEYSTORE="$PWD/debug.keystore"
 
 if [ ! -f "$KEYSTORE" ]; then
@@ -60,8 +60,8 @@ echo "== aapt2 link =="
   --java "$BUILD/gen" \
   --min-sdk-version 26 \
   --target-sdk-version 34 \
-  --version-code 4 \
-  --version-name 1.3 \
+  --version-code 5 \
+  --version-name 1.4 \
   "$BUILD/compiled/res.zip"
 
 echo "== javac =="

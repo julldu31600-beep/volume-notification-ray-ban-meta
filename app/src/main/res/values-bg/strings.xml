@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Всеки плъзгач управлява различен звук на телефона. Намалете известията, без да засягате музиката или YouTube.</string>
+    <string name="language_title">Език</string>
+    <string name="language_detected">Автоматично — език на телефона: %1$s</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_open">Отваряне на настройките</string>
+    <string name="back_button">Назад</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Автоматичното намаляване се нуждае от разрешение, за да работи. Докоснете, за да отворите Настройки.</string>
+
+    <string name="stream_notifications">Известия</string>
+    <string name="stream_notifications_desc">Съобщения, имейли, сигнали от приложения</string>
+    <string name="stream_media">Медия</string>
+    <string name="stream_media_desc">Музика, YouTube, видеоклипове, игри</string>
+    <string name="stream_ringtone">Мелодия на звънене</string>
+    <string name="stream_ringtone_desc">Входящи обаждания</string>
+    <string name="stream_alarm">Аларма</string>
+    <string name="stream_alarm_desc">Аларми и таймери</string>
+    <string name="stream_calls">Обаждания</string>
+    <string name="stream_calls_desc">Глас по време на телефонно обаждане</string>
+
+    <string name="test_button">Тест</string>
+    <string name="refresh_button">Обновяване</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Телефонът е в безшумен режим: известията и мелодията няма да издават звук, независимо от плъзгача.</string>
+    <string name="mode_vibrate">Телефонът е във вибрационен режим: известията и мелодията вибрират, без да звънят.</string>
+    <string name="mode_normal">Телефонът е в звуков режим.</string>
+
+    <string name="output_bluetooth">Аудио изход: Bluetooth. Плъзгачите управляват звука в това устройство.</string>
+    <string name="output_bluetooth_named">Аудио изход: Bluetooth — %1$s. Плъзгачите управляват звука в това устройство.</string>
+    <string name="output_wired">Аудио изход: свързан е кабелна слушалка.</string>
+    <string name="output_speaker">Аудио изход: високоговорител на телефона.</string>
+
+    <string name="note">Добре е да знаете: при някои телефони производителят свързва известията и мелодията. Ако преместването на единия премества и другия след обновяване, телефонът ги държи заедно и никое приложение не може да ги раздели. Медията обаче остава независима.\n\nBluetooth: плъзгачите управляват активния изход, включително очилата, а бутонът Тест възпроизвежда през този изход. Някои Bluetooth устройства синхронизират собствения си звук с медийния поток (абсолютна сила на звука): музиката и очилата тогава могат да се движат заедно, но известията остават регулируеми отделно.</string>
+
+    <string name="auto_title">Автоматично намаляване при съобщения</string>
+    <string name="auto_desc">Когато пристигне съобщение, силата на звука намалява сама, докато очилата го четат, след което се връща на предишното ниво. Музиката или YouTube също намаляват през тези няколко секунди. Съдържанието на съобщението никога не се чете, съхранява или показва: за SMS се използва само събитието на пристигане; за други приложения — само дължината на текста за оценка на продължителността.\n\nSMS: с разрешението за SMS в Настройки намаляването започва веднага щом SMS пристигне, преди известието и следователно преди очилата да започнат да четат. Без него намаляването може да дойде след прочита.\nWhatsApp и Messenger: няма сигнал преди известието, а Meta AI го получава едновременно с Volumes. Първата част на прочита затова може да остане силна; никое приложение не може да гарантира, че ще бъде първо.</string>
+    <string name="auto_enable">Включване на автоматичното намаляване</string>
+    <string name="target_label">Сила на звука по време на прочита</string>
+    <string name="only_bluetooth">Само с Bluetooth очила</string>
+
+    <string name="access_button">Предоставяне на достъп до известия</string>
+    <string name="access_fallback">Отворете Настройки &gt; Приложения &gt; Специален достъп &gt; Достъп до известия, след което включете Volumes.</string>
+    <string name="access_granted">Достъп до известия: предоставен. Намаляването може да открива входящи съобщения.</string>
+    <string name="access_not_granted">Достъп до известия: все още не е предоставен. Без него приложението не може да вижда пристигащите съобщения (симулацията продължава да работи).</string>
+
+    <string name="sms_button">Разрешаване на откриването на SMS</string>
+    <string name="sms_already">Откриването на SMS вече е разрешено.</string>
+    <string name="sms_granted">Откриване на SMS: разрешено. Намаляването започва веднага щом SMS пристигне, преди очилата да го прочетат. Съдържанието на SMS никога не се чете.</string>
+    <string name="sms_not_granted">Откриване на SMS: все още не е разрешено. Без него намаляването при SMS започва едва при известието и може да дойде след прочита. Това разрешение се използва само за навременно намаляване на звука: съдържанието на SMS никога не се чете, съхранява или показва.</string>
+
+    <string name="simulate_button">Симулиране на съобщение (намаляване за 6 с)</string>
+    <string name="simulation_label">Симулация</string>
+    <string name="simulate_no_bluetooth">Няма свързано Bluetooth устройство: свържете очилата си или махнете отметката от „Само с Bluetooth очила“.</string>
+    <string name="simulate_failed">Намаляването не можа да бъде приложено.</string>
+
+    <string name="journal_title">Диагностичен дневник (точни часове и интервали — никога съдържание)</string>
+    <string name="journal_empty">Все още няма намаляване.</string>
+    <string name="hyperos_note">При Redmi, за да не закъснява: батерия „Без ограничения“ и автоматично стартиране за Volumes, иначе HyperOS забавя слушателя и намаляването идва след прочита. Ако достъпът до известия бъде отказан със съобщение за ограничени настройки: Настройки &gt; Приложения &gt; Volumes &gt; ⋮ &gt; „Разрешаване на ограничени настройки“, след което се върнете и предоставете достъп.</string>
+
+    <string name="volume_refused">Телефонът отказва тази настройка в момента (режим „Не безпокойте“?).</string>
+    <string name="no_default_sound">Не е намерен звук по подразбиране за този тест.</string>
+    <string name="test_sound_failed">Тестовият звук не можа да бъде възпроизведен.</string>
+
+    <string name="source_sms_broadcast">SMS излъчване</string>
+    <string name="source_notification">известие</string>
+    <string name="source_simulation">симулация</string>
+    <string name="simulation_suffix"> (симулация)</string>
+    <string name="extension_suffix">, удължено</string>
+    <string name="journal_no_bluetooth">Събитие %1$s (%2$s) в %3$s: намаляването е пропуснато, няма свързан Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: силата на звука е променена ръчно, новото ниво е запазено като референтно</string>
+    <string name="journal_refused_duck">%1$s: телефонът отказа намаляването</string>
+    <string name="journal_duck">Събитие %1$s (%2$s)%3$s в %4$s, получено от Volumes в %5$s, намаляване приложено в %6$s (интервал събитие→намаляване %7$d ms)%8$s: %9$d%% за %10$d с, възстановяване планирано за %11$s</string>
+    <string name="duck_toast">Силата на звука е намалена до %1$d%% за %2$d с</string>
+    <string name="journal_manual_restore_abandoned">Силата на звука е променена ръчно по време на намаляването: възстановяването е изоставено, вашето ниво се запазва</string>
+    <string name="journal_restored">Силата на звука е възстановена в %1$s (планирано за %2$s)</string>
+    <string name="journal_refused_restore">Телефонът отказа възстановяването</string>
+</resources>

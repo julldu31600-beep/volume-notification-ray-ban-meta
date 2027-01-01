@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Jokainen liukusäädin ohjaa eri puhelinääntä. Laske ilmoituksia koskematta musiikkiin tai YouTubeen.</string>
+    <string name="language_title">Kieli</string>
+    <string name="language_detected">Automaattinen — puhelimen kieli: %1$s</string>
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_open">Avaa asetukset</string>
+    <string name="back_button">Takaisin</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automaattinen vaimennus tarvitsee luvan toimiakseen. Napauta avataksesi Asetukset.</string>
+
+    <string name="stream_notifications">Ilmoitukset</string>
+    <string name="stream_notifications_desc">Viestit, sähköpostit, sovellushälytykset</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Musiikki, YouTube, videot, pelit</string>
+    <string name="stream_ringtone">Soittoääni</string>
+    <string name="stream_ringtone_desc">Saapuvat puhelut</string>
+    <string name="stream_alarm">Hälytys</string>
+    <string name="stream_alarm_desc">Hälytykset ja ajastimet</string>
+    <string name="stream_calls">Puhelut</string>
+    <string name="stream_calls_desc">Ääni puhelun aikana</string>
+
+    <string name="test_button">Testi</string>
+    <string name="refresh_button">Päivitä</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Puhelin on äänettömässä tilassa: ilmoitukset ja soittoääni eivät anna ääntä liukusäätimestä riippumatta.</string>
+    <string name="mode_vibrate">Puhelin on värinätilassa: ilmoitukset ja soittoääni värisevät soimatta.</string>
+    <string name="mode_normal">Puhelin on äänitilassa.</string>
+
+    <string name="output_bluetooth">Äänilähtö: Bluetooth. Liukusäätimet ohjaavat ääntä kyseisessä laitteessa.</string>
+    <string name="output_bluetooth_named">Äänilähtö: Bluetooth — %1$s. Liukusäätimet ohjaavat ääntä kyseisessä laitteessa.</string>
+    <string name="output_wired">Äänilähtö: langallinen kuuloke kytkettynä.</string>
+    <string name="output_speaker">Äänilähtö: puhelimen kaiutin.</string>
+
+    <string name="note">Hyvä tietää: joissakin puhelimissa valmistaja sitoo ilmoitukset ja soittoäänen yhteen. Jos yhden siirtäminen siirtää myös toista päivityksen jälkeen, puhelin pitää ne yhdessä eikä mikään sovellus voi erottaa niitä. Media pysyy kuitenkin itsenäisenä.\n\nBluetooth: liukusäätimet ohjaavat aktiivista lähtöä, lasit mukaan lukien, ja Testi-painike toistaa kyseisen lähdön kautta. Jotkin Bluetooth-laitteet synkronoivat oman äänenvoimakkuutensa mediavirran kanssa (absoluuttinen äänenvoimakkuus): musiikki ja lasit voivat silloin liikkua yhdessä, mutta ilmoituksia voi yhä säätää erikseen.</string>
+
+    <string name="auto_title">Automaattinen vaimennus viesteille</string>
+    <string name="auto_desc">Kun viesti saapuu, äänenvoimakkuus laskee itsestään, kun lasit lukevat sen ääneen, ja palaa sitten aiemmalle tasolle. Myös musiikki tai YouTube vaimenee noiden muutaman sekunnin ajaksi. Viestin sisältöä ei koskaan lueta, tallenneta tai näytetä: SMS:n kohdalla käytetään vain saapumistapahtumaa; muiden sovellusten kohdalla vain tekstin pituutta keston arvioimiseen.\n\nSMS: Asetuksissa annetulla SMS-luvalla vaimennus alkaa heti SMS:n saapuessa, ennen ilmoitusta ja siten ennen kuin lasit alkavat lukea. Ilman sitä vaimennus voi tulla vasta ääneen luvun jälkeen.\nWhatsApp ja Messenger: ilmoitusta edeltävää signaalia ei ole, ja Meta AI vastaanottaa sen samanaikaisesti Volumesin kanssa. Ääneen luvun alkuosa voi siksi jäädä kovaksi; mikään sovellus ei voi taata ehtivänsä ensimmäisenä.</string>
+    <string name="auto_enable">Ota automaattinen vaimennus käyttöön</string>
+    <string name="target_label">Äänenvoimakkuus ääneen luvun aikana</string>
+    <string name="only_bluetooth">Vain Bluetooth-lasien kanssa</string>
+
+    <string name="access_button">Myönnä ilmoitusten käyttöoikeus</string>
+    <string name="access_fallback">Avaa Asetukset &gt; Sovellukset &gt; Erityinen käyttöoikeus &gt; Ilmoitusten käyttöoikeus ja ota sitten Volumes käyttöön.</string>
+    <string name="access_granted">Ilmoitusten käyttöoikeus: myönnetty. Vaimennus voi havaita saapuvat viestit.</string>
+    <string name="access_not_granted">Ilmoitusten käyttöoikeus: ei vielä myönnetty. Ilman sitä sovellus ei näe saapuvia viestejä (simulaatio toimii yhä).</string>
+
+    <string name="sms_button">Salli SMS-tunnistus</string>
+    <string name="sms_already">SMS-tunnistus on jo sallittu.</string>
+    <string name="sms_granted">SMS-tunnistus: sallittu. Vaimennus alkaa heti SMS:n saapuessa, ennen kuin lasit lukevat sen ääneen. SMS:n sisältöä ei koskaan lueta.</string>
+    <string name="sms_not_granted">SMS-tunnistus: ei vielä sallittu. Ilman sitä SMS-vaimennus alkaa vasta ilmoituksesta ja voi tulla ääneen luvun jälkeen. Tätä lupaa käytetään vain äänenvoimakkuuden laskemiseen ajoissa: SMS:n sisältöä ei koskaan lueta, tallenneta tai näytetä.</string>
+
+    <string name="simulate_button">Simuloi viesti (6 s vaimennus)</string>
+    <string name="simulation_label">Simulaatio</string>
+    <string name="simulate_no_bluetooth">Bluetooth-laitetta ei ole kytketty: kytke lasisi tai poista valinta kohdasta ”Vain Bluetooth-lasien kanssa”.</string>
+    <string name="simulate_failed">Vaimennusta ei voitu ottaa käyttöön.</string>
+
+    <string name="journal_title">Diagnostiikkapäiväkirja (tarkat ajat ja välit — ei koskaan sisältöä)</string>
+    <string name="journal_empty">Ei vaimennusta vielä.</string>
+    <string name="hyperos_note">Redmissä, välttämätöntä myöhästymisen välttämiseksi: akku ”Ei rajoituksia” ja automaattinen käynnistys Volumesille, muuten HyperOS viivyttää kuuntelijaa ja vaimennus tulee ääneen luvun jälkeen. Jos ilmoitusten käyttöoikeus evätään rajoitettuja asetuksia koskevalla viestillä: Asetukset &gt; Sovellukset &gt; Volumes &gt; ⋮ &gt; ”Salli rajoitetut asetukset”, palaa sitten ja myönnä käyttöoikeus.</string>
+
+    <string name="volume_refused">Puhelin hylkää tämän asetuksen juuri nyt (Älä häiritse -tila?).</string>
+    <string name="no_default_sound">Oletusääntä ei löytynyt tälle testille.</string>
+    <string name="test_sound_failed">Testiääntä ei voitu toistaa.</string>
+
+    <string name="source_sms_broadcast">SMS-lähetys</string>
+    <string name="source_notification">ilmoitus</string>
+    <string name="source_simulation">simulaatio</string>
+    <string name="simulation_suffix"> (simulaatio)</string>
+    <string name="extension_suffix">, pidennetty</string>
+    <string name="journal_no_bluetooth">Tapahtuma %1$s (%2$s) klo %3$s: vaimennus ohitettu, Bluetoothia ei kytketty</string>
+    <string name="journal_manual_new_reference">%1$s: äänenvoimakkuus muutettu käsin, uusi taso säilytetty viitetasona</string>
+    <string name="journal_refused_duck">%1$s: puhelin hylkäsi vaimennuksen</string>
+    <string name="journal_duck">Tapahtuma %1$s (%2$s)%3$s klo %4$s, Volumes vastaanotti klo %5$s, vaimennus käytössä klo %6$s (väli tapahtuma→vaimennus %7$d ms)%8$s: %9$d%% ajaksi %10$d s, palautus ajastettu klo %11$s</string>
+    <string name="duck_toast">Äänenvoimakkuus laskettu tasolle %1$d%% ajaksi %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Äänenvoimakkuus muutettu käsin vaimennuksen aikana: palautus hylätty, tasosi säilytetään</string>
+    <string name="journal_restored">Äänenvoimakkuus palautettu klo %1$s (ajastettu klo %2$s)</string>
+    <string name="journal_refused_restore">Puhelin hylkäsi palautuksen</string>
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wikang Tagalog. Mula v1.4, awtomatiko palagi ang wika:
+     sinusundan ng app ang telepono, Ingles ang fallback. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Bawat slider ay kumokontrol ng ibang tunog ng telepono. Ibaba ang mga notification nang hindi ginagalaw ang musika o YouTube.</string>
+
+    <string name="language_title">Wika</string>
+    <string name="language_detected">Awtomatiko — wika ng telepono: %1$s</string>
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_open">Buksan ang mga setting</string>
+    <string name="back_button">Bumalik</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Kailangan ng pahintulot ang awtomatikong pagpapahina para gumana. I-tap para buksan ang Mga Setting.</string>
+
+    <string name="stream_notifications">Mga Notification</string>
+    <string name="stream_notifications_desc">Mga mensahe, e-mail, alerto ng app</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Musika, YouTube, mga video, laro</string>
+    <string name="stream_ringtone">Ringtone</string>
+    <string name="stream_ringtone_desc">Mga papasok na tawag</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Mga alarm at timer</string>
+    <string name="stream_calls">Mga Tawag</string>
+    <string name="stream_calls_desc">Boses habang may tawag sa telepono</string>
+
+    <string name="test_button">Subukan</string>
+    <string name="refresh_button">I-refresh</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Nasa silent mode ang telepono: hindi tutunog ang mga notification at ringtone, anuman ang sabihin ng slider.</string>
+    <string name="mode_vibrate">Nasa vibrate mode ang telepono: nagba-vibrate ang mga notification at ringtone nang hindi tumutunog.</string>
+    <string name="mode_normal">Nasa sound mode ang telepono.</string>
+
+    <string name="output_bluetooth">Audio output: Bluetooth. Kinokontrol ng mga slider ang tunog sa device na iyon.</string>
+    <string name="output_bluetooth_named">Audio output: Bluetooth — %1$s. Kinokontrol ng mga slider ang tunog sa device na iyon.</string>
+    <string name="output_wired">Audio output: nakakonekta ang wired headset.</string>
+    <string name="output_speaker">Audio output: speaker ng telepono.</string>
+
+    <string name="note">Mahalagang malaman: sa ilang telepono, iniuugnay ng manufacturer ang mga notification at ringtone. Kung ang paggalaw sa isa ay gumagalaw din sa isa pa pagkatapos mag-refresh, pinagsasama sila ng telepono at walang app na makapaghihiwalay sa kanila. Ang media, gayunpaman, ay nananatiling independent.\n\nBluetooth: kinokontrol ng mga slider ang aktibong output, kasama ang salamin, at tumutunog ang button na Subukan sa output na iyon. Ang ilang Bluetooth device ay sini-sync ang sarili nilang volume sa media stream (absolute volume): maaari nang sabay gumalaw ang musika at salamin, pero mananatiling hiwalay na naaayos ang mga notification.</string>
+
+    <string name="auto_title">Awtomatikong pagpapahina para sa mga mensahe</string>
+    <string name="auto_desc">Kapag may dumating na mensahe, kusa bumababa ang volume habang binabasa ito ng salamin, pagkatapos ay bumabalik sa dati. Humihina rin ang musika o YouTube sa ilang segundong iyon. Hindi kailanman binabasa, iniimbak o ipinapakita ang nilalaman ng mensahe: para sa SMS, ang pangyayari ng pagdating lang ang ginagamit; para sa ibang app, ang haba lang ng teksto ang ginagamit para tantiyahin ang tagal.\n\nSMS: sa pahintulot sa SMS sa Mga Setting, nagsisimula ang pagpapahina pagdating na pagdating ng SMS, bago ang notification at kaya bago magsimulang magbasa ang salamin. Kung wala ito, maaaring dumating ang pagpapahina pagkatapos ng pagbasa.\nWhatsApp at Messenger: walang signal na mas maaga kaysa notification, at natatanggap ito ng Meta AI kasabay ng Volumes. Maaaring manatiling malakas ang unang bahagi ng pagbasa; walang app na makagarantiyang mauuna.</string>
+    <string name="auto_enable">I-enable ang awtomatikong pagpapahina</string>
+    <string name="target_label">Volume habang binabasa</string>
+    <string name="only_bluetooth">Sa Bluetooth na salamin lang</string>
+
+    <string name="access_button">Magbigay ng access sa notification</string>
+    <string name="access_fallback">Buksan ang Mga Setting &gt; Mga App &gt; Espesyal na access &gt; Access sa notification, pagkatapos ay i-enable ang Volumes.</string>
+    <string name="access_granted">Access sa notification: naibigay na. Maaaring makita ng pagpapahina ang mga papasok na mensahe.</string>
+    <string name="access_not_granted">Access sa notification: hindi pa naibibigay. Kung wala ito, hindi makikita ng app ang mga dumarating na mensahe (gumagana pa rin ang simulation).</string>
+
+    <string name="sms_button">Payagan ang pagtuklas ng SMS</string>
+    <string name="sms_already">Pinapayagan na ang pagtuklas ng SMS.</string>
+    <string name="sms_granted">Pagtuklas ng SMS: pinapayagan. Nagsisimula ang pagpapahina pagdating na pagdating ng SMS, bago ito basahin ng salamin. Hindi kailanman binabasa ang nilalaman ng SMS.</string>
+    <string name="sms_not_granted">Pagtuklas ng SMS: hindi pa pinapayagan. Kung wala ito, sa notification lang magsisimula ang pagpapahina para sa SMS at maaaring dumating pagkatapos ng pagbasa. Ginagamit lang ang pahintulot na ito para ibaba ang volume sa tamang oras: hindi kailanman binabasa, iniimbak o ipinapakita ang nilalaman ng SMS.</string>
+
+    <string name="simulate_button">Gayahin ang mensahe (6 s na pagpapahina)</string>
+    <string name="simulation_label">Simulation</string>
+    <string name="simulate_no_bluetooth">Walang nakakonektang Bluetooth device: ikonekta ang iyong salamin, o alisan ng tsek ang “Sa Bluetooth na salamin lang”.</string>
+    <string name="simulate_failed">Hindi mailapat ang pagpapahina.</string>
+
+    <string name="journal_title">Diagnostic journal (eksaktong oras at pagitan — hindi kailanman nilalaman)</string>
+    <string name="journal_empty">Wala pang pagpapahina.</string>
+    <string name="hyperos_note">Sa Redmi, mahalaga para hindi mahuli: baterya na “Walang paghihigpit” at autostart para sa Volumes, kung hindi ay maaantala ng HyperOS ang listener at darating ang pagpapahina pagkatapos ng pagbasa. Kung tinanggihan ang access sa notification na may mensahe tungkol sa restricted settings: Mga Setting &gt; Mga App &gt; Volumes &gt; ⋮ &gt; “Payagan ang restricted settings”, pagkatapos ay bumalik at magbigay ng access.</string>
+
+    <string name="volume_refused">Tinatanggi ng telepono ang setting na ito sa ngayon (Do Not Disturb mode?).</string>
+    <string name="no_default_sound">Walang nakitang default na tunog para sa pagsubok na ito.</string>
+    <string name="test_sound_failed">Hindi mapatunog ang test sound.</string>
+
+    <string name="source_sms_broadcast">SMS broadcast</string>
+    <string name="source_notification">notification</string>
+    <string name="source_simulation">simulation</string>
+    <string name="simulation_suffix"> (simulation)</string>
+    <string name="extension_suffix">, pinalawig</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) pangyayari sa %3$s: nilaktawan ang pagpapahina, walang nakakonektang Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: manu-manong binago ang volume, itinago ang bagong antas bilang reference</string>
+    <string name="journal_refused_duck">%1$s: tinanggihan ng telepono ang pagpapahina</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s pangyayari sa %4$s, natanggap ng Volumes sa %5$s, inilapat ang pagpapahina sa %6$s (pagitan ng pangyayari→pagpapahina %7$d ms)%8$s: %9$d%% sa loob ng %10$d s, naka-iskedyul ang pagpapanumbalik sa %11$s</string>
+    <string name="duck_toast">Ibinaba ang volume sa %1$d%% sa loob ng %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Manu-manong binago ang volume habang nagpapahina: iniwan ang pagpapanumbalik, pinananatili ang antas mo</string>
+    <string name="journal_restored">Naibalik ang volume sa %1$s (naka-iskedyul para sa %2$s)</string>
+    <string name="journal_refused_restore">Tinanggihan ng telepono ang pagpapanumbalik</string>
+</resources>

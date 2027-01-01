@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">ప్రతి స్లైడర్ ఫోన్‌లోని వేరే శబ్దాన్ని నియంత్రిస్తుంది. సంగీతం లేదా YouTube ను తాకకుండా నోటిఫికేషన్‌లను తగ్గించండి.</string>
+
+    <string name="language_title">భాష</string>
+    <string name="language_detected">స్వయంచాలకం — ఫోన్ భాష: %1$s</string>
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="settings_open">సెట్టింగ్‌లను తెరవండి</string>
+    <string name="back_button">వెనక్కి</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">స్వయంచాలక వాల్యూమ్ తగ్గింపు పనిచేయడానికి అనుమతి అవసరం. సెట్టింగ్‌లను తెరవడానికి నొక్కండి.</string>
+
+    <string name="stream_notifications">నోటిఫికేషన్‌లు</string>
+    <string name="stream_notifications_desc">సందేశాలు, ఇమెయిల్‌లు, యాప్ హెచ్చరికలు</string>
+    <string name="stream_media">మీడియా</string>
+    <string name="stream_media_desc">సంగీతం, YouTube, వీడియోలు, గేమ్‌లు</string>
+    <string name="stream_ringtone">రింగ్‌టోన్</string>
+    <string name="stream_ringtone_desc">వచ్చే కాల్‌లు</string>
+    <string name="stream_alarm">అలారం</string>
+    <string name="stream_alarm_desc">అలారాలు మరియు టైమర్‌లు</string>
+    <string name="stream_calls">కాల్‌లు</string>
+    <string name="stream_calls_desc">ఫోన్ కాల్ సమయంలో స్వరం</string>
+
+    <string name="test_button">పరీక్షించండి</string>
+    <string name="refresh_button">రిఫ్రెష్ చేయండి</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">ఫోన్ నిశ్శబ్ద మోడ్‌లో ఉంది: స్లైడర్ ఏమి చూపించినా నోటిఫికేషన్‌లు మరియు రింగ్‌టోన్ శబ్దం చేయవు.</string>
+    <string name="mode_vibrate">ఫోన్ వైబ్రేట్ మోడ్‌లో ఉంది: నోటిఫికేషన్‌లు మరియు రింగ్‌టోన్ మోగకుండా కంపిస్తాయి.</string>
+    <string name="mode_normal">ఫోన్ శబ్ద మోడ్‌లో ఉంది.</string>
+
+    <string name="output_bluetooth">ఆడియో అవుట్‌పుట్: Bluetooth. స్లైడర్‌లు ఆ పరికరంలోని శబ్దాన్ని నియంత్రిస్తాయి.</string>
+    <string name="output_bluetooth_named">ఆడియో అవుట్‌పుట్: Bluetooth — %1$s. స్లైడర్‌లు ఆ పరికరంలోని శబ్దాన్ని నియంత్రిస్తాయి.</string>
+    <string name="output_wired">ఆడియో అవుట్‌పుట్: వైర్డ్ హెడ్‌సెట్ కనెక్ట్ చేయబడింది.</string>
+    <string name="output_speaker">ఆడియో అవుట్‌పుట్: ఫోన్ స్పీకర్.</string>
+
+    <string name="note">తెలుసుకోవడం మంచిది: కొన్ని ఫోన్‌లలో, తయారీదారు నోటిఫికేషన్‌లను మరియు రింగ్‌టోన్‌ను అనుసంధానిస్తాడు. రిఫ్రెష్ తర్వాత ఒకదాన్ని కదపడం వల్ల మరొకటి కూడా కదిలితే, ఫోన్ వాటిని కలిపి ఉంచుతుంది మరియు ఏ యాప్ కూడా వాటిని వేరు చేయలేదు. అయితే మీడియా స్వతంత్రంగా ఉంటుంది.\n\nBluetooth: స్లైడర్‌లు కళ్లద్దాలతో సహా సక్రియ అవుట్‌పుట్‌ను నియంత్రిస్తాయి, మరియు పరీక్ష బటన్ ఆ అవుట్‌పుట్ ద్వారా ప్లే అవుతుంది. కొన్ని Bluetooth పరికరాలు తమ స్వంత వాల్యూమ్‌ను మీడియా స్ట్రీమ్‌తో సమకాలీకరిస్తాయి (సంపూర్ణ వాల్యూమ్): అప్పుడు సంగీతం మరియు కళ్లద్దాలు కలిసి కదలవచ్చు, కానీ నోటిఫికేషన్‌లను విడిగా సర్దుబాటు చేయవచ్చు.</string>
+
+    <string name="auto_title">సందేశాల కోసం స్వయంచాలక వాల్యూమ్ తగ్గింపు</string>
+    <string name="auto_desc">సందేశం వచ్చినప్పుడు, కళ్లద్దాలు దానిని చదివేటప్పుడు వాల్యూమ్ తనంతట తాను తగ్గుతుంది, తర్వాత మునుపటి స్థాయికి తిరిగి వస్తుంది. ఆ కొన్ని సెకన్లలో సంగీతం లేదా YouTube కూడా తగ్గుతుంది. సందేశ కంటెంట్ ఎప్పుడూ చదవబడదు, నిల్వ చేయబడదు లేదా ప్రదర్శించబడదు: SMS కోసం, రాక సంఘటన మాత్రమే ఉపయోగించబడుతుంది; ఇతర యాప్‌ల కోసం, వ్యవధిని అంచనా వేయడానికి వచన పొడవు మాత్రమే ఉపయోగించబడుతుంది.\n\nSMS: సెట్టింగ్‌లలో SMS అనుమతితో, SMS వచ్చిన వెంటనే, నోటిఫికేషన్‌కు ముందు మరియు అందువల్ల కళ్లద్దాలు చదవడం ప్రారంభించే ముందు తగ్గింపు ప్రారంభమవుతుంది. అది లేకుండా, తగ్గింపు చదవడం తర్వాత రావచ్చు.\nWhatsApp మరియు Messenger: నోటిఫికేషన్ కంటే ముందు సంకేతం లేదు, మరియు Meta AI దానిని Volumes తో ఒకే సమయంలో అందుకుంటుంది. అందువల్ల చదవడంలోని మొదటి భాగం గట్టిగా ఉండవచ్చు; ముందుగా చేరుకోవడానికి ఏ యాప్ కూడా హామీ ఇవ్వలేదు.</string>
+    <string name="auto_enable">స్వయంచాలక వాల్యూమ్ తగ్గింపును ప్రారంభించండి</string>
+    <string name="target_label">చదవడం సమయంలో వాల్యూమ్</string>
+    <string name="only_bluetooth">Bluetooth కళ్లద్దాలతో మాత్రమే</string>
+
+    <string name="access_button">నోటిఫికేషన్ యాక్సెస్‌ను మంజూరు చేయండి</string>
+    <string name="access_fallback">సెట్టింగ్‌లు &gt; యాప్‌లు &gt; ప్రత్యేక యాక్సెస్ &gt; నోటిఫికేషన్ యాక్సెస్ తెరిచి, Volumes ను ప్రారంభించండి.</string>
+    <string name="access_granted">నోటిఫికేషన్ యాక్సెస్: మంజూరు చేయబడింది. తగ్గింపు వచ్చే సందేశాలను గుర్తించగలదు.</string>
+    <string name="access_not_granted">నోటిఫికేషన్ యాక్సెస్: ఇంకా మంజూరు చేయబడలేదు. అది లేకుండా, యాప్ సందేశాలు రావడాన్ని చూడలేదు (అనుకరణ ఇంకా పనిచేస్తుంది).</string>
+
+    <string name="sms_button">SMS గుర్తింపును అనుమతించండి</string>
+    <string name="sms_already">SMS గుర్తింపు ఇప్పటికే అనుమతించబడింది.</string>
+    <string name="sms_granted">SMS గుర్తింపు: అనుమతించబడింది. కళ్లద్దాలు చదవడానికి ముందు, SMS వచ్చిన వెంటనే తగ్గింపు ప్రారంభమవుతుంది. SMS కంటెంట్ ఎప్పుడూ చదవబడదు.</string>
+    <string name="sms_not_granted">SMS గుర్తింపు: ఇంకా అనుమతించబడలేదు. అది లేకుండా, SMS తగ్గింపు నోటిఫికేషన్ వద్ద మాత్రమే ప్రారంభమవుతుంది మరియు చదవడం తర్వాత రావచ్చు. ఈ అనుమతి సమయానికి వాల్యూమ్‌ను తగ్గించడానికి మాత్రమే ఉపయోగించబడుతుంది: SMS కంటెంట్ ఎప్పుడూ చదవబడదు, నిల్వ చేయబడదు లేదా ప్రదర్శించబడదు.</string>
+
+    <string name="simulate_button">సందేశాన్ని అనుకరించండి (6 సె. తగ్గింపు)</string>
+    <string name="simulation_label">అనుకరణ</string>
+    <string name="simulate_no_bluetooth">Bluetooth పరికరం కనెక్ట్ కాలేదు: మీ కళ్లద్దాలను కనెక్ట్ చేయండి, లేదా “Bluetooth కళ్లద్దాలతో మాత్రమే” ఎంపికను తీసివేయండి.</string>
+    <string name="simulate_failed">తగ్గింపును వర్తింపజేయడం సాధ్యం కాలేదు.</string>
+
+    <string name="journal_title">నిర్ధారణ జర్నల్ (ఖచ్చితమైన సమయాలు మరియు అంతరాలు — ఎప్పుడూ కంటెంట్ కాదు)</string>
+    <string name="journal_empty">ఇంకా తగ్గింపు లేదు.</string>
+    <string name="hyperos_note">Redmi లో, ఆలస్యంగా రాకుండా ఉండటానికి అవసరం: Volumes కోసం బ్యాటరీ “పరిమితులు లేవు” మరియు ఆటోస్టార్ట్, లేకపోతే HyperOS వినేవారిని ఆలస్యం చేస్తుంది మరియు తగ్గింపు చదవడం తర్వాత వస్తుంది. పరిమిత సెట్టింగ్‌ల గురించిన సందేశంతో నోటిఫికేషన్ యాక్సెస్ నిరాకరించబడితే: సెట్టింగ్‌లు &gt; యాప్‌లు &gt; Volumes &gt; ⋮ &gt; “పరిమిత సెట్టింగ్‌లను అనుమతించండి”, తర్వాత తిరిగి వచ్చి యాక్సెస్‌ను మంజూరు చేయండి.</string>
+
+    <string name="volume_refused">ఫోన్ ప్రస్తుతం ఈ సెట్టింగ్‌ను నిరాకరిస్తోంది (అంతరాయం కలిగించవద్దు మోడ్?).</string>
+    <string name="no_default_sound">ఈ పరీక్ష కోసం డిఫాల్ట్ శబ్దం కనుగొనబడలేదు.</string>
+    <string name="test_sound_failed">పరీక్ష శబ్దాన్ని ప్లే చేయడం సాధ్యం కాలేదు.</string>
+
+    <string name="source_sms_broadcast">SMS ప్రసారం</string>
+    <string name="source_notification">నోటిఫికేషన్</string>
+    <string name="source_simulation">అనుకరణ</string>
+    <string name="simulation_suffix"> (అనుకరణ)</string>
+    <string name="extension_suffix">, పొడిగించబడింది</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) సంఘటన %3$s కు: తగ్గింపు దాటవేయబడింది, Bluetooth కనెక్ట్ కాలేదు</string>
+    <string name="journal_manual_new_reference">%1$s: వాల్యూమ్ చేతితో మార్చబడింది, కొత్త స్థాయి సూచనగా ఉంచబడింది</string>
+    <string name="journal_refused_duck">%1$s: ఫోన్ తగ్గింపును నిరాకరించింది</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s సంఘటన %4$s కు, Volumes %5$s కు అందుకుంది, తగ్గింపు %6$s కు వర్తింపజేయబడింది (సంఘటన→తగ్గింపు అంతరం %7$d ms)%8$s: %10$d సె. పాటు %9$d%%, పునరుద్ధరణ %11$s కు షెడ్యూల్ చేయబడింది</string>
+    <string name="duck_toast">వాల్యూమ్ %2$d సె. పాటు %1$d%% కు తగ్గించబడింది</string>
+    <string name="journal_manual_restore_abandoned">తగ్గింపు సమయంలో వాల్యూమ్ చేతితో మార్చబడింది: పునరుద్ధరణ వదిలివేయబడింది, మీ స్థాయి ఉంచబడింది</string>
+    <string name="journal_restored">వాల్యూమ్ %1$s కు పునరుద్ధరించబడింది (%2$s కు షెడ్యూల్ చేయబడింది)</string>
+    <string name="journal_refused_restore">ఫోన్ పునరుద్ధరణను నిరాకరించింది</string>
+</resources>

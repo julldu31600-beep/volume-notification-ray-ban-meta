@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Cada control lliscant regula un so diferent del telèfon. Baixeu les notificacions sense tocar la música ni YouTube.</string>
+
+    <string name="language_title">Idioma</string>
+    <string name="language_detected">Automàtic — idioma del telèfon: %1$s</string>
+    <string name="settings_title">Configuració</string>
+    <string name="settings_open">Obrir la configuració</string>
+    <string name="back_button">Enrere</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">L\'atenuació automàtica necessita un permís per funcionar. Toqueu per obrir la configuració.</string>
+
+    <string name="stream_notifications">Notificacions</string>
+    <string name="stream_notifications_desc">Missatges, correus, avisos d\'aplicacions</string>
+    <string name="stream_media">Multimèdia</string>
+    <string name="stream_media_desc">Música, YouTube, vídeos, jocs</string>
+    <string name="stream_ringtone">To de trucada</string>
+    <string name="stream_ringtone_desc">Trucades entrants</string>
+    <string name="stream_alarm">Alarma</string>
+    <string name="stream_alarm_desc">Alarmes i temporitzadors</string>
+    <string name="stream_calls">Trucades</string>
+    <string name="stream_calls_desc">Veu durant una trucada</string>
+
+    <string name="test_button">Prova</string>
+    <string name="refresh_button">Actualitza</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telèfon en mode silenci: les notificacions i el to de trucada no faran cap so, digui el que digui el control.</string>
+    <string name="mode_vibrate">Telèfon en mode vibració: les notificacions i el to de trucada vibren sense sonar.</string>
+    <string name="mode_normal">Telèfon en mode so.</string>
+
+    <string name="output_bluetooth">Sortida d\'àudio: Bluetooth. Els controls regulen el so d\'aquest dispositiu.</string>
+    <string name="output_bluetooth_named">Sortida d\'àudio: Bluetooth — %1$s. Els controls regulen el so d\'aquest dispositiu.</string>
+    <string name="output_wired">Sortida d\'àudio: auriculars amb cable connectats.</string>
+    <string name="output_speaker">Sortida d\'àudio: altaveu del telèfon.</string>
+
+    <string name="note">Bé de saber: en alguns telèfons, el fabricant vincula les notificacions i el to de trucada. Si moure\'n un mou l\'altre després d\'actualitzar, el telèfon els manté junts i cap aplicació no els pot separar. El contingut multimèdia, en canvi, continua sent independent.\n\nBluetooth: els controls regulen la sortida activa, ulleres incloses, i el botó Prova reprodueix per aquesta sortida. Alguns dispositius Bluetooth sincronitzen el seu volum amb el flux multimèdia (volum absolut): la música i les ulleres poden llavors moure\'s juntes, però les notificacions continuen sent ajustables per separat.</string>
+
+    <string name="auto_title">Atenuació automàtica per a missatges</string>
+    <string name="auto_desc">Quan arriba un missatge, el volum baixa sol mentre les ulleres el llegeixen i després torna on era. La música o YouTube també s\'atenua durant aquests pocs segons. El contingut del missatge mai no es llegeix, es desa ni es mostra: per a un SMS, només s\'utilitza l\'esdeveniment d\'arribada; per a altres aplicacions, només s\'utilitza la longitud del text per estimar la durada.\n\nSMS: amb el permís d\'SMS a la configuració, l\'atenuació comença tan bon punt arriba l\'SMS, abans de la notificació i, per tant, abans que les ulleres comencin a llegir. Sense aquest permís, l\'atenuació pot arribar després de la lectura.\nWhatsApp i Messenger: no hi ha cap senyal anterior a la notificació, i Meta AI la rep al mateix temps que Volumes. La primera part de la lectura pot, doncs, continuar sent forta; cap aplicació no pot garantir arribar-hi primer.</string>
+    <string name="auto_enable">Activar l\'atenuació automàtica</string>
+    <string name="target_label">Volum durant la lectura</string>
+    <string name="only_bluetooth">Només amb ulleres Bluetooth</string>
+
+    <string name="access_button">Concedir accés a les notificacions</string>
+    <string name="access_fallback">Obriu Configuració &gt; Aplicacions &gt; Accés especial &gt; Accés a les notificacions i activeu Volumes.</string>
+    <string name="access_granted">Accés a les notificacions: concedit. L\'atenuació pot detectar els missatges entrants.</string>
+    <string name="access_not_granted">Accés a les notificacions: encara no concedit. Sense això, l\'aplicació no pot veure l\'arribada de missatges (la simulació continua funcionant).</string>
+
+    <string name="sms_button">Permetre la detecció d\'SMS</string>
+    <string name="sms_already">La detecció d\'SMS ja està permesa.</string>
+    <string name="sms_granted">Detecció d\'SMS: permesa. L\'atenuació comença tan bon punt arriba l\'SMS, abans que les ulleres el llegeixin. El contingut de l\'SMS mai no es llegeix.</string>
+    <string name="sms_not_granted">Detecció d\'SMS: encara no permesa. Sense això, l\'atenuació de l\'SMS només comença amb la notificació i pot arribar després de la lectura. Aquest permís només s\'utilitza per baixar el volum a temps: el contingut de l\'SMS mai no es llegeix, es desa ni es mostra.</string>
+
+    <string name="simulate_button">Simular un missatge (atenuació de 6 s)</string>
+    <string name="simulation_label">Simulació</string>
+    <string name="simulate_no_bluetooth">Cap dispositiu Bluetooth connectat: connecteu les ulleres o desmarqueu “Només amb ulleres Bluetooth”.</string>
+    <string name="simulate_failed">No s\'ha pogut aplicar l\'atenuació.</string>
+
+    <string name="journal_title">Registre de diagnòstic (hores i intervals precisos — mai el contingut)</string>
+    <string name="journal_empty">Encara cap atenuació.</string>
+    <string name="hyperos_note">En un Redmi, essencial per no arribar tard: bateria “Sense restriccions” i inici automàtic per a Volumes; si no, HyperOS retarda l\'escoltador i l\'atenuació arriba després de la lectura. Si l\'accés a les notificacions es rebutja amb un missatge sobre la configuració restringida: Configuració &gt; Aplicacions &gt; Volumes &gt; ⋮ &gt; “Permetre la configuració restringida”, després torneu i concediu l\'accés.</string>
+
+    <string name="volume_refused">El telèfon rebutja aquesta configuració de moment (mode No molestar?).</string>
+    <string name="no_default_sound">No s\'ha trobat cap so predeterminat per a aquesta prova.</string>
+    <string name="test_sound_failed">No s\'ha pogut reproduir el so de prova.</string>
+
+    <string name="source_sms_broadcast">difusió SMS</string>
+    <string name="source_notification">notificació</string>
+    <string name="source_simulation">simulació</string>
+    <string name="simulation_suffix"> (simulació)</string>
+    <string name="extension_suffix">, ampliada</string>
+    <string name="journal_no_bluetooth">Esdeveniment %1$s (%2$s) a les %3$s: atenuació omesa, cap Bluetooth connectat</string>
+    <string name="journal_manual_new_reference">%1$s: volum canviat manualment, nou nivell conservat com a referència</string>
+    <string name="journal_refused_duck">%1$s: el telèfon ha rebutjat l\'atenuació</string>
+    <string name="journal_duck">Esdeveniment %1$s (%2$s)%3$s a les %4$s, rebut per Volumes a les %5$s, atenuació aplicada a les %6$s (interval esdeveniment→atenuació %7$d ms)%8$s: %9$d%% durant %10$d s, restauració programada a les %11$s</string>
+    <string name="duck_toast">Volum baixat al %1$d%% durant %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volum canviat manualment durant l\'atenuació: restauració abandonada, es conserva el vostre nivell</string>
+    <string name="journal_restored">Volum restaurat a les %1$s (programat per a les %2$s)</string>
+    <string name="journal_refused_restore">El telèfon ha rebutjat la restauració</string>
+</resources>

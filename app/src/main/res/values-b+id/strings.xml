@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Setiap penggeser mengontrol suara telepon yang berbeda. Kecilkan notifikasi tanpa memengaruhi musik atau YouTube.</string>
+
+    <string name="language_title">Bahasa</string>
+    <string name="language_detected">Otomatis — bahasa telepon: %1$s</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_open">Buka Pengaturan</string>
+    <string name="back_button">Kembali</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Pengecilan volume otomatis memerlukan izin agar dapat bekerja. Ketuk untuk membuka Pengaturan.</string>
+
+    <string name="stream_notifications">Notifikasi</string>
+    <string name="stream_notifications_desc">Pesan, e-mail, peringatan aplikasi</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Musik, YouTube, video, game</string>
+    <string name="stream_ringtone">Nada dering</string>
+    <string name="stream_ringtone_desc">Panggilan masuk</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Alarm dan pengatur waktu</string>
+    <string name="stream_calls">Panggilan</string>
+    <string name="stream_calls_desc">Suara selama panggilan telepon</string>
+
+    <string name="test_button">Uji</string>
+    <string name="refresh_button">Segarkan</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telepon dalam mode senyap: notifikasi dan nada dering tidak akan bersuara, apa pun yang ditunjukkan penggeser.</string>
+    <string name="mode_vibrate">Telepon dalam mode getar: notifikasi dan nada dering bergetar tanpa berbunyi.</string>
+    <string name="mode_normal">Telepon dalam mode suara.</string>
+
+    <string name="output_bluetooth">Output audio: Bluetooth. Penggeser mengontrol suara di perangkat tersebut.</string>
+    <string name="output_bluetooth_named">Output audio: Bluetooth — %1$s. Penggeser mengontrol suara di perangkat tersebut.</string>
+    <string name="output_wired">Output audio: headset berkabel terhubung.</string>
+    <string name="output_speaker">Output audio: speaker telepon.</string>
+
+    <string name="note">Perlu diketahui: di beberapa telepon, produsen menghubungkan notifikasi dan nada dering. Jika setelah penyegaran menggerakkan satu penggeser membuat yang lain ikut bergerak, telepon menyatukan keduanya dan tidak ada aplikasi yang dapat memisahkannya. Namun, media tetap independen.\n\nBluetooth: penggeser mengontrol output aktif, termasuk kacamata, dan tombol Uji memutar melalui output tersebut. Beberapa perangkat Bluetooth menyinkronkan volumenya sendiri dengan aliran media (volume absolut): musik dan kacamata kemudian dapat bergerak bersama, tetapi notifikasi tetap dapat disesuaikan secara terpisah.</string>
+
+    <string name="auto_title">Pengecilan volume otomatis untuk pesan</string>
+    <string name="auto_desc">Saat pesan tiba, volume mengecil dengan sendirinya sementara kacamata membacakannya, lalu kembali ke tingkat sebelumnya. Musik atau YouTube juga mengecil selama beberapa detik itu. Isi pesan tidak pernah dibaca, disimpan, atau ditampilkan: untuk SMS, hanya peristiwa kedatangan yang digunakan; untuk aplikasi lain, hanya panjang teks yang digunakan untuk memperkirakan durasi.\n\nSMS: dengan izin SMS di Pengaturan, pengecilan dimulai segera setelah SMS tiba, sebelum notifikasi dan karena itu sebelum kacamata mulai membaca. Tanpanya, pengecilan dapat terjadi setelah pembacaan.\nWhatsApp dan Messenger: tidak ada sinyal yang lebih awal daripada notifikasi, dan Meta AI menerimanya pada saat yang sama dengan Volumes. Oleh karena itu bagian awal pembacaan dapat tetap keras; tidak ada aplikasi yang dapat menjamin tiba lebih dulu.</string>
+    <string name="auto_enable">Aktifkan pengecilan volume otomatis</string>
+    <string name="target_label">Volume selama pembacaan</string>
+    <string name="only_bluetooth">Hanya dengan kacamata Bluetooth</string>
+
+    <string name="access_button">Berikan akses notifikasi</string>
+    <string name="access_fallback">Buka Pengaturan &gt; Aplikasi &gt; Akses khusus &gt; Akses notifikasi, lalu aktifkan Volumes.</string>
+    <string name="access_granted">Akses notifikasi: diberikan. Pengecilan dapat mendeteksi pesan masuk.</string>
+    <string name="access_not_granted">Akses notifikasi: belum diberikan. Tanpanya, aplikasi tidak dapat melihat pesan tiba (simulasi tetap bekerja).</string>
+
+    <string name="sms_button">Izinkan deteksi SMS</string>
+    <string name="sms_already">Deteksi SMS sudah diizinkan.</string>
+    <string name="sms_granted">Deteksi SMS: diizinkan. Pengecilan dimulai segera setelah SMS tiba, sebelum kacamata membacakannya. Isi SMS tidak pernah dibaca.</string>
+    <string name="sms_not_granted">Deteksi SMS: belum diizinkan. Tanpanya, pengecilan SMS hanya dimulai saat notifikasi dan dapat terjadi setelah pembacaan. Izin ini hanya digunakan untuk mengecilkan volume tepat waktu: isi SMS tidak pernah dibaca, disimpan, atau ditampilkan.</string>
+
+    <string name="simulate_button">Simulasikan pesan (pengecilan 6 dtk)</string>
+    <string name="simulation_label">Simulasi</string>
+    <string name="simulate_no_bluetooth">Tidak ada perangkat Bluetooth yang terhubung: hubungkan kacamata Anda, atau hapus centang “Hanya dengan kacamata Bluetooth”.</string>
+    <string name="simulate_failed">Pengecilan tidak dapat diterapkan.</string>
+
+    <string name="journal_title">Jurnal diagnostik (waktu dan jeda yang tepat — tidak pernah berisi isi pesan)</string>
+    <string name="journal_empty">Belum ada pengecilan.</string>
+    <string name="hyperos_note">Di Redmi, penting untuk menghindari keterlambatan: baterai “Tanpa batasan” dan mulai otomatis untuk Volumes, jika tidak HyperOS menunda pendengar dan pengecilan terjadi setelah pembacaan. Jika akses notifikasi ditolak dengan pesan tentang pengaturan terbatas: Pengaturan &gt; Aplikasi &gt; Volumes &gt; ⋮ &gt; “Izinkan pengaturan terbatas”, lalu kembali dan berikan akses.</string>
+
+    <string name="volume_refused">Telepon sedang menolak pengaturan ini untuk saat ini (mode Jangan Ganggu?).</string>
+    <string name="no_default_sound">Tidak ditemukan suara default untuk pengujian ini.</string>
+    <string name="test_sound_failed">Tidak dapat memutar suara pengujian.</string>
+
+    <string name="source_sms_broadcast">siaran SMS</string>
+    <string name="source_notification">notifikasi</string>
+    <string name="source_simulation">simulasi</string>
+    <string name="simulation_suffix"> (simulasi)</string>
+    <string name="extension_suffix">, diperpanjang</string>
+    <string name="journal_no_bluetooth">Peristiwa %1$s (%2$s) pada %3$s: pengecilan dilewati, tidak ada Bluetooth terhubung</string>
+    <string name="journal_manual_new_reference">%1$s: volume diubah secara manual, tingkat baru disimpan sebagai referensi</string>
+    <string name="journal_refused_duck">%1$s: telepon menolak pengecilan</string>
+    <string name="journal_duck">Peristiwa %1$s (%2$s)%3$s pada %4$s, diterima Volumes pada %5$s, pengecilan diterapkan pada %6$s (jeda peristiwa→pengecilan %7$d ms)%8$s: %9$d%% selama %10$d dtk, pemulihan dijadwalkan pada %11$s</string>
+    <string name="duck_toast">Volume dikecilkan menjadi %1$d%% selama %2$d dtk</string>
+    <string name="journal_manual_restore_abandoned">Volume diubah secara manual selama pengecilan: pemulihan dibatalkan, tingkat Anda dipertahankan</string>
+    <string name="journal_restored">Volume dipulihkan pada %1$s (dijadwalkan pada %2$s)</string>
+    <string name="journal_refused_restore">Telepon menolak pemulihan</string>
+</resources>

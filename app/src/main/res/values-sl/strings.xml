@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Vsak drsnik upravlja drug zvok telefona. Znižajte obvestila, ne da bi posegali v glasbo ali YouTube.</string>
+    <string name="language_title">Jezik</string>
+    <string name="language_detected">Samodejno — jezik telefona: %1$s</string>
+    <string name="settings_title">Nastavitve</string>
+    <string name="settings_open">Odpri nastavitve</string>
+    <string name="back_button">Nazaj</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Samodejno znižanje za delovanje potrebuje dovoljenje. Tapnite za odpiranje Nastavitev.</string>
+
+    <string name="stream_notifications">Obvestila</string>
+    <string name="stream_notifications_desc">Sporočila, e-pošta, opozorila aplikacij</string>
+    <string name="stream_media">Mediji</string>
+    <string name="stream_media_desc">Glasba, YouTube, videoposnetki, igre</string>
+    <string name="stream_ringtone">Melodija zvonjenja</string>
+    <string name="stream_ringtone_desc">Dohodni klici</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Alarmi in časovniki</string>
+    <string name="stream_calls">Klici</string>
+    <string name="stream_calls_desc">Glas med telefonskim klicem</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Osveži</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefon je v tihem načinu: obvestila in melodija zvonjenja ne bosta oddajala zvoka, ne glede na drsnik.</string>
+    <string name="mode_vibrate">Telefon je v načinu vibriranja: obvestila in melodija zvonjenja vibrirata brez zvonjenja.</string>
+    <string name="mode_normal">Telefon je v zvočnem načinu.</string>
+
+    <string name="output_bluetooth">Zvočni izhod: Bluetooth. Drsniki upravljajo zvok v tej napravi.</string>
+    <string name="output_bluetooth_named">Zvočni izhod: Bluetooth — %1$s. Drsniki upravljajo zvok v tej napravi.</string>
+    <string name="output_wired">Zvočni izhod: priključene so žične slušalke.</string>
+    <string name="output_speaker">Zvočni izhod: zvočnik telefona.</string>
+
+    <string name="note">Dobro je vedeti: pri nekaterih telefonih proizvajalec poveže obvestila in melodijo zvonjenja. Če premik enega po osvežitvi premakne tudi drugega, ju telefon drži skupaj in nobena aplikacija ju ne more ločiti. Mediji pa ostanejo neodvisni.\n\nBluetooth: drsniki upravljajo aktivni izhod, vključno z očali, gumb Test pa predvaja prek tega izhoda. Nekatere naprave Bluetooth sinhronizirajo lastno glasnost z medijskim tokom (absolutna glasnost): glasba in očala se takrat lahko premikajo skupaj, obvestila pa ostanejo ločeno nastavljiva.</string>
+
+    <string name="auto_title">Samodejno znižanje za sporočila</string>
+    <string name="auto_desc">Ko sporočilo prispe, se glasnost sama zniža, medtem ko ga očala berejo, nato pa se vrne na prejšnjo raven. Tudi glasba ali YouTube med temi nekaj sekundami utihne. Vsebina sporočila se nikoli ne bere, shranjuje ali prikazuje: pri SMS se uporabi samo dogodek prihoda; pri drugih aplikacijah samo dolžina besedila za oceno trajanja.\n\nSMS: z dovoljenjem za SMS v Nastavitvah se znižanje začne takoj, ko SMS prispe, pred obvestilom in torej preden očala začnejo brati. Brez njega lahko znižanje pride po branju.\nWhatsApp in Messenger: signala pred obvestilom ni, Meta AI pa ga prejme hkrati z Volumes. Prvi del branja lahko zato ostane glasen; nobena aplikacija ne more zagotoviti, da bo prva.</string>
+    <string name="auto_enable">Omogoči samodejno znižanje</string>
+    <string name="target_label">Glasnost med branjem</string>
+    <string name="only_bluetooth">Samo z očali Bluetooth</string>
+
+    <string name="access_button">Dovoli dostop do obvestil</string>
+    <string name="access_fallback">Odprite Nastavitve &gt; Aplikacije &gt; Poseben dostop &gt; Dostop do obvestil in omogočite Volumes.</string>
+    <string name="access_granted">Dostop do obvestil: dovoljen. Znižanje lahko zazna dohodna sporočila.</string>
+    <string name="access_not_granted">Dostop do obvestil: še ni dovoljen. Brez njega aplikacija ne vidi prihajajočih sporočil (simulacija še vedno deluje).</string>
+
+    <string name="sms_button">Dovoli zaznavanje SMS</string>
+    <string name="sms_already">Zaznavanje SMS je že dovoljeno.</string>
+    <string name="sms_granted">Zaznavanje SMS: dovoljeno. Znižanje se začne takoj, ko SMS prispe, preden ga očala preberejo. Vsebina SMS se nikoli ne bere.</string>
+    <string name="sms_not_granted">Zaznavanje SMS: še ni dovoljeno. Brez njega se znižanje za SMS začne šele ob obvestilu in lahko pride po branju. To dovoljenje se uporablja samo za pravočasno znižanje glasnosti: vsebina SMS se nikoli ne bere, shranjuje ali prikazuje.</string>
+
+    <string name="simulate_button">Simuliraj sporočilo (znižanje za 6 s)</string>
+    <string name="simulation_label">Simulacija</string>
+    <string name="simulate_no_bluetooth">Nobena naprava Bluetooth ni povezana: povežite očala ali počistite „Samo z očali Bluetooth“.</string>
+    <string name="simulate_failed">Znižanja ni bilo mogoče uporabiti.</string>
+
+    <string name="journal_title">Diagnostični dnevnik (natančni časi in razmiki — nikoli vsebina)</string>
+    <string name="journal_empty">Znižanja še ni.</string>
+    <string name="hyperos_note">Pri Redmiju, nujno, da ne zamuja: baterija „Brez omejitev“ in samodejni zagon za Volumes, sicer HyperOS poslušalca zakasni in znižanje pride po branju. Če je dostop do obvestil zavrnjen s sporočilom o omejenih nastavitvah: Nastavitve &gt; Aplikacije &gt; Volumes &gt; ⋮ &gt; „Dovoli omejene nastavitve“, nato se vrnite in dovolite dostop.</string>
+
+    <string name="volume_refused">Telefon trenutno zavrača to nastavitev (način Ne moti?).</string>
+    <string name="no_default_sound">Za ta test ni bil najden privzeti zvok.</string>
+    <string name="test_sound_failed">Testnega zvoka ni bilo mogoče predvajati.</string>
+
+    <string name="source_sms_broadcast">oddajanje SMS</string>
+    <string name="source_notification">obvestilo</string>
+    <string name="source_simulation">simulacija</string>
+    <string name="simulation_suffix"> (simulacija)</string>
+    <string name="extension_suffix">, podaljšano</string>
+    <string name="journal_no_bluetooth">Dogodek %1$s (%2$s) ob %3$s: znižanje preskočeno, Bluetooth ni povezan</string>
+    <string name="journal_manual_new_reference">%1$s: glasnost spremenjena ročno, nova raven ohranjena kot referenca</string>
+    <string name="journal_refused_duck">%1$s: telefon je zavrnil znižanje</string>
+    <string name="journal_duck">Dogodek %1$s (%2$s)%3$s ob %4$s, Volumes prejel ob %5$s, znižanje uporabljeno ob %6$s (razmik dogodek→znižanje %7$d ms)%8$s: %9$d%% za %10$d s, obnovitev načrtovana ob %11$s</string>
+    <string name="duck_toast">Glasnost znižana na %1$d%% za %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Glasnost med znižanjem spremenjena ročno: obnovitev opuščena, vaša raven se ohrani</string>
+    <string name="journal_restored">Glasnost obnovljena ob %1$s (načrtovano ob %2$s)</string>
+    <string name="journal_refused_restore">Telefon je zavrnil obnovitev</string>
+</resources>

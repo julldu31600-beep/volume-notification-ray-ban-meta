@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Hver glidebryter styrer en annen telefon-lyd. Senk varsler uten å røre musikk eller YouTube.</string>
+    <string name="language_title">Språk</string>
+    <string name="language_detected">Automatisk — telefonspråk: %1$s</string>
+    <string name="settings_title">Innstillinger</string>
+    <string name="settings_open">Åpne innstillinger</string>
+    <string name="back_button">Tilbake</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatisk demping krever en tillatelse for å fungere. Trykk for å åpne Innstillinger.</string>
+
+    <string name="stream_notifications">Varsler</string>
+    <string name="stream_notifications_desc">Meldinger, e-poster, app-varsler</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Musikk, YouTube, videoer, spill</string>
+    <string name="stream_ringtone">Ringetone</string>
+    <string name="stream_ringtone_desc">Innkommende anrop</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Alarmer og tidtakere</string>
+    <string name="stream_calls">Anrop</string>
+    <string name="stream_calls_desc">Stemme under en telefonsamtale</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Oppdater</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefonen er i lydløs modus: varsler og ringetone gir ingen lyd, uansett glidebryteren.</string>
+    <string name="mode_vibrate">Telefonen er i vibrasjonsmodus: varsler og ringetone vibrerer uten å ringe.</string>
+    <string name="mode_normal">Telefonen er i lydmodus.</string>
+
+    <string name="output_bluetooth">Lydutgang: Bluetooth. Glidebryterne styrer lyden i den enheten.</string>
+    <string name="output_bluetooth_named">Lydutgang: Bluetooth — %1$s. Glidebryterne styrer lyden i den enheten.</string>
+    <string name="output_wired">Lydutgang: kablet hodesett tilkoblet.</string>
+    <string name="output_speaker">Lydutgang: telefonens høyttaler.</string>
+
+    <string name="note">Godt å vite: på enkelte telefoner knytter produsenten varsler og ringetone sammen. Hvis flytting av den ene flytter den andre etter en oppdatering, holder telefonen dem sammen, og ingen app kan skille dem. Media forblir likevel uavhengig.\n\nBluetooth: glidebryterne styrer den aktive utgangen, inkludert brillene, og knappen Test spiller av via den utgangen. Enkelte Bluetooth-enheter synkroniserer sitt eget volum med mediastrømmen (absolutt volum): musikk og briller kan da bevege seg sammen, men varsler kan fortsatt justeres separat.</string>
+
+    <string name="auto_title">Automatisk demping for meldinger</string>
+    <string name="auto_desc">Når en melding ankommer, senkes volumet av seg selv mens brillene leser den opp, og går deretter tilbake til det tidligere nivået. Musikk eller YouTube dempes også i de få sekundene. Meldingens innhold leses, lagres eller vises aldri: for en SMS brukes kun ankomsthendelsen; for andre apper kun tekstlengden for å anslå varigheten.\n\nSMS: med SMS-tillatelsen i Innstillinger starter dempingen så snart SMS-en ankommer, før varselet og dermed før brillene begynner å lese. Uten den kan dempingen komme etter opplesingen.\nWhatsApp og Messenger: det finnes intet signal før varselet, og Meta AI mottar det samtidig med Volumes. Den første delen av opplesingen kan derfor forbli høy; ingen app kan garantere å nå det først.</string>
+    <string name="auto_enable">Aktiver automatisk demping</string>
+    <string name="target_label">Volum under opplesing</string>
+    <string name="only_bluetooth">Kun med Bluetooth-briller</string>
+
+    <string name="access_button">Gi tilgang til varsler</string>
+    <string name="access_fallback">Åpne Innstillinger &gt; Apper &gt; Spesiell tilgang &gt; Tilgang til varsler, og aktiver deretter Volumes.</string>
+    <string name="access_granted">Tilgang til varsler: gitt. Dempingen kan oppdage innkommende meldinger.</string>
+    <string name="access_not_granted">Tilgang til varsler: ennå ikke gitt. Uten den kan appen ikke se meldinger ankomme (simuleringen fungerer fortsatt).</string>
+
+    <string name="sms_button">Tillat SMS-oppdagelse</string>
+    <string name="sms_already">SMS-oppdagelse er allerede tillatt.</string>
+    <string name="sms_granted">SMS-oppdagelse: tillatt. Dempingen starter så snart SMS-en ankommer, før brillene leser den opp. SMS-innhold leses aldri.</string>
+    <string name="sms_not_granted">SMS-oppdagelse: ennå ikke tillatt. Uten den starter SMS-dempingen først ved varselet og kan komme etter opplesingen. Denne tillatelsen brukes kun til å senke volumet i tide: SMS-innhold leses, lagres eller vises aldri.</string>
+
+    <string name="simulate_button">Simuler en melding (6 s demping)</string>
+    <string name="simulation_label">Simulering</string>
+    <string name="simulate_no_bluetooth">Ingen Bluetooth-enhet er tilkoblet: koble til brillene dine, eller fjern avmerkingen for «Kun med Bluetooth-briller».</string>
+    <string name="simulate_failed">Dempingen kunne ikke brukes.</string>
+
+    <string name="journal_title">Diagnoselogg (nøyaktige tider og intervaller — aldri innhold)</string>
+    <string name="journal_empty">Ingen demping ennå.</string>
+    <string name="hyperos_note">På en Redmi, avgjørende for ikke å komme for sent: batteri «Ingen begrensninger» og autostart for Volumes, ellers forsinker HyperOS lytteren, og dempingen kommer etter opplesingen. Hvis tilgang til varsler avvises med en melding om begrensede innstillinger: Innstillinger &gt; Apper &gt; Volumes &gt; ⋮ &gt; «Tillat begrensede innstillinger», og gå deretter tilbake og gi tilgang.</string>
+
+    <string name="volume_refused">Telefonen avviser denne innstillingen akkurat nå (Ikke forstyrr-modus?).</string>
+    <string name="no_default_sound">Ingen standardlyd funnet for denne testen.</string>
+    <string name="test_sound_failed">Testlyden kunne ikke spilles av.</string>
+
+    <string name="source_sms_broadcast">SMS-utsending</string>
+    <string name="source_notification">varsel</string>
+    <string name="source_simulation">simulering</string>
+    <string name="simulation_suffix"> (simulering)</string>
+    <string name="extension_suffix">, forlenget</string>
+    <string name="journal_no_bluetooth">Hendelse %1$s (%2$s) kl. %3$s: demping hoppet over, ingen Bluetooth tilkoblet</string>
+    <string name="journal_manual_new_reference">%1$s: volum endret manuelt, nytt nivå beholdt som referanse</string>
+    <string name="journal_refused_duck">%1$s: telefonen avviste dempingen</string>
+    <string name="journal_duck">Hendelse %1$s (%2$s)%3$s kl. %4$s, mottatt av Volumes kl. %5$s, demping brukt kl. %6$s (intervall hendelse→demping %7$d ms)%8$s: %9$d%% i %10$d s, gjenoppretting planlagt kl. %11$s</string>
+    <string name="duck_toast">Volum senket til %1$d%% i %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volum endret manuelt under dempingen: gjenoppretting oppgitt, nivået ditt beholdes</string>
+    <string name="journal_restored">Volum gjenopprettet kl. %1$s (planlagt kl. %2$s)</string>
+    <string name="journal_refused_restore">Telefonen avviste gjenopprettingen</string>
+</resources>

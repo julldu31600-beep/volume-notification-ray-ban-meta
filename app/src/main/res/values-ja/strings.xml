@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">各スライダーは携帯電話の異なる音を調整します。音楽や YouTube に影響を与えずに通知を下げられます。</string>
+
+    <string name="language_title">言語</string>
+    <string name="language_detected">自動 — 携帯電話の言語: %1$s</string>
+    <string name="settings_title">設定</string>
+    <string name="settings_open">設定を開く</string>
+    <string name="back_button">戻る</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">自動音量低下には権限が必要です。タップして設定を開いてください。</string>
+
+    <string name="stream_notifications">通知</string>
+    <string name="stream_notifications_desc">メッセージ、メール、アプリのアラート</string>
+    <string name="stream_media">メディア</string>
+    <string name="stream_media_desc">音楽、YouTube、動画、ゲーム</string>
+    <string name="stream_ringtone">着信音</string>
+    <string name="stream_ringtone_desc">着信</string>
+    <string name="stream_alarm">アラーム</string>
+    <string name="stream_alarm_desc">アラームとタイマー</string>
+    <string name="stream_calls">通話</string>
+    <string name="stream_calls_desc">電話通話中の音声</string>
+
+    <string name="test_button">テスト</string>
+    <string name="refresh_button">更新</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">携帯電話はマナーモードです。スライダーの表示にかかわらず、通知と着信音は鳴りません。</string>
+    <string name="mode_vibrate">携帯電話はバイブレーションモードです。通知と着信音は鳴らずに振動します。</string>
+    <string name="mode_normal">携帯電話は音声モードです。</string>
+
+    <string name="output_bluetooth">音声出力: Bluetooth。スライダーはそのデバイスの音を調整します。</string>
+    <string name="output_bluetooth_named">音声出力: Bluetooth — %1$s。スライダーはそのデバイスの音を調整します。</string>
+    <string name="output_wired">音声出力: 有線ヘッドセット接続中。</string>
+    <string name="output_speaker">音声出力: 携帯電話のスピーカー。</string>
+
+    <string name="note">知っておくとよいこと: 一部の携帯電話では、メーカーが通知と着信音を連動させています。更新後に一方を動かすともう一方も動く場合、携帯電話が両者を連動させており、どのアプリでも分離できません。ただしメディアは独立したままです。\n\nBluetooth: スライダーは眼鏡を含む有効な出力を調整し、テストボタンはその出力から再生します。一部の Bluetooth デバイスは自身の音量をメディアストリームと同期します（絶対音量）。その場合、音楽と眼鏡が一緒に動くことがありますが、通知は別々に調整できます。</string>
+
+    <string name="auto_title">メッセージの自動音量低下</string>
+    <string name="auto_desc">メッセージが届くと、眼鏡が読み上げる間、音量が自動的に下がり、その後元のレベルに戻ります。その数秒間は音楽や YouTube も小さくなります。メッセージの内容が読み取られたり、保存されたり、表示されたりすることは決してありません。SMS では到着イベントのみを使用し、他のアプリでは継続時間を推定するためにテキストの長さのみを使用します。\n\nSMS: 設定で SMS 権限がある場合、SMS が届いた直後、通知の前、つまり眼鏡が読み上げを始める前に音量低下が始まります。権限がない場合、音量低下が読み上げの後になることがあります。\nWhatsApp と Messenger: 通知より早い信号はなく、Meta AI は Volumes と同時に通知を受け取ります。そのため読み上げの最初の部分が大きいままになることがあります。先に処理できることを保証できるアプリはありません。</string>
+    <string name="auto_enable">自動音量低下を有効にする</string>
+    <string name="target_label">読み上げ中の音量</string>
+    <string name="only_bluetooth">Bluetooth 眼鏡の場合のみ</string>
+
+    <string name="access_button">通知アクセスを許可する</string>
+    <string name="access_fallback">設定 &gt; アプリ &gt; 特別なアクセス &gt; 通知アクセスを開き、Volumes を有効にしてください。</string>
+    <string name="access_granted">通知アクセス: 許可済み。音量低下は着信メッセージを検出できます。</string>
+    <string name="access_not_granted">通知アクセス: まだ許可されていません。許可がないと、アプリはメッセージの到着を検出できません（シミュレーションは動作します）。</string>
+
+    <string name="sms_button">SMS 検出を許可する</string>
+    <string name="sms_already">SMS 検出はすでに許可されています。</string>
+    <string name="sms_granted">SMS 検出: 許可済み。SMS が届いた直後、眼鏡が読み上げる前に音量低下が始まります。SMS の内容が読み取られることは決してありません。</string>
+    <string name="sms_not_granted">SMS 検出: まだ許可されていません。許可がないと、SMS の音量低下は通知時にのみ始まり、読み上げの後になることがあります。この権限は音量を間に合うように下げるためだけに使用されます。SMS の内容が読み取られたり、保存されたり、表示されたりすることは決してありません。</string>
+
+    <string name="simulate_button">メッセージをシミュレート（6 秒間低下）</string>
+    <string name="simulation_label">シミュレーション</string>
+    <string name="simulate_no_bluetooth">Bluetooth デバイスが接続されていません。眼鏡を接続するか、「Bluetooth 眼鏡の場合のみ」のチェックを外してください。</string>
+    <string name="simulate_failed">音量低下を適用できませんでした。</string>
+
+    <string name="journal_title">診断ジャーナル（正確な時刻と間隔 — 内容は決して含みません）</string>
+    <string name="journal_empty">まだ音量低下はありません。</string>
+    <string name="hyperos_note">Redmi では、遅れないために不可欠です。Volumes のバッテリーを「制限なし」にし、自動起動を有効にしてください。そうしないと HyperOS がリスナーを遅らせ、音量低下が読み上げの後になります。制限付き設定に関するメッセージで通知アクセスが拒否された場合: 設定 &gt; アプリ &gt; Volumes &gt; ⋮ &gt; 「制限付き設定を許可」を開き、戻ってアクセスを許可してください。</string>
+
+    <string name="volume_refused">携帯電話は現在この設定を拒否しています（おやすみモードですか？）。</string>
+    <string name="no_default_sound">このテストのデフォルト音が見つかりませんでした。</string>
+    <string name="test_sound_failed">テスト音を再生できませんでした。</string>
+
+    <string name="source_sms_broadcast">SMS ブロードキャスト</string>
+    <string name="source_notification">通知</string>
+    <string name="source_simulation">シミュレーション</string>
+    <string name="simulation_suffix"> （シミュレーション）</string>
+    <string name="extension_suffix">、延長済み</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) イベント %3$s: 音量低下をスキップ、Bluetooth 未接続</string>
+    <string name="journal_manual_new_reference">%1$s: 音量を手動で変更、新しいレベルを基準として保持</string>
+    <string name="journal_refused_duck">%1$s: 携帯電話が音量低下を拒否しました</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s イベント %4$s、Volumes が %5$s に受信、音量低下を %6$s に適用（イベント→低下の間隔 %7$d ms）%8$s: %9$d%% を %10$d 秒、復元予定 %11$s</string>
+    <string name="duck_toast">音量を %1$d%% に %2$d 秒間下げました</string>
+    <string name="journal_manual_restore_abandoned">音量低下中に手動で音量を変更: 復元を中止し、あなたのレベルを保持します</string>
+    <string name="journal_restored">音量を %1$s に復元しました（予定 %2$s）</string>
+    <string name="journal_refused_restore">携帯電話が復元を拒否しました</string>
+</resources>

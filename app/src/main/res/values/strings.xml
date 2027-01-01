@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Default language: English. French lives in values-fr.
-     In automatic mode Android picks French on a French phone and
-     English everywhere else; the in-app selector can force either. -->
+<!-- Default language: English, also the fallback for any phone
+     language without its own values-<locale> folder. Since v1.4 the
+     language is always automatic: the app follows the phone. -->
 <resources>
     <string name="app_name">Volumes</string>
 
     <string name="intro">Each slider controls a different phone sound. Lower notifications without touching music or YouTube.</string>
 
     <string name="language_title">Language</string>
-    <string name="language_auto">Automatic (phone language)</string>
-    <string name="language_french">Français</string>
-    <string name="language_english">English</string>
+    <string name="language_detected">Automatic — phone language: %1$s</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_open">Open settings</string>
+    <string name="back_button">Back</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatic ducking needs a permission to work. Tap to open Settings.</string>
 
     <string name="stream_notifications">Notifications</string>
     <string name="stream_notifications_desc">Messages, e-mails, app alerts</string>
@@ -40,7 +43,7 @@
     <string name="note">Good to know: on some phones, the manufacturer links notifications and ringtone. If moving one moves the other after a refresh, the phone keeps them together and no app can separate them. Media, however, stays independent.\n\nBluetooth: the sliders control the active output, glasses included, and the Test button plays through that output. Some Bluetooth devices sync their own volume with the media stream (absolute volume): music and glasses can then move together, but notifications remain adjustable separately.</string>
 
     <string name="auto_title">Automatic ducking for messages</string>
-    <string name="auto_desc">When a message arrives, the volume drops by itself while the glasses read it out, then returns to where it was. Music or YouTube dips too during those few seconds. Message content is never read, stored or displayed: for an SMS, only the arrival event is used; for other apps, only the text length is used to estimate the duration.\n\nSMS: with the SMS permission below, the duck starts as soon as the SMS arrives, before the notification and therefore before the glasses start reading. Without it, the duck may land after the readout.\nWhatsApp and Messenger: there is no signal earlier than the notification, and Meta AI receives it at the same time as Volumes. The first part of the readout may therefore stay loud; no app can guarantee getting there first.</string>
+    <string name="auto_desc">When a message arrives, the volume drops by itself while the glasses read it out, then returns to where it was. Music or YouTube dips too during those few seconds. Message content is never read, stored or displayed: for an SMS, only the arrival event is used; for other apps, only the text length is used to estimate the duration.\n\nSMS: with the SMS permission in Settings, the duck starts as soon as the SMS arrives, before the notification and therefore before the glasses start reading. Without it, the duck may land after the readout.\nWhatsApp and Messenger: there is no signal earlier than the notification, and Meta AI receives it at the same time as Volumes. The first part of the readout may therefore stay loud; no app can guarantee getting there first.</string>
     <string name="auto_enable">Enable automatic ducking</string>
     <string name="target_label">Volume during readout</string>
     <string name="only_bluetooth">Only with Bluetooth glasses</string>

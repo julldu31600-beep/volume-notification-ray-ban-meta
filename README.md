@@ -5,11 +5,15 @@
 An Android app that temporarily lowers the Bluetooth/media volume when a
 message arrives, so smart-glasses message readout stays discreet.
 
-**Version 1.3** adds a bilingual interface (English/French): the app
-follows your phone language automatically — French on a French phone,
-English otherwise — and a language selector in the app
-(Automatic / Français / English) can force either one. Nothing else
-changed: same detection, same ducking, same restore.
+**Version 1.4** simplifies the main screen to the five volume sliders,
+the automatic-ducking switch and its level slider. Everything else —
+which apps trigger the duck, the Bluetooth-only option, the simulation
+button, permissions, the diagnostic journal and tips — now lives behind
+the small gear icon at the top right. The language is always automatic
+(the phone language, no selector) and the interface is translated into
+48 languages: English, French, Spanish, Portuguese, German, Italian, Dutch, Polish, Russian, Ukrainian, Turkish, Arabic, Persian, Hebrew, Hindi, Bengali, Urdu, Tamil, Telugu, Simplified Chinese, Traditional Chinese, Japanese, Korean, Vietnamese, Thai, Indonesian, Malay, Tagalog, Swahili, Greek, Czech, Slovak, Hungarian, Romanian, Bulgarian, Serbian, Croatian, Slovenian, Danish, Swedish, Norwegian, Finnish, Estonian, Latvian, Lithuanian, Catalan, Basque and Galician. Any other phone language falls back to
+English. Nothing else changed: same detection, same ducking, same
+restore.
 
 ## The problem
 
@@ -69,7 +73,7 @@ landed about 2 seconds *after* the SMS readout had finished — useless.
   the SMS broadcast, so they fall back to the notification path, with the
   same limitation as WhatsApp.
 
-A timestamped diagnostic journal in the app records event time, when
+A timestamped diagnostic journal in Settings (gear icon) records event time, when
 Volumes received it, when the duck was applied, and the gap in
 milliseconds — the decisive proof on your device.
 
@@ -124,13 +128,13 @@ build-tools 34.0.0 and platform android-34.
 ANDROID_HOME=$HOME/Android/Sdk bash build.sh
 ```
 
-The APK lands in `build/volumes-v1-3.apk`, signed with a local debug
+The APK lands in `build/volumes-v1-4.apk`, signed with a local debug
 keystore generated on first run (`debug.keystore`, standard debug
 passwords). Everyone signs with their own key; keep the same keystore to
 install later builds over earlier ones. A debug-signed APK is for personal
 testing, not the Play Store.
 
-Install it with `adb install build/volumes-v1-3.apk`, or copy it to the
+Install it with `adb install build/volumes-v1-4.apk`, or copy it to the
 phone and open it from the file manager (allow installation from that
 source; expect a Play Protect prompt for a sideloaded app).
 
@@ -158,8 +162,8 @@ table:
 - Per-app or per-contact duck levels, quiet hours, duck only above a
   media-volume threshold.
 - A Gradle build and a signed release APK for non-developers.
-- More translations: the UI is bilingual English/French since 1.3;
-  other languages are welcome.
+- More translations: the UI covers 48 languages since 1.4;
+  corrections and other languages are welcome.
 
 ## License
 

@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Langue française. L'anglais est la langue par défaut (values) ;
-     en mode automatique, Android choisit le français sur un téléphone
-     en français et l'anglais ailleurs. Le sélecteur dans l'app peut
-     forcer l'une ou l'autre. -->
+<!-- Langue française. Depuis la v1.4, la langue est toujours
+     automatique : l'app suit celle du téléphone, repli anglais. -->
 <resources>
     <string name="app_name">Volumes</string>
 
     <string name="intro">Chaque curseur règle un son différent du téléphone. Baisse les notifications sans toucher à la musique ou à YouTube.</string>
 
     <string name="language_title">Langue</string>
-    <string name="language_auto">Automatique (langue du téléphone)</string>
-    <string name="language_french">Français</string>
-    <string name="language_english">English</string>
+    <string name="language_detected">Automatique — langue du téléphone : %1$s</string>
+    <string name="settings_title">Réglages</string>
+    <string name="settings_open">Ouvrir les réglages</string>
+    <string name="back_button">Retour</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">La baisse automatique a besoin d’une autorisation pour fonctionner. Touche ici pour ouvrir les réglages.</string>
 
     <string name="stream_notifications">Notifications</string>
     <string name="stream_notifications_desc">Messages, e-mails, alertes des applications</string>
@@ -41,7 +42,7 @@
     <string name="note">À savoir : sur certains téléphones, le constructeur lie les notifications et la sonnerie. Si bouger l’un bouge l’autre après actualisation, c’est le téléphone qui les garde ensemble, et aucune application ne peut les séparer. Le média, lui, reste indépendant.\n\nBluetooth : les curseurs règlent la sortie active, lunettes comprises, et le bouton Tester joue dans cette sortie. Certains appareils Bluetooth synchronisent leur propre volume avec le flux média (volume absolu) : la musique et les lunettes peuvent alors bouger ensemble, mais les notifications restent réglables séparément.</string>
 
     <string name="auto_title">Baisse automatique messages</string>
-    <string name="auto_desc">Quand un message arrive, le volume baisse tout seul le temps que les lunettes le lisent, puis revient comme avant. La musique ou YouTube baisse aussi pendant ces quelques secondes. Le contenu des messages n’est jamais lu, stocké ni affiché : pour un SMS, seul l’événement d’arrivée est utilisé ; pour les autres applications, seule la longueur du texte sert à estimer la durée.\n\nSMS : avec la permission SMS ci-dessous, la baisse part dès l’arrivée du SMS, avant la notification et donc avant la lecture des lunettes. Sans elle, la baisse risque d’arriver après la lecture.\nWhatsApp et Messenger : il n’existe pas de signal plus précoce que la notification, et Meta AI la reçoit en même temps que Volumes. La première partie de la lecture peut donc rester forte ; aucune application ne peut garantir de passer avant.</string>
+    <string name="auto_desc">Quand un message arrive, le volume baisse tout seul le temps que les lunettes le lisent, puis revient comme avant. La musique ou YouTube baisse aussi pendant ces quelques secondes. Le contenu des messages n’est jamais lu, stocké ni affiché : pour un SMS, seul l’événement d’arrivée est utilisé ; pour les autres applications, seule la longueur du texte sert à estimer la durée.\n\nSMS : avec la permission SMS dans les réglages, la baisse part dès l’arrivée du SMS, avant la notification et donc avant la lecture des lunettes. Sans elle, la baisse risque d’arriver après la lecture.\nWhatsApp et Messenger : il n’existe pas de signal plus précoce que la notification, et Meta AI la reçoit en même temps que Volumes. La première partie de la lecture peut donc rester forte ; aucune application ne peut garantir de passer avant.</string>
     <string name="auto_enable">Activer la baisse automatique</string>
     <string name="target_label">Volume pendant la lecture</string>
     <string name="only_bluetooth">Seulement avec les lunettes Bluetooth</string>

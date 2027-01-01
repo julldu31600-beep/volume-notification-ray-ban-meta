@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Jeder Regler steuert einen anderen Klang des Telefons. Senke Benachrichtigungen, ohne Musik oder YouTube anzufassen.</string>
+
+    <string name="language_title">Sprache</string>
+    <string name="language_detected">Automatisch — Telefonsprache: %1$s</string>
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_open">Einstellungen öffnen</string>
+    <string name="back_button">Zurück</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Die automatische Absenkung braucht eine Berechtigung, um zu funktionieren. Tippe, um die Einstellungen zu öffnen.</string>
+
+    <string name="stream_notifications">Benachrichtigungen</string>
+    <string name="stream_notifications_desc">Nachrichten, E-Mails, App-Hinweise</string>
+    <string name="stream_media">Medien</string>
+    <string name="stream_media_desc">Musik, YouTube, Videos, Spiele</string>
+    <string name="stream_ringtone">Klingelton</string>
+    <string name="stream_ringtone_desc">Eingehende Anrufe</string>
+    <string name="stream_alarm">Wecker</string>
+    <string name="stream_alarm_desc">Weckzeiten und Timer</string>
+    <string name="stream_calls">Anrufe</string>
+    <string name="stream_calls_desc">Stimme während eines Telefonanrufs</string>
+
+    <string name="test_button">Testen</string>
+    <string name="refresh_button">Aktualisieren</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefon im Stummmodus: Benachrichtigungen und Klingelton geben keinen Ton von sich, egal, was der Regler zeigt.</string>
+    <string name="mode_vibrate">Telefon im Vibrationsmodus: Benachrichtigungen und Klingelton vibrieren, ohne zu klingeln.</string>
+    <string name="mode_normal">Telefon im Tonmodus.</string>
+
+    <string name="output_bluetooth">Audioausgabe: Bluetooth. Die Regler steuern den Ton in diesem Gerät.</string>
+    <string name="output_bluetooth_named">Audioausgabe: Bluetooth — %1$s. Die Regler steuern den Ton in diesem Gerät.</string>
+    <string name="output_wired">Audioausgabe: kabelgebundenes Headset verbunden.</string>
+    <string name="output_speaker">Audioausgabe: Telefonlautsprecher.</string>
+
+    <string name="note">Gut zu wissen: Bei manchen Telefonen koppelt der Hersteller Benachrichtigungen und Klingelton. Wenn sich nach dem Aktualisieren der andere mitbewegt, hält das Telefon sie zusammen, und keine App kann sie trennen. Medien bleiben dagegen unabhängig.\n\nBluetooth: Die Regler steuern die aktive Ausgabe, Brille eingeschlossen, und die Schaltfläche Testen spielt den Ton über diese Ausgabe ab. Manche Bluetooth-Geräte synchronisieren ihre eigene Lautstärke mit dem Medienkanal (absolute Lautstärke): Musik und Brille können sich dann gemeinsam bewegen, Benachrichtigungen lassen sich aber weiterhin getrennt einstellen.</string>
+
+    <string name="auto_title">Automatische Absenkung für Nachrichten</string>
+    <string name="auto_desc">Wenn eine Nachricht eintrifft, sinkt die Lautstärke von selbst, während die Brille sie vorliest, und kehrt danach zum vorherigen Wert zurück. Auch Musik oder YouTube wird in diesen wenigen Sekunden leiser. Der Inhalt von Nachrichten wird nie gelesen, gespeichert oder angezeigt: Bei einer SMS wird nur das Ankunftsereignis verwendet; bei anderen Apps nur die Textlänge, um die Dauer zu schätzen.\n\nSMS: Mit der SMS-Berechtigung in den Einstellungen beginnt die Absenkung, sobald die SMS eintrifft, vor der Benachrichtigung und damit vor dem Vorlesen durch die Brille. Ohne sie kann die Absenkung erst nach dem Vorlesen einsetzen.\nWhatsApp und Messenger: Es gibt kein Signal vor der Benachrichtigung, und Meta AI erhält sie zur selben Zeit wie Volumes. Der erste Teil des Vorlesens kann daher laut bleiben; keine App kann garantieren, früher da zu sein.</string>
+    <string name="auto_enable">Automatische Absenkung aktivieren</string>
+    <string name="target_label">Lautstärke während des Vorlesens</string>
+    <string name="only_bluetooth">Nur mit Bluetooth-Brille</string>
+
+    <string name="access_button">Benachrichtigungszugriff gewähren</string>
+    <string name="access_fallback">Öffne Einstellungen &gt; Apps &gt; Spezieller Zugriff &gt; Benachrichtigungszugriff und aktiviere Volumes.</string>
+    <string name="access_granted">Benachrichtigungszugriff: gewährt. Die Absenkung kann eingehende Nachrichten erkennen.</string>
+    <string name="access_not_granted">Benachrichtigungszugriff: noch nicht gewährt. Ohne ihn kann die App eintreffende Nachrichten nicht sehen (die Simulation funktioniert weiterhin).</string>
+
+    <string name="sms_button">SMS-Erkennung erlauben</string>
+    <string name="sms_already">Die SMS-Erkennung ist bereits erlaubt.</string>
+    <string name="sms_granted">SMS-Erkennung: erlaubt. Die Absenkung beginnt, sobald die SMS eintrifft, vor dem Vorlesen durch die Brille. Der Inhalt von SMS wird nie gelesen.</string>
+    <string name="sms_not_granted">SMS-Erkennung: noch nicht erlaubt. Ohne sie beginnt die SMS-Absenkung erst bei der Benachrichtigung und kann nach dem Vorlesen einsetzen. Diese Berechtigung dient nur dazu, die Lautstärke rechtzeitig zu senken: Der Inhalt von SMS wird nie gelesen, gespeichert oder angezeigt.</string>
+
+    <string name="simulate_button">Nachricht simulieren (6 s Absenkung)</string>
+    <string name="simulation_label">Simulation</string>
+    <string name="simulate_no_bluetooth">Kein Bluetooth-Gerät verbunden: Verbinde deine Brille oder deaktiviere „Nur mit Bluetooth-Brille“.</string>
+    <string name="simulate_failed">Die Absenkung konnte nicht angewendet werden.</string>
+
+    <string name="journal_title">Diagnoseprotokoll (genaue Zeiten und Abstände — nie Inhalte)</string>
+    <string name="journal_empty">Noch keine Absenkung.</string>
+    <string name="hyperos_note">Auf einem Redmi unerlässlich, um nicht zu spät zu kommen: Akku „Keine Einschränkungen“ und Autostart für Volumes, sonst verzögert HyperOS den Empfänger und die Absenkung setzt erst nach dem Vorlesen ein. Wenn der Benachrichtigungszugriff mit einer Meldung über eingeschränkte Einstellungen verweigert wird: Einstellungen &gt; Apps &gt; Volumes &gt; ⋮ &gt; „Eingeschränkte Einstellungen zulassen“, dann zurückkehren und den Zugriff gewähren.</string>
+
+    <string name="volume_refused">Das Telefon lehnt diese Einstellung im Moment ab (Modus „Nicht stören“?).</string>
+    <string name="no_default_sound">Kein Standardton für diesen Test gefunden.</string>
+    <string name="test_sound_failed">Der Testton konnte nicht abgespielt werden.</string>
+
+    <string name="source_sms_broadcast">SMS-Broadcast</string>
+    <string name="source_notification">Benachrichtigung</string>
+    <string name="source_simulation">Simulation</string>
+    <string name="simulation_suffix"> (Simulation)</string>
+    <string name="extension_suffix">, verlängert</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) Ereignis um %3$s: Absenkung übersprungen, kein Bluetooth verbunden</string>
+    <string name="journal_manual_new_reference">%1$s: Lautstärke von Hand geändert, neuer Wert als Referenz übernommen</string>
+    <string name="journal_refused_duck">%1$s: Das Telefon hat die Absenkung abgelehnt</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s Ereignis um %4$s, von Volumes empfangen um %5$s, Absenkung angewendet um %6$s (Abstand Ereignis→Absenkung %7$d ms)%8$s: %9$d%% für %10$d s, Wiederherstellung geplant für %11$s</string>
+    <string name="duck_toast">Lautstärke auf %1$d%% für %2$d s gesenkt</string>
+    <string name="journal_manual_restore_abandoned">Lautstärke während der Absenkung von Hand geändert: Wiederherstellung abgebrochen, dein Wert bleibt</string>
+    <string name="journal_restored">Lautstärke um %1$s wiederhergestellt (geplant für %2$s)</string>
+    <string name="journal_refused_restore">Das Telefon hat die Wiederherstellung abgelehnt</string>
+</resources>

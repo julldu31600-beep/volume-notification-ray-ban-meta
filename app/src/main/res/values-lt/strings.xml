@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Kiekvienas slankiklis valdo skirtingą telefono garsą. Sumažinkite pranešimus neliesdami muzikos ar YouTube.</string>
+
+    <string name="language_title">Kalba</string>
+    <string name="language_detected">Automatiškai — telefono kalba: %1$s</string>
+    <string name="settings_title">Nustatymai</string>
+    <string name="settings_open">Atidaryti nustatymus</string>
+    <string name="back_button">Atgal</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatiniam prislopinimui veikti reikia leidimo. Bakstelėkite, kad atidarytumėte nustatymus.</string>
+
+    <string name="stream_notifications">Pranešimai</string>
+    <string name="stream_notifications_desc">Žinutės, el. laiškai, programėlių įspėjimai</string>
+    <string name="stream_media">Medija</string>
+    <string name="stream_media_desc">Muzika, YouTube, vaizdo įrašai, žaidimai</string>
+    <string name="stream_ringtone">Skambutis</string>
+    <string name="stream_ringtone_desc">Įeinantys skambučiai</string>
+    <string name="stream_alarm">Žadintuvas</string>
+    <string name="stream_alarm_desc">Žadintuvai ir laikmačiai</string>
+    <string name="stream_calls">Skambučiai</string>
+    <string name="stream_calls_desc">Balsas telefoninio pokalbio metu</string>
+
+    <string name="test_button">Testuoti</string>
+    <string name="refresh_button">Atnaujinti</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefonas tylos režimu: pranešimai ir skambutis neskleis garso, kad ir ką rodytų slankiklis.</string>
+    <string name="mode_vibrate">Telefonas vibravimo režimu: pranešimai ir skambutis vibruoja neskambėdami.</string>
+    <string name="mode_normal">Telefonas garso režimu.</string>
+
+    <string name="output_bluetooth">Garso išvestis: Bluetooth. Slankikliai valdo garsą tame įrenginyje.</string>
+    <string name="output_bluetooth_named">Garso išvestis: Bluetooth — %1$s. Slankikliai valdo garsą tame įrenginyje.</string>
+    <string name="output_wired">Garso išvestis: prijungtos laidinės ausinės.</string>
+    <string name="output_speaker">Garso išvestis: telefono garsiakalbis.</string>
+
+    <string name="note">Naudinga žinoti: kai kuriuose telefonuose gamintojas susieja pranešimus ir skambutį. Jei pajudinus vieną po atnaujinimo pajuda ir kitas, telefonas juos laiko kartu ir jokia programėlė negali jų atskirti. Medija vis dėlto lieka nepriklausoma.\n\nBluetooth: slankikliai valdo aktyvią išvestį, įskaitant akinius, o mygtukas Testuoti groja per tą išvestį. Kai kurie Bluetooth įrenginiai sinchronizuoja savo garsumą su medijos srautu (absoliutus garsumas): muzika ir akiniai tada gali judėti kartu, bet pranešimus vis tiek galima reguliuoti atskirai.</string>
+
+    <string name="auto_title">Automatinis žinučių prislopinimas</string>
+    <string name="auto_desc">Atėjus žinutei, garsumas pats sumažėja, kol akiniai ją skaito, o paskui grįžta į buvusį lygį. Muzika ar YouTube tomis keliomis sekundėmis taip pat prislopsta. Žinutės turinys niekada neskaitomas, nesaugomas ir nerodomas: SMS atveju naudojamas tik gavimo įvykis; kitų programėlių atveju trukmei įvertinti naudojamas tik teksto ilgis.\n\nSMS: turint SMS leidimą nustatymuose, prislopinimas prasideda vos atėjus SMS, prieš pranešimą ir taigi prieš akiniams pradedant skaityti. Be jo prislopinimas gali ateiti po perskaitymo.\nWhatsApp ir Messenger: nėra ankstesnio signalo už pranešimą, o Meta AI jį gauna tuo pačiu metu kaip Volumes. Perskaitymo pradžia todėl gali likti garsi; jokia programėlė negali garantuoti, kad suspės pirma.</string>
+    <string name="auto_enable">Įjungti automatinį prislopinimą</string>
+    <string name="target_label">Garsumas skaitymo metu</string>
+    <string name="only_bluetooth">Tik su Bluetooth akiniais</string>
+
+    <string name="access_button">Suteikti prieigą prie pranešimų</string>
+    <string name="access_fallback">Atidarykite Nustatymai &gt; Programėlės &gt; Speciali prieiga &gt; Prieiga prie pranešimų, tada įjunkite Volumes.</string>
+    <string name="access_granted">Prieiga prie pranešimų: suteikta. Prislopinimas gali aptikti gaunamas žinutes.</string>
+    <string name="access_not_granted">Prieiga prie pranešimų: dar nesuteikta. Be jos programėlė negali matyti ateinančių žinučių (simuliacija vis tiek veikia).</string>
+
+    <string name="sms_button">Leisti SMS aptikimą</string>
+    <string name="sms_already">SMS aptikimas jau leidžiamas.</string>
+    <string name="sms_granted">SMS aptikimas: leidžiamas. Prislopinimas prasideda vos atėjus SMS, prieš akiniams ją perskaitant. SMS turinys niekada neskaitomas.</string>
+    <string name="sms_not_granted">SMS aptikimas: dar neleidžiamas. Be jo SMS prislopinimas prasideda tik ties pranešimu ir gali ateiti po perskaitymo. Šis leidimas naudojamas tik garsumui laiku sumažinti: SMS turinys niekada neskaitomas, nesaugomas ir nerodomas.</string>
+
+    <string name="simulate_button">Simuliuoti žinutę (6 s prislopinimas)</string>
+    <string name="simulation_label">Simuliacija</string>
+    <string name="simulate_no_bluetooth">Neprijungtas joks Bluetooth įrenginys: prijunkite akinius arba nuimkite žymėjimą “Tik su Bluetooth akiniais”.</string>
+    <string name="simulate_failed">Prislopinimo nepavyko pritaikyti.</string>
+
+    <string name="journal_title">Diagnostikos žurnalas (tikslūs laikai ir tarpai — niekada turinys)</string>
+    <string name="journal_empty">Prislopinimo dar nebuvo.</string>
+    <string name="hyperos_note">Redmi telefone, kad nebūtų vėluojama, būtina: baterija “Be apribojimų” ir Volumes automatinis paleidimas, kitaip HyperOS vėluoja klausytoją ir prislopinimas ateina po perskaitymo. Jei prieiga prie pranešimų atmetama su žinute apie ribotus nustatymus: Nustatymai &gt; Programėlės &gt; Volumes &gt; ⋮ &gt; “Leisti ribotus nustatymus”, tada grįžkite ir suteikite prieigą.</string>
+
+    <string name="volume_refused">Telefonas šiuo metu atsisako šio nustatymo (režimas “Netrukdyti”?).</string>
+    <string name="no_default_sound">Šiam testui nerasta numatytojo garso.</string>
+    <string name="test_sound_failed">Nepavyko paleisti testo garso.</string>
+
+    <string name="source_sms_broadcast">SMS transliacija</string>
+    <string name="source_notification">pranešimas</string>
+    <string name="source_simulation">simuliacija</string>
+    <string name="simulation_suffix"> (simuliacija)</string>
+    <string name="extension_suffix">, pratęsta</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) įvykis %3$s: prislopinimas praleistas, Bluetooth neprijungtas</string>
+    <string name="journal_manual_new_reference">%1$s: garsumas pakeistas ranka, naujas lygis paliktas atskaitos lygiu</string>
+    <string name="journal_refused_duck">%1$s: telefonas atmetė prislopinimą</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s įvykis %4$s, Volumes gavo %5$s, prislopinimas pritaikytas %6$s (tarpas įvykis→prislopinimas %7$d ms)%8$s: %9$d%% %10$d s, atkūrimas numatytas %11$s</string>
+    <string name="duck_toast">Garsumas sumažintas iki %1$d%% %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Garsumas prislopinimo metu pakeistas ranka: atkūrimo atsisakyta, jūsų lygis paliktas</string>
+    <string name="journal_restored">Garsumas atkurtas %1$s (numatyta %2$s)</string>
+    <string name="journal_refused_restore">Telefonas atmetė atkūrimą</string>
+</resources>

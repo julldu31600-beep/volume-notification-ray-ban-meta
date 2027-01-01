@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Varje reglage styr ett annat telefonljud. Sänk aviseringar utan att röra musik eller YouTube.</string>
+    <string name="language_title">Språk</string>
+    <string name="language_detected">Automatiskt — telefonspråk: %1$s</string>
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_open">Öppna inställningar</string>
+    <string name="back_button">Tillbaka</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatisk dämpning kräver en behörighet för att fungera. Tryck för att öppna Inställningar.</string>
+
+    <string name="stream_notifications">Aviseringar</string>
+    <string name="stream_notifications_desc">Meddelanden, e-post, appvarningar</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Musik, YouTube, videor, spel</string>
+    <string name="stream_ringtone">Ringsignal</string>
+    <string name="stream_ringtone_desc">Inkommande samtal</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Alarm och timers</string>
+    <string name="stream_calls">Samtal</string>
+    <string name="stream_calls_desc">Röst under ett telefonsamtal</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Uppdatera</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefonen är i tyst läge: aviseringar och ringsignal ger inget ljud, oavsett reglaget.</string>
+    <string name="mode_vibrate">Telefonen är i vibrationsläge: aviseringar och ringsignal vibrerar utan att ringa.</string>
+    <string name="mode_normal">Telefonen är i ljudläge.</string>
+
+    <string name="output_bluetooth">Ljudutgång: Bluetooth. Reglagen styr ljudet i den enheten.</string>
+    <string name="output_bluetooth_named">Ljudutgång: Bluetooth — %1$s. Reglagen styr ljudet i den enheten.</string>
+    <string name="output_wired">Ljudutgång: trådbundet headset anslutet.</string>
+    <string name="output_speaker">Ljudutgång: telefonens högtalare.</string>
+
+    <string name="note">Bra att veta: på vissa telefoner kopplar tillverkaren samman aviseringar och ringsignal. Om flytt av det ena flyttar det andra efter en uppdatering håller telefonen ihop dem, och ingen app kan separera dem. Media förblir dock oberoende.\n\nBluetooth: reglagen styr den aktiva utgången, inklusive glasögonen, och knappen Test spelar upp via den utgången. Vissa Bluetooth-enheter synkroniserar sin egen volym med mediaströmmen (absolut volym): musik och glasögon kan då röra sig tillsammans, men aviseringar kan fortfarande justeras separat.</string>
+
+    <string name="auto_title">Automatisk dämpning för meddelanden</string>
+    <string name="auto_desc">När ett meddelande anländer sänks volymen av sig själv medan glasögonen läser upp det, och återgår sedan till den tidigare nivån. Musik eller YouTube dämpas också under de få sekunderna. Meddelandets innehåll läses, lagras eller visas aldrig: för ett SMS används endast ankomsthändelsen; för andra appar endast textlängden för att uppskatta varaktigheten.\n\nSMS: med SMS-behörigheten i Inställningar startar dämpningen så snart SMS:et anländer, före aviseringen och därmed innan glasögonen börjar läsa. Utan den kan dämpningen komma efter uppläsningen.\nWhatsApp och Messenger: det finns ingen signal före aviseringen, och Meta AI tar emot den samtidigt som Volumes. Den första delen av uppläsningen kan därför förbli hög; ingen app kan garantera att hinna först.</string>
+    <string name="auto_enable">Aktivera automatisk dämpning</string>
+    <string name="target_label">Volym under uppläsning</string>
+    <string name="only_bluetooth">Endast med Bluetooth-glasögon</string>
+
+    <string name="access_button">Ge åtkomst till aviseringar</string>
+    <string name="access_fallback">Öppna Inställningar &gt; Appar &gt; Särskild åtkomst &gt; Åtkomst till aviseringar och aktivera sedan Volumes.</string>
+    <string name="access_granted">Åtkomst till aviseringar: beviljad. Dämpningen kan upptäcka inkommande meddelanden.</string>
+    <string name="access_not_granted">Åtkomst till aviseringar: ännu inte beviljad. Utan den kan appen inte se meddelanden anlända (simuleringen fungerar fortfarande).</string>
+
+    <string name="sms_button">Tillåt SMS-upptäckt</string>
+    <string name="sms_already">SMS-upptäckt är redan tillåten.</string>
+    <string name="sms_granted">SMS-upptäckt: tillåten. Dämpningen startar så snart SMS:et anländer, innan glasögonen läser upp det. SMS-innehåll läses aldrig.</string>
+    <string name="sms_not_granted">SMS-upptäckt: ännu inte tillåten. Utan den startar SMS-dämpningen först vid aviseringen och kan komma efter uppläsningen. Denna behörighet används endast för att sänka volymen i tid: SMS-innehåll läses, lagras eller visas aldrig.</string>
+
+    <string name="simulate_button">Simulera ett meddelande (6 s dämpning)</string>
+    <string name="simulation_label">Simulering</string>
+    <string name="simulate_no_bluetooth">Ingen Bluetooth-enhet är ansluten: anslut dina glasögon eller avmarkera ”Endast med Bluetooth-glasögon”.</string>
+    <string name="simulate_failed">Dämpningen kunde inte tillämpas.</string>
+
+    <string name="journal_title">Diagnostikjournal (exakta tider och intervall — aldrig innehåll)</string>
+    <string name="journal_empty">Ingen dämpning ännu.</string>
+    <string name="hyperos_note">På en Redmi, avgörande för att inte komma för sent: batteri ”Inga begränsningar” och autostart för Volumes, annars fördröjer HyperOS lyssnaren och dämpningen kommer efter uppläsningen. Om åtkomst till aviseringar nekas med ett meddelande om begränsade inställningar: Inställningar &gt; Appar &gt; Volumes &gt; ⋮ &gt; ”Tillåt begränsade inställningar”, gå sedan tillbaka och bevilja åtkomst.</string>
+
+    <string name="volume_refused">Telefonen nekar denna inställning just nu (läget Stör ej?).</string>
+    <string name="no_default_sound">Inget standardljud hittades för detta test.</string>
+    <string name="test_sound_failed">Testljudet kunde inte spelas upp.</string>
+
+    <string name="source_sms_broadcast">SMS-utsändning</string>
+    <string name="source_notification">avisering</string>
+    <string name="source_simulation">simulering</string>
+    <string name="simulation_suffix"> (simulering)</string>
+    <string name="extension_suffix">, förlängd</string>
+    <string name="journal_no_bluetooth">Händelse %1$s (%2$s) kl. %3$s: dämpning hoppades över, ingen Bluetooth ansluten</string>
+    <string name="journal_manual_new_reference">%1$s: volym ändrad manuellt, ny nivå behålls som referens</string>
+    <string name="journal_refused_duck">%1$s: telefonen nekade dämpningen</string>
+    <string name="journal_duck">Händelse %1$s (%2$s)%3$s kl. %4$s, mottagen av Volumes kl. %5$s, dämpning tillämpad kl. %6$s (intervall händelse→dämpning %7$d ms)%8$s: %9$d%% i %10$d s, återställning planerad kl. %11$s</string>
+    <string name="duck_toast">Volym sänkt till %1$d%% i %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volym ändrad manuellt under dämpningen: återställning övergiven, din nivå behålls</string>
+    <string name="journal_restored">Volym återställd kl. %1$s (planerad kl. %2$s)</string>
+    <string name="journal_refused_restore">Telefonen nekade återställningen</string>
+</resources>

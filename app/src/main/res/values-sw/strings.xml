@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kiswahili. Tangu v1.4, lugha ni ya kiotomatiki kila wakati:
+     programu hufuata simu, Kiingereza ni mbadala. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Kila kitelezaji hudhibiti sauti tofauti ya simu. Punguza arifa bila kugusa muziki au YouTube.</string>
+
+    <string name="language_title">Lugha</string>
+    <string name="language_detected">Kiotomatiki — lugha ya simu: %1$s</string>
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_open">Fungua mipangilio</string>
+    <string name="back_button">Rudi</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Upunguzaji wa kiotomatiki unahitaji ruhusa ili ufanye kazi. Gusa kufungua Mipangilio.</string>
+
+    <string name="stream_notifications">Arifa</string>
+    <string name="stream_notifications_desc">Ujumbe, barua pepe, tahadhari za programu</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Muziki, YouTube, video, michezo</string>
+    <string name="stream_ringtone">Mlio wa simu</string>
+    <string name="stream_ringtone_desc">Simu zinazoingia</string>
+    <string name="stream_alarm">Kengele</string>
+    <string name="stream_alarm_desc">Kengele na vipima muda</string>
+    <string name="stream_calls">Simu</string>
+    <string name="stream_calls_desc">Sauti wakati wa simu</string>
+
+    <string name="test_button">Jaribu</string>
+    <string name="refresh_button">Onyesha upya</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Simu iko katika hali ya kimya: arifa na mlio wa simu havitatoa sauti, chochote kitelezaji kinachosema.</string>
+    <string name="mode_vibrate">Simu iko katika hali ya mtetemo: arifa na mlio wa simu hutetema bila kulia.</string>
+    <string name="mode_normal">Simu iko katika hali ya sauti.</string>
+
+    <string name="output_bluetooth">Pato la sauti: Bluetooth. Vitelezi hudhibiti sauti katika kifaa hicho.</string>
+    <string name="output_bluetooth_named">Pato la sauti: Bluetooth — %1$s. Vitelezi hudhibiti sauti katika kifaa hicho.</string>
+    <string name="output_wired">Pato la sauti: kipokea sauti cha waya kimeunganishwa.</string>
+    <string name="output_speaker">Pato la sauti: kipaza sauti cha simu.</string>
+
+    <string name="note">Vizuri kujua: katika simu zingine, mtengenezaji huunganisha arifa na mlio wa simu. Ikiwa kusogeza kimoja husogeza kingine baada ya kuonyesha upya, simu huviweka pamoja na hakuna programu inayoweza kuvitenganisha. Media, hata hivyo, hubaki huru.\n\nBluetooth: vitelezi hudhibiti pato linalotumika, miwani ikiwemo, na kitufe cha Jaribu hucheza kupitia pato hilo. Baadhi ya vifaa vya Bluetooth husawazisha sauti yao wenyewe na mkondo wa media (sauti kamili): muziki na miwani vinaweza kisha kusogea pamoja, lakini arifa hubaki zinazoweza kurekebishwa kando.</string>
+
+    <string name="auto_title">Upunguzaji wa kiotomatiki kwa ujumbe</string>
+    <string name="auto_desc">Ujumbe unapofika, sauti hushuka yenyewe wakati miwani inausoma, kisha hurudi ilipokuwa. Muziki au YouTube pia hushuka wakati wa sekunde hizo chache. Maudhui ya ujumbe hayasomwi, hayahifadhiwi wala hayaonyeshwi kamwe: kwa SMS, tukio la kuwasili tu hutumiwa; kwa programu zingine, urefu wa maandishi tu hutumiwa kukadiria muda.\n\nSMS: kwa ruhusa ya SMS katika Mipangilio, upunguzaji huanza mara tu SMS inapofika, kabla ya arifa na kwa hivyo kabla miwani haijaanza kusoma. Bila hiyo, upunguzaji unaweza kufika baada ya usomaji.\nWhatsApp na Messenger: hakuna ishara ya mapema kuliko arifa, na Meta AI huipokea wakati uleule kama Volumes. Sehemu ya kwanza ya usomaji kwa hivyo inaweza kubaki na sauti kubwa; hakuna programu inayoweza kuhakikisha kufika kwanza.</string>
+    <string name="auto_enable">Washa upunguzaji wa kiotomatiki</string>
+    <string name="target_label">Sauti wakati wa usomaji</string>
+    <string name="only_bluetooth">Na miwani ya Bluetooth tu</string>
+
+    <string name="access_button">Toa ufikiaji wa arifa</string>
+    <string name="access_fallback">Fungua Mipangilio &gt; Programu &gt; Ufikiaji maalum &gt; Ufikiaji wa arifa, kisha washa Volumes.</string>
+    <string name="access_granted">Ufikiaji wa arifa: umetolewa. Upunguzaji unaweza kugundua ujumbe unaoingia.</string>
+    <string name="access_not_granted">Ufikiaji wa arifa: bado haujotolewa. Bila huo, programu haiwezi kuona ujumbe unaofika (uigaji bado unafanya kazi).</string>
+
+    <string name="sms_button">Ruhusu ugunduzi wa SMS</string>
+    <string name="sms_already">Ugunduzi wa SMS tayari umeruhusiwa.</string>
+    <string name="sms_granted">Ugunduzi wa SMS: umeruhusiwa. Upunguzaji huanza mara tu SMS inapofika, kabla miwani haijaisoma. Maudhui ya SMS hayasomwi kamwe.</string>
+    <string name="sms_not_granted">Ugunduzi wa SMS: bado haujaruhusiwa. Bila huo, upunguzaji wa SMS huanza tu kwenye arifa na unaweza kufika baada ya usomaji. Ruhusa hii hutumiwa tu kupunguza sauti kwa wakati: maudhui ya SMS hayasomwi, hayahifadhiwi wala hayaonyeshwi kamwe.</string>
+
+    <string name="simulate_button">Iga ujumbe (upunguzaji wa s 6)</string>
+    <string name="simulation_label">Uigaji</string>
+    <string name="simulate_no_bluetooth">Hakuna kifaa cha Bluetooth kilichounganishwa: unganisha miwani yako, au ondoa tiki kwenye “Na miwani ya Bluetooth tu”.</string>
+    <string name="simulate_failed">Upunguzaji haukuweza kutumika.</string>
+
+    <string name="journal_title">Jarida la uchunguzi (nyakati na mapengo sahihi — kamwe si maudhui)</string>
+    <string name="journal_empty">Bado hakuna upunguzaji.</string>
+    <string name="hyperos_note">Kwenye Redmi, muhimu kuepuka kuchelewa: betri “Hakuna vizuizi” na kuanza kiotomatiki kwa Volumes, vinginevyo HyperOS huchelewesha msikilizaji na upunguzaji hufika baada ya usomaji. Ikiwa ufikiaji wa arifa umekataliwa na ujumbe kuhusu mipangilio iliyozuiliwa: Mipangilio &gt; Programu &gt; Volumes &gt; ⋮ &gt; “Ruhusu mipangilio iliyozuiliwa”, kisha rudi na utoe ufikiaji.</string>
+
+    <string name="volume_refused">Simu inakataa mpangilio huu kwa sasa (hali ya Usisumbue?).</string>
+    <string name="no_default_sound">Hakuna sauti chaguo-msingi iliyopatikana kwa jaribio hili.</string>
+    <string name="test_sound_failed">Haikuweza kucheza sauti ya jaribio.</string>
+
+    <string name="source_sms_broadcast">Utangazaji wa SMS</string>
+    <string name="source_notification">arifa</string>
+    <string name="source_simulation">uigaji</string>
+    <string name="simulation_suffix"> (uigaji)</string>
+    <string name="extension_suffix">, umeongezwa muda</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) tukio saa %3$s: upunguzaji umerukwa, hakuna Bluetooth iliyounganishwa</string>
+    <string name="journal_manual_new_reference">%1$s: sauti imebadilishwa kwa mkono, kiwango kipya kimewekwa kama rejeleo</string>
+    <string name="journal_refused_duck">%1$s: simu imekataa upunguzaji</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s tukio saa %4$s, limepokelewa na Volumes saa %5$s, upunguzaji umetumika saa %6$s (pengo la tukio→upunguzaji %7$d ms)%8$s: %9$d%% kwa s %10$d, urejeshaji umepangwa saa %11$s</string>
+    <string name="duck_toast">Sauti imepunguzwa hadi %1$d%% kwa s %2$d</string>
+    <string name="journal_manual_restore_abandoned">Sauti imebadilishwa kwa mkono wakati wa upunguzaji: urejeshaji umeachwa, kiwango chako kimehifadhiwa</string>
+    <string name="journal_restored">Sauti imerejeshwa saa %1$s (ilipangwa kwa %2$s)</string>
+    <string name="journal_refused_restore">Simu imekataa urejeshaji</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">각 슬라이더는 휴대폰의 서로 다른 소리를 조절합니다. 음악이나 YouTube에 영향을 주지 않고 알림을 낮추세요.</string>
+
+    <string name="language_title">언어</string>
+    <string name="language_detected">자동 — 휴대폰 언어: %1$s</string>
+    <string name="settings_title">설정</string>
+    <string name="settings_open">설정 열기</string>
+    <string name="back_button">뒤로</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">자동 볼륨 낮추기가 작동하려면 권한이 필요합니다. 눌러서 설정을 여세요.</string>
+
+    <string name="stream_notifications">알림</string>
+    <string name="stream_notifications_desc">메시지, 이메일, 앱 알림</string>
+    <string name="stream_media">미디어</string>
+    <string name="stream_media_desc">음악, YouTube, 동영상, 게임</string>
+    <string name="stream_ringtone">벨소리</string>
+    <string name="stream_ringtone_desc">수신 통화</string>
+    <string name="stream_alarm">알람</string>
+    <string name="stream_alarm_desc">알람 및 타이머</string>
+    <string name="stream_calls">통화</string>
+    <string name="stream_calls_desc">전화 통화 중 음성</string>
+
+    <string name="test_button">테스트</string>
+    <string name="refresh_button">새로고침</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">휴대폰이 무음 모드입니다. 슬라이더 표시와 관계없이 알림과 벨소리가 울리지 않습니다.</string>
+    <string name="mode_vibrate">휴대폰이 진동 모드입니다. 알림과 벨소리가 울리지 않고 진동합니다.</string>
+    <string name="mode_normal">휴대폰이 소리 모드입니다.</string>
+
+    <string name="output_bluetooth">오디오 출력: Bluetooth. 슬라이더는 해당 기기의 소리를 조절합니다.</string>
+    <string name="output_bluetooth_named">오디오 출력: Bluetooth — %1$s. 슬라이더는 해당 기기의 소리를 조절합니다.</string>
+    <string name="output_wired">오디오 출력: 유선 헤드셋이 연결되었습니다.</string>
+    <string name="output_speaker">오디오 출력: 휴대폰 스피커.</string>
+
+    <string name="note">알아두세요. 일부 휴대폰에서는 제조업체가 알림과 벨소리를 연결합니다. 새로고침 후 하나를 움직이면 다른 하나도 움직인다면 휴대폰이 둘을 함께 유지하는 것이며 어떤 앱도 분리할 수 없습니다. 그러나 미디어는 독립적으로 유지됩니다.\n\nBluetooth: 슬라이더는 안경을 포함한 활성 출력을 조절하며 테스트 버튼은 해당 출력으로 재생됩니다. 일부 Bluetooth 기기는 자체 볼륨을 미디어 스트림과 동기화합니다(절대 볼륨). 그러면 음악과 안경이 함께 움직일 수 있지만 알림은 별도로 조절할 수 있습니다.</string>
+
+    <string name="auto_title">메시지 자동 볼륨 낮추기</string>
+    <string name="auto_desc">메시지가 도착하면 안경이 읽어 주는 동안 볼륨이 자동으로 낮아졌다가 원래 수준으로 돌아갑니다. 그 몇 초 동안 음악이나 YouTube도 작아집니다. 메시지 내용은 절대 읽거나 저장하거나 표시하지 않습니다. SMS는 도착 이벤트만 사용하고 다른 앱은 지속 시간을 추정하기 위해 텍스트 길이만 사용합니다.\n\nSMS: 설정에서 SMS 권한이 있으면 SMS가 도착하는 즉시, 알림 전, 즉 안경이 읽기 시작하기 전에 볼륨 낮추기가 시작됩니다. 권한이 없으면 볼륨 낮추기가 읽은 뒤에 적용될 수 있습니다.\nWhatsApp 및 Messenger: 알림보다 이른 신호가 없으며 Meta AI는 Volumes와 동시에 알림을 받습니다. 따라서 읽기의 첫 부분이 크게 남아 있을 수 있습니다. 어떤 앱도 먼저 처리한다고 보장할 수 없습니다.</string>
+    <string name="auto_enable">자동 볼륨 낮추기 활성화</string>
+    <string name="target_label">읽기 중 볼륨</string>
+    <string name="only_bluetooth">Bluetooth 안경에서만</string>
+
+    <string name="access_button">알림 접근 권한 부여</string>
+    <string name="access_fallback">설정 &gt; 앱 &gt; 특수 접근 &gt; 알림 접근을 열고 Volumes를 활성화하세요.</string>
+    <string name="access_granted">알림 접근: 부여됨. 볼륨 낮추기가 수신 메시지를 감지할 수 있습니다.</string>
+    <string name="access_not_granted">알림 접근: 아직 부여되지 않음. 권한이 없으면 앱이 메시지 도착을 볼 수 없습니다(시뮬레이션은 여전히 작동합니다).</string>
+
+    <string name="sms_button">SMS 감지 허용</string>
+    <string name="sms_already">SMS 감지가 이미 허용되었습니다.</string>
+    <string name="sms_granted">SMS 감지: 허용됨. SMS가 도착하는 즉시, 안경이 읽기 전에 볼륨 낮추기가 시작됩니다. SMS 내용은 절대 읽지 않습니다.</string>
+    <string name="sms_not_granted">SMS 감지: 아직 허용되지 않음. 권한이 없으면 SMS 볼륨 낮추기는 알림 시에만 시작되어 읽은 뒤에 적용될 수 있습니다. 이 권한은 제때 볼륨을 낮추는 데만 사용됩니다. SMS 내용은 절대 읽거나 저장하거나 표시하지 않습니다.</string>
+
+    <string name="simulate_button">메시지 시뮬레이션(6초 낮추기)</string>
+    <string name="simulation_label">시뮬레이션</string>
+    <string name="simulate_no_bluetooth">연결된 Bluetooth 기기가 없습니다. 안경을 연결하거나 “Bluetooth 안경에서만” 선택을 해제하세요.</string>
+    <string name="simulate_failed">볼륨 낮추기를 적용할 수 없습니다.</string>
+
+    <string name="journal_title">진단 기록(정확한 시간과 간격 — 내용은 절대 포함하지 않음)</string>
+    <string name="journal_empty">아직 볼륨 낮추기가 없습니다.</string>
+    <string name="hyperos_note">Redmi에서 늦지 않으려면 필수입니다. Volumes에 배터리 “제한 없음”과 자동 시작을 설정하세요. 그렇지 않으면 HyperOS가 리스너를 지연시켜 볼륨 낮추기가 읽은 뒤에 적용됩니다. 제한된 설정에 관한 메시지로 알림 접근이 거부되면 설정 &gt; 앱 &gt; Volumes &gt; ⋮ &gt; “제한된 설정 허용”으로 이동한 뒤 돌아와 접근 권한을 부여하세요.</string>
+
+    <string name="volume_refused">휴대폰이 현재 이 설정을 거부하고 있습니다(방해 금지 모드인가요?).</string>
+    <string name="no_default_sound">이 테스트의 기본 소리를 찾을 수 없습니다.</string>
+    <string name="test_sound_failed">테스트 소리를 재생할 수 없습니다.</string>
+
+    <string name="source_sms_broadcast">SMS 브로드캐스트</string>
+    <string name="source_notification">알림</string>
+    <string name="source_simulation">시뮬레이션</string>
+    <string name="simulation_suffix"> (시뮬레이션)</string>
+    <string name="extension_suffix">, 연장됨</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) 이벤트 %3$s: 볼륨 낮추기 건너뜀, Bluetooth 연결 없음</string>
+    <string name="journal_manual_new_reference">%1$s: 볼륨을 수동으로 변경함, 새 수준을 기준으로 유지</string>
+    <string name="journal_refused_duck">%1$s: 휴대폰이 볼륨 낮추기를 거부했습니다</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s 이벤트 %4$s, Volumes가 %5$s에 수신, 볼륨 낮추기 %6$s에 적용(이벤트→낮추기 간격 %7$d ms)%8$s: %9$d%%를 %10$d초, 복원 예정 %11$s</string>
+    <string name="duck_toast">볼륨을 %2$d초 동안 %1$d%%로 낮췄습니다</string>
+    <string name="journal_manual_restore_abandoned">볼륨 낮추기 중 수동으로 볼륨을 변경함: 복원을 중단하고 현재 수준을 유지합니다</string>
+    <string name="journal_restored">볼륨이 %1$s에 복원되었습니다(예정 %2$s)</string>
+    <string name="journal_refused_restore">휴대폰이 복원을 거부했습니다</string>
+</resources>

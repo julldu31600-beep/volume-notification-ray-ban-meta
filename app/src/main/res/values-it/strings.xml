@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Ogni cursore controlla un suono diverso del telefono. Abbassa le notifiche senza toccare la musica o YouTube.</string>
+
+    <string name="language_title">Lingua</string>
+    <string name="language_detected">Automatica — lingua del telefono: %1$s</string>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_open">Apri le impostazioni</string>
+    <string name="back_button">Indietro</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">L\'abbassamento automatico ha bisogno di un\'autorizzazione per funzionare. Tocca per aprire le Impostazioni.</string>
+
+    <string name="stream_notifications">Notifiche</string>
+    <string name="stream_notifications_desc">Messaggi, e-mail, avvisi delle app</string>
+    <string name="stream_media">Multimedia</string>
+    <string name="stream_media_desc">Musica, YouTube, video, giochi</string>
+    <string name="stream_ringtone">Suoneria</string>
+    <string name="stream_ringtone_desc">Chiamate in arrivo</string>
+    <string name="stream_alarm">Sveglia</string>
+    <string name="stream_alarm_desc">Sveglie e timer</string>
+    <string name="stream_calls">Chiamate</string>
+    <string name="stream_calls_desc">Voce durante una telefonata</string>
+
+    <string name="test_button">Prova</string>
+    <string name="refresh_button">Aggiorna</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefono in modalità silenziosa: notifiche e suoneria non emetteranno alcun suono, qualunque cosa indichi il cursore.</string>
+    <string name="mode_vibrate">Telefono in modalità vibrazione: notifiche e suoneria vibrano senza suonare.</string>
+    <string name="mode_normal">Telefono in modalità sonora.</string>
+
+    <string name="output_bluetooth">Uscita audio: Bluetooth. I cursori controllano il suono in quel dispositivo.</string>
+    <string name="output_bluetooth_named">Uscita audio: Bluetooth — %1$s. I cursori controllano il suono in quel dispositivo.</string>
+    <string name="output_wired">Uscita audio: auricolari con filo collegati.</string>
+    <string name="output_speaker">Uscita audio: altoparlante del telefono.</string>
+
+    <string name="note">Da sapere: su alcuni telefoni il produttore collega notifiche e suoneria. Se muovendo l\'uno si muove anche l\'altro dopo un aggiornamento, il telefono li mantiene insieme e nessuna app può separarli. Il multimedia, invece, resta indipendente.\n\nBluetooth: i cursori controllano l\'uscita attiva, occhiali inclusi, e il pulsante Prova riproduce il suono tramite quell\'uscita. Alcuni dispositivi Bluetooth sincronizzano il proprio volume con il canale multimedia (volume assoluto): musica e occhiali possono allora muoversi insieme, ma le notifiche restano regolabili separatamente.</string>
+
+    <string name="auto_title">Abbassamento automatico per i messaggi</string>
+    <string name="auto_desc">Quando arriva un messaggio, il volume si abbassa da solo mentre gli occhiali lo leggono ad alta voce, poi torna com\'era. Anche la musica o YouTube si abbassa per quei pochi secondi. Il contenuto dei messaggi non viene mai letto, salvato o mostrato: per un SMS viene usato solo l\'evento di arrivo; per le altre app, solo la lunghezza del testo per stimare la durata.\n\nSMS: con l\'autorizzazione SMS nelle Impostazioni, l\'abbassamento parte appena arriva l\'SMS, prima della notifica e quindi prima che gli occhiali inizino a leggere. Senza, l\'abbassamento potrebbe arrivare dopo la lettura.\nWhatsApp e Messenger: non esiste alcun segnale prima della notifica, e Meta AI la riceve contemporaneamente a Volumes. La prima parte della lettura potrebbe quindi restare alta; nessuna app può garantire di arrivare prima.</string>
+    <string name="auto_enable">Attiva l\'abbassamento automatico</string>
+    <string name="target_label">Volume durante la lettura</string>
+    <string name="only_bluetooth">Solo con occhiali Bluetooth</string>
+
+    <string name="access_button">Concedi l\'accesso alle notifiche</string>
+    <string name="access_fallback">Apri Impostazioni &gt; App &gt; Accesso speciale &gt; Accesso alle notifiche, poi attiva Volumes.</string>
+    <string name="access_granted">Accesso alle notifiche: concesso. L\'abbassamento può rilevare i messaggi in arrivo.</string>
+    <string name="access_not_granted">Accesso alle notifiche: non ancora concesso. Senza, l\'app non può vedere i messaggi in arrivo (la simulazione continua a funzionare).</string>
+
+    <string name="sms_button">Consenti il rilevamento degli SMS</string>
+    <string name="sms_already">Il rilevamento degli SMS è già consentito.</string>
+    <string name="sms_granted">Rilevamento degli SMS: consentito. L\'abbassamento parte appena arriva l\'SMS, prima che gli occhiali lo leggano ad alta voce. Il contenuto degli SMS non viene mai letto.</string>
+    <string name="sms_not_granted">Rilevamento degli SMS: non ancora consentito. Senza, l\'abbassamento per gli SMS parte solo alla notifica e potrebbe arrivare dopo la lettura. Questa autorizzazione serve solo ad abbassare il volume in tempo: il contenuto degli SMS non viene mai letto, salvato o mostrato.</string>
+
+    <string name="simulate_button">Simula un messaggio (abbassamento di 6 s)</string>
+    <string name="simulation_label">Simulazione</string>
+    <string name="simulate_no_bluetooth">Nessun dispositivo Bluetooth collegato: collega i tuoi occhiali o deseleziona «Solo con occhiali Bluetooth».</string>
+    <string name="simulate_failed">Non è stato possibile applicare l\'abbassamento.</string>
+
+    <string name="journal_title">Registro diagnostico (orari precisi e intervalli — mai contenuti)</string>
+    <string name="journal_empty">Ancora nessun abbassamento.</string>
+    <string name="hyperos_note">Su un Redmi, essenziale per non arrivare in ritardo: batteria «Nessuna restrizione» e avvio automatico per Volumes, altrimenti HyperOS ritarda il ricevitore e l\'abbassamento arriva dopo la lettura. Se l\'accesso alle notifiche viene rifiutato con un messaggio sulle impostazioni limitate: Impostazioni &gt; App &gt; Volumes &gt; ⋮ &gt; «Consenti impostazioni limitate», poi torna indietro e concedi l\'accesso.</string>
+
+    <string name="volume_refused">Il telefono rifiuta questa impostazione per ora (modalità Non disturbare?).</string>
+    <string name="no_default_sound">Nessun suono predefinito trovato per questo test.</string>
+    <string name="test_sound_failed">Impossibile riprodurre il suono di prova.</string>
+
+    <string name="source_sms_broadcast">broadcast SMS</string>
+    <string name="source_notification">notifica</string>
+    <string name="source_simulation">simulazione</string>
+    <string name="simulation_suffix"> (simulazione)</string>
+    <string name="extension_suffix">, prolungato</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) evento alle %3$s: abbassamento saltato, nessun Bluetooth collegato</string>
+    <string name="journal_manual_new_reference">%1$s: volume modificato a mano, nuovo livello mantenuto come riferimento</string>
+    <string name="journal_refused_duck">%1$s: il telefono ha rifiutato l\'abbassamento</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s evento alle %4$s, ricevuto da Volumes alle %5$s, abbassamento applicato alle %6$s (intervallo evento→abbassamento %7$d ms)%8$s: %9$d%% per %10$d s, ripristino programmato alle %11$s</string>
+    <string name="duck_toast">Volume abbassato al %1$d%% per %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volume modificato a mano durante l\'abbassamento: ripristino annullato, il tuo livello viene mantenuto</string>
+    <string name="journal_restored">Volume ripristinato alle %1$s (programmato per le %2$s)</string>
+    <string name="journal_refused_restore">Il telefono ha rifiutato il ripristino</string>
+</resources>

@@ -6,11 +6,14 @@ Une application Android qui baisse temporairement le volume
 Bluetooth/média à l'arrivée d'un message, pour que la lecture des
 messages dans des lunettes connectées reste discrète.
 
-**Version 1.3** : interface bilingue français/anglais. L'application
-suit automatiquement la langue du téléphone — français sur un téléphone
-en français, anglais sinon — et un sélecteur dans l'application
-(Automatique / Français / English) permet de forcer l'une ou l'autre.
-Rien d'autre ne change : même détection, même baisse, même
+**Version 1.4** : l'écran principal ne garde que les cinq curseurs de
+volume, l'interrupteur de baisse automatique et son curseur. Tout le
+reste — applications concernées, option Bluetooth, bouton de simulation,
+autorisations, journal de diagnostic et conseils — passe derrière la
+petite roue crantée en haut à droite. La langue est toujours automatique
+(celle du téléphone, sans sélecteur) et l'interface est traduite en
+48 langues : anglais, français, espagnol, portugais, allemand, italien, néerlandais, polonais, russe, ukrainien, turc, arabe, persan, hébreu, hindi, bengali, ourdou, tamoul, télougou, chinois simplifié, chinois traditionnel, japonais, coréen, vietnamien, thaï, indonésien, malais, tagalog, swahili, grec, tchèque, slovaque, hongrois, roumain, bulgare, serbe, croate, slovène, danois, suédois, norvégien, finnois, estonien, letton, lituanien, catalan, basque et galicien. Toute autre langue du téléphone retombe sur
+l'anglais. Rien d'autre ne change : même détection, même baisse, même
 restauration.
 
 ## Le problème
@@ -75,7 +78,7 @@ la fin de la lecture du SMS — inutile.
   broadcast SMS, on retombe sur la notification, même limite que
   WhatsApp.
 
-Un journal de diagnostic horodaté dans l'application note l'heure de
+Un journal de diagnostic horodaté dans les réglages (roue crantée) note l'heure de
 l'événement, sa réception par Volumes, l'application de la baisse et
 l'écart en millisecondes — la preuve décisive sur votre téléphone.
 
@@ -134,13 +137,13 @@ build-tools 34.0.0 et la plateforme android-34.
 ANDROID_HOME=$HOME/Android/Sdk bash build.sh
 ```
 
-L'APK arrive dans `build/volumes-v1-3.apk`, signé avec un keystore debug
+L'APK arrive dans `build/volumes-v1-4.apk`, signé avec un keystore debug
 local généré au premier lancement (`debug.keystore`, mots de passe debug
 standard). Chacun signe avec sa propre clé ; gardez le même keystore pour
 installer les versions suivantes par-dessus. Un APK signé en debug est
 pour les tests personnels, pas pour le Play Store.
 
-Installez-le avec `adb install build/volumes-v1-3.apk`, ou copiez-le sur
+Installez-le avec `adb install build/volumes-v1-4.apk`, ou copiez-le sur
 le téléphone et ouvrez-le depuis le gestionnaire de fichiers (autoriser
 l'installation depuis cette source ; un avertissement Play Protect est
 normal pour une application installée hors store).
@@ -173,8 +176,8 @@ journal. Idées sur la table :
   calmes, baisse seulement au-delà d'un seuil de volume média.
 - Une compilation Gradle et un APK de release signé pour les
   non-développeurs.
-- Autres traductions : l'interface est bilingue français/anglais
-  depuis la 1.3 ; d'autres langues sont bienvenues.
+- Autres traductions : l'interface couvre 48 langues depuis la 1.4 ;
+  corrections et autres langues sont bienvenues.
 
 ## Licence
 

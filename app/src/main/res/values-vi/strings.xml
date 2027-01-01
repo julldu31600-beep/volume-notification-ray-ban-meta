@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Mỗi thanh trượt điều khiển một âm thanh khác nhau của điện thoại. Giảm thông báo mà không ảnh hưởng đến nhạc hoặc YouTube.</string>
+
+    <string name="language_title">Ngôn ngữ</string>
+    <string name="language_detected">Tự động — ngôn ngữ điện thoại: %1$s</string>
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_open">Mở Cài đặt</string>
+    <string name="back_button">Quay lại</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Giảm âm lượng tự động cần một quyền để hoạt động. Nhấn để mở Cài đặt.</string>
+
+    <string name="stream_notifications">Thông báo</string>
+    <string name="stream_notifications_desc">Tin nhắn, e-mail, cảnh báo ứng dụng</string>
+    <string name="stream_media">Phương tiện</string>
+    <string name="stream_media_desc">Nhạc, YouTube, video, trò chơi</string>
+    <string name="stream_ringtone">Nhạc chuông</string>
+    <string name="stream_ringtone_desc">Cuộc gọi đến</string>
+    <string name="stream_alarm">Báo thức</string>
+    <string name="stream_alarm_desc">Báo thức và bộ hẹn giờ</string>
+    <string name="stream_calls">Cuộc gọi</string>
+    <string name="stream_calls_desc">Giọng nói trong cuộc gọi điện thoại</string>
+
+    <string name="test_button">Kiểm tra</string>
+    <string name="refresh_button">Làm mới</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Điện thoại ở chế độ im lặng: thông báo và nhạc chuông sẽ không phát âm thanh, bất kể thanh trượt hiển thị gì.</string>
+    <string name="mode_vibrate">Điện thoại ở chế độ rung: thông báo và nhạc chuông rung mà không đổ chuông.</string>
+    <string name="mode_normal">Điện thoại ở chế độ âm thanh.</string>
+
+    <string name="output_bluetooth">Đầu ra âm thanh: Bluetooth. Các thanh trượt điều khiển âm thanh trong thiết bị đó.</string>
+    <string name="output_bluetooth_named">Đầu ra âm thanh: Bluetooth — %1$s. Các thanh trượt điều khiển âm thanh trong thiết bị đó.</string>
+    <string name="output_wired">Đầu ra âm thanh: đã kết nối tai nghe có dây.</string>
+    <string name="output_speaker">Đầu ra âm thanh: loa điện thoại.</string>
+
+    <string name="note">Cần biết: trên một số điện thoại, nhà sản xuất liên kết thông báo và nhạc chuông. Nếu sau khi làm mới, di chuyển một thanh làm thanh kia di chuyển theo, điện thoại giữ chúng cùng nhau và không ứng dụng nào có thể tách chúng. Tuy nhiên, phương tiện vẫn độc lập.\n\nBluetooth: các thanh trượt điều khiển đầu ra đang hoạt động, bao gồm kính, và nút Kiểm tra phát qua đầu ra đó. Một số thiết bị Bluetooth đồng bộ âm lượng riêng với luồng phương tiện (âm lượng tuyệt đối): nhạc và kính khi đó có thể thay đổi cùng nhau, nhưng thông báo vẫn điều chỉnh riêng được.</string>
+
+    <string name="auto_title">Giảm âm lượng tự động cho tin nhắn</string>
+    <string name="auto_desc">Khi tin nhắn đến, âm lượng tự giảm trong lúc kính đọc tin, rồi trở lại mức trước đó. Nhạc hoặc YouTube cũng nhỏ đi trong vài giây đó. Nội dung tin nhắn không bao giờ bị đọc, lưu trữ hoặc hiển thị: với SMS, chỉ sự kiện đến được sử dụng; với các ứng dụng khác, chỉ độ dài văn bản được dùng để ước tính thời lượng.\n\nSMS: với quyền SMS trong Cài đặt, việc giảm âm lượng bắt đầu ngay khi SMS đến, trước thông báo và do đó trước khi kính bắt đầu đọc. Không có quyền đó, việc giảm có thể đến sau khi đọc.\nWhatsApp và Messenger: không có tín hiệu nào sớm hơn thông báo, và Meta AI nhận thông báo cùng lúc với Volumes. Do đó phần đầu của phần đọc có thể vẫn lớn; không ứng dụng nào có thể đảm bảo đến trước.</string>
+    <string name="auto_enable">Bật giảm âm lượng tự động</string>
+    <string name="target_label">Âm lượng khi đọc</string>
+    <string name="only_bluetooth">Chỉ với kính Bluetooth</string>
+
+    <string name="access_button">Cấp quyền truy cập thông báo</string>
+    <string name="access_fallback">Mở Cài đặt &gt; Ứng dụng &gt; Truy cập đặc biệt &gt; Truy cập thông báo, rồi bật Volumes.</string>
+    <string name="access_granted">Truy cập thông báo: đã cấp. Việc giảm âm lượng có thể phát hiện tin nhắn đến.</string>
+    <string name="access_not_granted">Truy cập thông báo: chưa cấp. Không có quyền này, ứng dụng không thể thấy tin nhắn đến (mô phỏng vẫn hoạt động).</string>
+
+    <string name="sms_button">Cho phép phát hiện SMS</string>
+    <string name="sms_already">Phát hiện SMS đã được cho phép.</string>
+    <string name="sms_granted">Phát hiện SMS: đã cho phép. Việc giảm âm lượng bắt đầu ngay khi SMS đến, trước khi kính đọc. Nội dung SMS không bao giờ bị đọc.</string>
+    <string name="sms_not_granted">Phát hiện SMS: chưa cho phép. Không có quyền này, việc giảm âm lượng SMS chỉ bắt đầu ở thông báo và có thể đến sau khi đọc. Quyền này chỉ dùng để giảm âm lượng kịp thời: nội dung SMS không bao giờ bị đọc, lưu trữ hoặc hiển thị.</string>
+
+    <string name="simulate_button">Mô phỏng tin nhắn (giảm 6 giây)</string>
+    <string name="simulation_label">Mô phỏng</string>
+    <string name="simulate_no_bluetooth">Không có thiết bị Bluetooth nào được kết nối: hãy kết nối kính của bạn, hoặc bỏ chọn “Chỉ với kính Bluetooth”.</string>
+    <string name="simulate_failed">Không thể áp dụng việc giảm âm lượng.</string>
+
+    <string name="journal_title">Nhật ký chẩn đoán (thời gian và khoảng cách chính xác — không bao giờ có nội dung)</string>
+    <string name="journal_empty">Chưa có lần giảm âm lượng nào.</string>
+    <string name="hyperos_note">Trên Redmi, điều cần thiết để tránh đến muộn: pin “Không hạn chế” và tự khởi động cho Volumes, nếu không HyperOS sẽ trì hoãn trình lắng nghe và việc giảm âm lượng đến sau khi đọc. Nếu quyền truy cập thông báo bị từ chối với thông báo về cài đặt bị hạn chế: Cài đặt &gt; Ứng dụng &gt; Volumes &gt; ⋮ &gt; “Cho phép cài đặt bị hạn chế”, rồi quay lại và cấp quyền truy cập.</string>
+
+    <string name="volume_refused">Điện thoại hiện đang từ chối cài đặt này (chế độ Không làm phiền?).</string>
+    <string name="no_default_sound">Không tìm thấy âm thanh mặc định cho kiểm tra này.</string>
+    <string name="test_sound_failed">Không thể phát âm thanh kiểm tra.</string>
+
+    <string name="source_sms_broadcast">phát sóng SMS</string>
+    <string name="source_notification">thông báo</string>
+    <string name="source_simulation">mô phỏng</string>
+    <string name="simulation_suffix"> (mô phỏng)</string>
+    <string name="extension_suffix">, đã kéo dài</string>
+    <string name="journal_no_bluetooth">Sự kiện %1$s (%2$s) lúc %3$s: bỏ qua giảm âm lượng, không có Bluetooth được kết nối</string>
+    <string name="journal_manual_new_reference">%1$s: âm lượng đã thay đổi thủ công, mức mới được giữ làm tham chiếu</string>
+    <string name="journal_refused_duck">%1$s: điện thoại đã từ chối giảm âm lượng</string>
+    <string name="journal_duck">Sự kiện %1$s (%2$s)%3$s lúc %4$s, Volumes nhận lúc %5$s, giảm âm lượng áp dụng lúc %6$s (khoảng cách sự kiện→giảm %7$d ms)%8$s: %9$d%% trong %10$d giây, khôi phục dự kiến lúc %11$s</string>
+    <string name="duck_toast">Đã giảm âm lượng xuống %1$d%% trong %2$d giây</string>
+    <string name="journal_manual_restore_abandoned">Âm lượng đã thay đổi thủ công trong lúc giảm: đã bỏ khôi phục, mức của bạn được giữ nguyên</string>
+    <string name="journal_restored">Âm lượng đã khôi phục lúc %1$s (dự kiến lúc %2$s)</string>
+    <string name="journal_refused_restore">Điện thoại đã từ chối khôi phục</string>
+</resources>

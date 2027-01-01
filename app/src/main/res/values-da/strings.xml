@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Hver skyder styrer en anden telefon-lyd. Sænk notifikationer uden at røre musik eller YouTube.</string>
+    <string name="language_title">Sprog</string>
+    <string name="language_detected">Automatisk — telefonsprog: %1$s</string>
+    <string name="settings_title">Indstillinger</string>
+    <string name="settings_open">Åbn indstillinger</string>
+    <string name="back_button">Tilbage</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatisk dæmpning kræver en tilladelse for at virke. Tryk for at åbne Indstillinger.</string>
+
+    <string name="stream_notifications">Notifikationer</string>
+    <string name="stream_notifications_desc">Beskeder, e-mails, app-advarsler</string>
+    <string name="stream_media">Medier</string>
+    <string name="stream_media_desc">Musik, YouTube, videoer, spil</string>
+    <string name="stream_ringtone">Ringetone</string>
+    <string name="stream_ringtone_desc">Indgående opkald</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Alarmer og timere</string>
+    <string name="stream_calls">Opkald</string>
+    <string name="stream_calls_desc">Stemme under et telefonopkald</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Opdater</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefonen er i lydløs tilstand: notifikationer og ringetone giver ingen lyd, uanset skyderen.</string>
+    <string name="mode_vibrate">Telefonen er i vibrationstilstand: notifikationer og ringetone vibrerer uden at ringe.</string>
+    <string name="mode_normal">Telefonen er i lydtilstand.</string>
+
+    <string name="output_bluetooth">Lydudgang: Bluetooth. Skyderne styrer lyden i den enhed.</string>
+    <string name="output_bluetooth_named">Lydudgang: Bluetooth — %1$s. Skyderne styrer lyden i den enhed.</string>
+    <string name="output_wired">Lydudgang: kablet headset tilsluttet.</string>
+    <string name="output_speaker">Lydudgang: telefonens højttaler.</string>
+
+    <string name="note">Godt at vide: på nogle telefoner knytter producenten notifikationer og ringetone sammen. Hvis flytning af den ene flytter den anden efter en opdatering, holder telefonen dem sammen, og ingen app kan adskille dem. Medier forbliver dog uafhængige.\n\nBluetooth: skyderne styrer den aktive udgang, inklusive brillerne, og knappen Test afspiller via den udgang. Nogle Bluetooth-enheder synkroniserer deres egen lydstyrke med mediestrømmen (absolut lydstyrke): musik og briller kan så bevæge sig sammen, men notifikationer kan stadig justeres separat.</string>
+
+    <string name="auto_title">Automatisk dæmpning ved beskeder</string>
+    <string name="auto_desc">Når en besked ankommer, falder lydstyrken af sig selv, mens brillerne læser den op, og vender derefter tilbage til det tidligere niveau. Musik eller YouTube dæmpes også i de få sekunder. Beskedens indhold læses, gemmes eller vises aldrig: ved en SMS bruges kun ankomsthændelsen; ved andre apps kun tekstlængden til at anslå varigheden.\n\nSMS: med SMS-tilladelsen i Indstillinger starter dæmpningen, så snart SMSen ankommer, før notifikationen og dermed før brillerne begynder at læse. Uden den kan dæmpningen komme efter oplæsningen.\nWhatsApp og Messenger: der findes intet signal før notifikationen, og Meta AI modtager den samtidig med Volumes. Den første del af oplæsningen kan derfor forblive høj; ingen app kan garantere at nå det først.</string>
+    <string name="auto_enable">Aktivér automatisk dæmpning</string>
+    <string name="target_label">Lydstyrke under oplæsning</string>
+    <string name="only_bluetooth">Kun med Bluetooth-briller</string>
+
+    <string name="access_button">Giv adgang til notifikationer</string>
+    <string name="access_fallback">Åbn Indstillinger &gt; Apps &gt; Særlig adgang &gt; Adgang til notifikationer, og aktivér derefter Volumes.</string>
+    <string name="access_granted">Adgang til notifikationer: givet. Dæmpningen kan registrere indgående beskeder.</string>
+    <string name="access_not_granted">Adgang til notifikationer: endnu ikke givet. Uden den kan appen ikke se beskeder ankomme (simuleringen virker stadig).</string>
+
+    <string name="sms_button">Tillad SMS-registrering</string>
+    <string name="sms_already">SMS-registrering er allerede tilladt.</string>
+    <string name="sms_granted">SMS-registrering: tilladt. Dæmpningen starter, så snart SMSen ankommer, før brillerne læser den op. SMS-indhold læses aldrig.</string>
+    <string name="sms_not_granted">SMS-registrering: endnu ikke tilladt. Uden den starter SMS-dæmpningen først ved notifikationen og kan komme efter oplæsningen. Denne tilladelse bruges kun til at sænke lydstyrken i tide: SMS-indhold læses, gemmes eller vises aldrig.</string>
+
+    <string name="simulate_button">Simulér en besked (6 s dæmpning)</string>
+    <string name="simulation_label">Simulering</string>
+    <string name="simulate_no_bluetooth">Ingen Bluetooth-enhed er tilsluttet: tilslut dine briller, eller fjern markeringen i »Kun med Bluetooth-briller«.</string>
+    <string name="simulate_failed">Dæmpningen kunne ikke anvendes.</string>
+
+    <string name="journal_title">Diagnoselog (præcise tidspunkter og intervaller — aldrig indhold)</string>
+    <string name="journal_empty">Ingen dæmpning endnu.</string>
+    <string name="hyperos_note">På en Redmi, afgørende for ikke at komme for sent: batteri »Ingen begrænsninger« og autostart for Volumes, ellers forsinker HyperOS lytteren, og dæmpningen kommer efter oplæsningen. Hvis adgang til notifikationer afvises med en besked om begrænsede indstillinger: Indstillinger &gt; Apps &gt; Volumes &gt; ⋮ &gt; »Tillad begrænsede indstillinger«, og vend derefter tilbage og giv adgang.</string>
+
+    <string name="volume_refused">Telefonen afviser denne indstilling lige nu (tilstanden Forstyr ikke?).</string>
+    <string name="no_default_sound">Ingen standardlyd fundet til denne test.</string>
+    <string name="test_sound_failed">Testlyden kunne ikke afspilles.</string>
+
+    <string name="source_sms_broadcast">SMS-udsendelse</string>
+    <string name="source_notification">notifikation</string>
+    <string name="source_simulation">simulering</string>
+    <string name="simulation_suffix"> (simulering)</string>
+    <string name="extension_suffix">, forlænget</string>
+    <string name="journal_no_bluetooth">Hændelse %1$s (%2$s) kl. %3$s: dæmpning sprunget over, ingen Bluetooth tilsluttet</string>
+    <string name="journal_manual_new_reference">%1$s: lydstyrke ændret manuelt, nyt niveau bevaret som reference</string>
+    <string name="journal_refused_duck">%1$s: telefonen afviste dæmpningen</string>
+    <string name="journal_duck">Hændelse %1$s (%2$s)%3$s kl. %4$s, modtaget af Volumes kl. %5$s, dæmpning anvendt kl. %6$s (interval hændelse→dæmpning %7$d ms)%8$s: %9$d%% i %10$d s, gendannelse planlagt kl. %11$s</string>
+    <string name="duck_toast">Lydstyrke sænket til %1$d%% i %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Lydstyrke ændret manuelt under dæmpningen: gendannelse opgivet, dit niveau bevares</string>
+    <string name="journal_restored">Lydstyrke gendannet kl. %1$s (planlagt kl. %2$s)</string>
+    <string name="journal_refused_restore">Telefonen afviste gendannelsen</string>
+</resources>

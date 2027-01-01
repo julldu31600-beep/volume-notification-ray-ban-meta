@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">แถบเลื่อนแต่ละแถบควบคุมเสียงที่แตกต่างกันของโทรศัพท์ ลดเสียงการแจ้งเตือนโดยไม่กระทบเพลงหรือ YouTube</string>
+
+    <string name="language_title">ภาษา</string>
+    <string name="language_detected">อัตโนมัติ — ภาษาของโทรศัพท์: %1$s</string>
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_open">เปิดการตั้งค่า</string>
+    <string name="back_button">กลับ</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">การลดระดับเสียงอัตโนมัติต้องได้รับอนุญาตจึงจะทำงานได้ แตะเพื่อเปิดการตั้งค่า</string>
+
+    <string name="stream_notifications">การแจ้งเตือน</string>
+    <string name="stream_notifications_desc">ข้อความ อีเมล การแจ้งเตือนของแอป</string>
+    <string name="stream_media">สื่อ</string>
+    <string name="stream_media_desc">เพลง YouTube วิดีโอ เกม</string>
+    <string name="stream_ringtone">เสียงเรียกเข้า</string>
+    <string name="stream_ringtone_desc">สายเรียกเข้า</string>
+    <string name="stream_alarm">นาฬิกาปลุก</string>
+    <string name="stream_alarm_desc">นาฬิกาปลุกและตัวจับเวลา</string>
+    <string name="stream_calls">การโทร</string>
+    <string name="stream_calls_desc">เสียงระหว่างการโทรศัพท์</string>
+
+    <string name="test_button">ทดสอบ</string>
+    <string name="refresh_button">รีเฟรช</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">โทรศัพท์อยู่ในโหมดเงียบ: การแจ้งเตือนและเสียงเรียกเข้าจะไม่มีเสียง ไม่ว่าแถบเลื่อนจะแสดงอะไรก็ตาม</string>
+    <string name="mode_vibrate">โทรศัพท์อยู่ในโหมดสั่น: การแจ้งเตือนและเสียงเรียกเข้าจะสั่นโดยไม่ส่งเสียง</string>
+    <string name="mode_normal">โทรศัพท์อยู่ในโหมดเสียง</string>
+
+    <string name="output_bluetooth">เอาต์พุตเสียง: Bluetooth แถบเลื่อนควบคุมเสียงในอุปกรณ์นั้น</string>
+    <string name="output_bluetooth_named">เอาต์พุตเสียง: Bluetooth — %1$s แถบเลื่อนควบคุมเสียงในอุปกรณ์นั้น</string>
+    <string name="output_wired">เอาต์พุตเสียง: เชื่อมต่อชุดหูฟังแบบมีสายแล้ว</string>
+    <string name="output_speaker">เอาต์พุตเสียง: ลำโพงโทรศัพท์</string>
+
+    <string name="note">ควรรู้: ในโทรศัพท์บางรุ่น ผู้ผลิตเชื่อมโยงการแจ้งเตือนและเสียงเรียกเข้าเข้าด้วยกัน หากหลังรีเฟรช การเลื่อนแถบหนึ่งทำให้อีกแถบเลื่อนตาม โทรศัพท์จะเก็บทั้งสองไว้ด้วยกันและไม่มีแอปใดแยกออกจากกันได้ อย่างไรก็ตาม สื่อยังคงเป็นอิสระ\n\nBluetooth: แถบเลื่อนควบคุมเอาต์พุตที่ใช้งานอยู่ รวมถึงแว่นตา และปุ่มทดสอบจะเล่นผ่านเอาต์พุตนั้น อุปกรณ์ Bluetooth บางเครื่องซิงค์ระดับเสียงของตนเองกับสตรีมสื่อ (ระดับเสียงสัมบูรณ์): เพลงและแว่นตาอาจเลื่อนไปด้วยกัน แต่การแจ้งเตือนยังปรับแยกต่างหากได้</string>
+
+    <string name="auto_title">การลดระดับเสียงอัตโนมัติสำหรับข้อความ</string>
+    <string name="auto_desc">เมื่อข้อความมาถึง ระดับเสียงจะลดลงเองในขณะที่แว่นตาอ่านออกเสียง จากนั้นจะกลับไปสู่ระดับเดิม เพลงหรือ YouTube ก็จะเบาลงในช่วงไม่กี่วินาทีนั้นเช่นกัน เนื้อหาของข้อความจะไม่ถูกอ่าน จัดเก็บ หรือแสดงเลย: สำหรับ SMS จะใช้เฉพาะเหตุการณ์การมาถึงเท่านั้น สำหรับแอปอื่น จะใช้เฉพาะความยาวของข้อความเพื่อประมาณระยะเวลา\n\nSMS: เมื่อได้รับอนุญาต SMS ในการตั้งค่า การลดระดับเสียงจะเริ่มทันทีที่ SMS มาถึง ก่อนการแจ้งเตือนและก่อนที่แว่นตาจะเริ่มอ่าน หากไม่มีสิทธิ์ดังกล่าว การลดระดับเสียงอาจเกิดขึ้นหลังการอ่าน\nWhatsApp และ Messenger: ไม่มีสัญญาณใดเร็วกว่าการแจ้งเตือน และ Meta AI ได้รับการแจ้งเตือนพร้อมกับ Volumes ดังนั้นช่วงแรกของการอ่านอาจยังคงดังอยู่ ไม่มีแอปใดรับประกันได้ว่าจะจัดการได้ก่อน</string>
+    <string name="auto_enable">เปิดใช้การลดระดับเสียงอัตโนมัติ</string>
+    <string name="target_label">ระดับเสียงระหว่างการอ่าน</string>
+    <string name="only_bluetooth">เฉพาะเมื่อใช้แว่นตา Bluetooth</string>
+
+    <string name="access_button">อนุญาตการเข้าถึงการแจ้งเตือน</string>
+    <string name="access_fallback">เปิดการตั้งค่า &gt; แอป &gt; การเข้าถึงพิเศษ &gt; การเข้าถึงการแจ้งเตือน แล้วเปิดใช้ Volumes</string>
+    <string name="access_granted">การเข้าถึงการแจ้งเตือน: อนุญาตแล้ว การลดระดับเสียงสามารถตรวจจับข้อความขาเข้าได้</string>
+    <string name="access_not_granted">การเข้าถึงการแจ้งเตือน: ยังไม่อนุญาต หากไม่มีสิทธิ์นี้ แอปจะไม่สามารถเห็นข้อความที่มาถึงได้ (การจำลองยังคงใช้งานได้)</string>
+
+    <string name="sms_button">อนุญาตการตรวจจับ SMS</string>
+    <string name="sms_already">อนุญาตการตรวจจับ SMS แล้ว</string>
+    <string name="sms_granted">การตรวจจับ SMS: อนุญาตแล้ว การลดระดับเสียงจะเริ่มทันทีที่ SMS มาถึง ก่อนที่แว่นตาจะอ่านออกเสียง เนื้อหาของ SMS จะไม่ถูกอ่านเลย</string>
+    <string name="sms_not_granted">การตรวจจับ SMS: ยังไม่อนุญาต หากไม่มีสิทธิ์นี้ การลดระดับเสียงสำหรับ SMS จะเริ่มที่การแจ้งเตือนเท่านั้น และอาจเกิดขึ้นหลังการอ่าน สิทธิ์นี้ใช้เพื่อลดระดับเสียงให้ทันเวลาเท่านั้น: เนื้อหาของ SMS จะไม่ถูกอ่าน จัดเก็บ หรือแสดงเลย</string>
+
+    <string name="simulate_button">จำลองข้อความ (ลดเสียง 6 วินาที)</string>
+    <string name="simulation_label">การจำลอง</string>
+    <string name="simulate_no_bluetooth">ไม่มีอุปกรณ์ Bluetooth เชื่อมต่ออยู่: เชื่อมต่อแว่นตาของคุณ หรือยกเลิกการเลือก “เฉพาะเมื่อใช้แว่นตา Bluetooth”</string>
+    <string name="simulate_failed">ไม่สามารถใช้การลดระดับเสียงได้</string>
+
+    <string name="journal_title">บันทึกการวินิจฉัย (เวลาและช่วงห่างที่แม่นยำ — ไม่มีเนื้อหาเลย)</string>
+    <string name="journal_empty">ยังไม่มีการลดระดับเสียง</string>
+    <string name="hyperos_note">บน Redmi จำเป็นเพื่อหลีกเลี่ยงการมาช้า: ตั้งค่าแบตเตอรี่เป็น “ไม่มีข้อจำกัด” และเปิดการเริ่มต้นอัตโนมัติสำหรับ Volumes มิฉะนั้น HyperOS จะหน่วงตัวรับฟังและการลดระดับเสียงจะเกิดขึ้นหลังการอ่าน หากการเข้าถึงการแจ้งเตือนถูกปฏิเสธพร้อมข้อความเกี่ยวกับการตั้งค่าที่ถูกจำกัด: การตั้งค่า &gt; แอป &gt; Volumes &gt; ⋮ &gt; “อนุญาตการตั้งค่าที่ถูกจำกัด” แล้วกลับมาและอนุญาตการเข้าถึง</string>
+
+    <string name="volume_refused">โทรศัพท์กำลังปฏิเสธการตั้งค่านี้ในขณะนี้ (โหมดห้ามรบกวน?)</string>
+    <string name="no_default_sound">ไม่พบเสียงเริ่มต้นสำหรับการทดสอบนี้</string>
+    <string name="test_sound_failed">ไม่สามารถเล่นเสียงทดสอบได้</string>
+
+    <string name="source_sms_broadcast">การแพร่สัญญาณ SMS</string>
+    <string name="source_notification">การแจ้งเตือน</string>
+    <string name="source_simulation">การจำลอง</string>
+    <string name="simulation_suffix"> (การจำลอง)</string>
+    <string name="extension_suffix"> ขยายเวลาแล้ว</string>
+    <string name="journal_no_bluetooth">เหตุการณ์ %1$s (%2$s) เวลา %3$s: ข้ามการลดระดับเสียง ไม่มีการเชื่อมต่อ Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: เปลี่ยนระดับเสียงด้วยตนเอง เก็บระดับใหม่ไว้เป็นค่าอ้างอิง</string>
+    <string name="journal_refused_duck">%1$s: โทรศัพท์ปฏิเสธการลดระดับเสียง</string>
+    <string name="journal_duck">เหตุการณ์ %1$s (%2$s)%3$s เวลา %4$s Volumes ได้รับเวลา %5$s ใช้การลดระดับเสียงเวลา %6$s (ช่วงเหตุการณ์→ลดเสียง %7$d ms)%8$s: %9$d%% เป็นเวลา %10$d วินาที กำหนดคืนค่าเวลา %11$s</string>
+    <string name="duck_toast">ลดระดับเสียงเป็น %1$d%% เป็นเวลา %2$d วินาที</string>
+    <string name="journal_manual_restore_abandoned">เปลี่ยนระดับเสียงด้วยตนเองระหว่างการลดเสียง: ยกเลิกการคืนค่า เก็บระดับของคุณไว้</string>
+    <string name="journal_restored">คืนระดับเสียงเวลา %1$s (กำหนดไว้ %2$s)</string>
+    <string name="journal_refused_restore">โทรศัพท์ปฏิเสธการคืนค่า</string>
+</resources>

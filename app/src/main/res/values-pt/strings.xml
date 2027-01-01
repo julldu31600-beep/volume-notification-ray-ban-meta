@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Cada controlo deslizante regula um som diferente do telemóvel. Baixa as notificações sem mexer na música nem no YouTube.</string>
+
+    <string name="language_title">Idioma</string>
+    <string name="language_detected">Automático — idioma do telemóvel: %1$s</string>
+    <string name="settings_title">Definições</string>
+    <string name="settings_open">Abrir definições</string>
+    <string name="back_button">Voltar</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">A redução automática precisa de uma permissão para funcionar. Toca para abrir as Definições.</string>
+
+    <string name="stream_notifications">Notificações</string>
+    <string name="stream_notifications_desc">Mensagens, e-mails, alertas de aplicações</string>
+    <string name="stream_media">Multimédia</string>
+    <string name="stream_media_desc">Música, YouTube, vídeos, jogos</string>
+    <string name="stream_ringtone">Toque</string>
+    <string name="stream_ringtone_desc">Chamadas recebidas</string>
+    <string name="stream_alarm">Alarme</string>
+    <string name="stream_alarm_desc">Alarmes e temporizadores</string>
+    <string name="stream_calls">Chamadas</string>
+    <string name="stream_calls_desc">Voz durante uma chamada telefónica</string>
+
+    <string name="test_button">Testar</string>
+    <string name="refresh_button">Atualizar</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telemóvel em modo silencioso: as notificações e o toque não emitirão qualquer som, independentemente do controlo.</string>
+    <string name="mode_vibrate">Telemóvel em modo de vibração: as notificações e o toque vibram sem tocar.</string>
+    <string name="mode_normal">Telemóvel em modo de som.</string>
+
+    <string name="output_bluetooth">Saída de áudio: Bluetooth. Os controlos regulam o som desse dispositivo.</string>
+    <string name="output_bluetooth_named">Saída de áudio: Bluetooth — %1$s. Os controlos regulam o som desse dispositivo.</string>
+    <string name="output_wired">Saída de áudio: auscultadores com fio ligados.</string>
+    <string name="output_speaker">Saída de áudio: altifalante do telemóvel.</string>
+
+    <string name="note">Bom saber: em alguns telemóveis, o fabricante liga as notificações ao toque. Se mover um mover o outro depois de atualizar, o telemóvel mantém-nos juntos e nenhuma aplicação os pode separar. A multimédia, porém, continua independente.\n\nBluetooth: os controlos regulam a saída ativa, incluindo os óculos, e o botão Testar reproduz o som por essa saída. Alguns dispositivos Bluetooth sincronizam o seu próprio volume com o canal multimédia (volume absoluto): a música e os óculos podem então mover-se em conjunto, mas as notificações continuam a poder ser ajustadas separadamente.</string>
+
+    <string name="auto_title">Redução automática para mensagens</string>
+    <string name="auto_desc">Quando chega uma mensagem, o volume baixa sozinho enquanto os óculos a leem em voz alta e depois volta ao que estava. A música ou o YouTube também baixa durante esses segundos. O conteúdo das mensagens nunca é lido, guardado nem mostrado: num SMS, só é usado o evento de chegada; noutras aplicações, só o comprimento do texto para estimar a duração.\n\nSMS: com a permissão de SMS nas Definições, a redução começa assim que o SMS chega, antes da notificação e, portanto, antes de os óculos começarem a leitura. Sem ela, a redução pode chegar depois da leitura.\nWhatsApp e Messenger: não há qualquer sinal anterior à notificação, e a Meta AI recebe-a ao mesmo tempo que Volumes. A primeira parte da leitura pode, por isso, continuar alta; nenhuma aplicação pode garantir chegar primeiro.</string>
+    <string name="auto_enable">Ativar a redução automática</string>
+    <string name="target_label">Volume durante a leitura</string>
+    <string name="only_bluetooth">Apenas com óculos Bluetooth</string>
+
+    <string name="access_button">Conceder acesso às notificações</string>
+    <string name="access_fallback">Abre Definições &gt; Aplicações &gt; Acesso especial &gt; Acesso às notificações e ativa Volumes.</string>
+    <string name="access_granted">Acesso às notificações: concedido. A redução pode detetar as mensagens recebidas.</string>
+    <string name="access_not_granted">Acesso às notificações: ainda não concedido. Sem ele, a aplicação não consegue ver as mensagens a chegar (a simulação continua a funcionar).</string>
+
+    <string name="sms_button">Permitir a deteção de SMS</string>
+    <string name="sms_already">A deteção de SMS já está permitida.</string>
+    <string name="sms_granted">Deteção de SMS: permitida. A redução começa assim que o SMS chega, antes de os óculos o lerem em voz alta. O conteúdo dos SMS nunca é lido.</string>
+    <string name="sms_not_granted">Deteção de SMS: ainda não permitida. Sem ela, a redução por SMS só começa com a notificação e pode chegar depois da leitura. Esta permissão só serve para baixar o volume a tempo: o conteúdo dos SMS nunca é lido, guardado nem mostrado.</string>
+
+    <string name="simulate_button">Simular uma mensagem (redução de 6 s)</string>
+    <string name="simulation_label">Simulação</string>
+    <string name="simulate_no_bluetooth">Nenhum dispositivo Bluetooth ligado: liga os teus óculos ou desmarca «Apenas com óculos Bluetooth».</string>
+    <string name="simulate_failed">Não foi possível aplicar a redução.</string>
+
+    <string name="journal_title">Registo de diagnóstico (horas precisas e intervalos — nunca conteúdo)</string>
+    <string name="journal_empty">Ainda não houve nenhuma redução.</string>
+    <string name="hyperos_note">Num Redmi, essencial para não chegar atrasado: bateria «Sem restrições» e arranque automático para Volumes; caso contrário, o HyperOS atrasa o recetor e a redução chega depois da leitura. Se o acesso às notificações for recusado com uma mensagem sobre definições restritas: Definições &gt; Aplicações &gt; Volumes &gt; ⋮ &gt; «Permitir definições restritas», depois volta e concede o acesso.</string>
+
+    <string name="volume_refused">O telemóvel está a recusar esta definição por agora (modo Não incomodar?).</string>
+    <string name="no_default_sound">Não foi encontrado nenhum som predefinido para este teste.</string>
+    <string name="test_sound_failed">Não foi possível reproduzir o som de teste.</string>
+
+    <string name="source_sms_broadcast">difusão SMS</string>
+    <string name="source_notification">notificação</string>
+    <string name="source_simulation">simulação</string>
+    <string name="simulation_suffix"> (simulação)</string>
+    <string name="extension_suffix">, prolongada</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) evento às %3$s: redução ignorada, sem Bluetooth ligado</string>
+    <string name="journal_manual_new_reference">%1$s: volume alterado manualmente, novo nível guardado como referência</string>
+    <string name="journal_refused_duck">%1$s: o telemóvel recusou a redução</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s evento às %4$s, recebido por Volumes às %5$s, redução aplicada às %6$s (intervalo evento→redução %7$d ms)%8$s: %9$d%% durante %10$d s, reposição programada para as %11$s</string>
+    <string name="duck_toast">Volume reduzido para %1$d%% durante %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volume alterado manualmente durante a redução: reposição abandonada, o teu nível é mantido</string>
+    <string name="journal_restored">Volume reposto às %1$s (programado para as %2$s)</string>
+    <string name="journal_refused_restore">O telemóvel recusou a reposição</string>
+</resources>

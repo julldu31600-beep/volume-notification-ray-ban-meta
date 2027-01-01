@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Iga liugur juhib telefoni erinevat heli. Vähenda teavitusi muusikat või YouTube\'i puudutamata.</string>
+
+    <string name="language_title">Keel</string>
+    <string name="language_detected">Automaatne — telefoni keel: %1$s</string>
+    <string name="settings_title">Seaded</string>
+    <string name="settings_open">Ava seaded</string>
+    <string name="back_button">Tagasi</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automaatne vaigistamine vajab töötamiseks luba. Puuduta seadete avamiseks.</string>
+
+    <string name="stream_notifications">Teavitused</string>
+    <string name="stream_notifications_desc">Sõnumid, e-kirjad, rakenduste märguanded</string>
+    <string name="stream_media">Meedia</string>
+    <string name="stream_media_desc">Muusika, YouTube, videod, mängud</string>
+    <string name="stream_ringtone">Helin</string>
+    <string name="stream_ringtone_desc">Sissetulevad kõned</string>
+    <string name="stream_alarm">Äratus</string>
+    <string name="stream_alarm_desc">Äratused ja taimerid</string>
+    <string name="stream_calls">Kõned</string>
+    <string name="stream_calls_desc">Hääl telefonikõne ajal</string>
+
+    <string name="test_button">Testi</string>
+    <string name="refresh_button">Värskenda</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefon on hääletus režiimis: teavitused ja helin ei tee heli, ükskõik mida liugur näitab.</string>
+    <string name="mode_vibrate">Telefon on vibreerimisrežiimis: teavitused ja helin vibreerivad helisemata.</string>
+    <string name="mode_normal">Telefon on helirežiimis.</string>
+
+    <string name="output_bluetooth">Heli väljund: Bluetooth. Liugurid juhivad heli selles seadmes.</string>
+    <string name="output_bluetooth_named">Heli väljund: Bluetooth — %1$s. Liugurid juhivad heli selles seadmes.</string>
+    <string name="output_wired">Heli väljund: juhtmega peakomplekt on ühendatud.</string>
+    <string name="output_speaker">Heli väljund: telefoni kõlar.</string>
+
+    <string name="note">Hea teada: mõnel telefonil seob tootja teavitused ja helina. Kui ühe liigutamine liigutab pärast värskendamist ka teist, hoiab telefon neid koos ja ükski rakendus ei saa neid eraldada. Meedia jääb siiski sõltumatuks.\n\nBluetooth: liugurid juhivad aktiivset väljundit, sealhulgas prille, ja nupp Testi mängib heli selle väljundi kaudu. Mõned Bluetooth-seadmed sünkroonivad oma helitugevuse meediavooga (absoluutne helitugevus): muusika ja prillid võivad siis koos liikuda, kuid teavitusi saab endiselt eraldi reguleerida.</string>
+
+    <string name="auto_title">Sõnumite automaatne vaigistamine</string>
+    <string name="auto_desc">Kui sõnum saabub, langeb helitugevus ise, kuni prillid seda ette loevad, ja naaseb seejärel endisele tasemele. Ka muusika või YouTube vaibub nende mõne sekundi jooksul. Sõnumi sisu ei loeta, salvestata ega kuvata kunagi: SMS-i puhul kasutatakse ainult saabumissündmust; teiste rakenduste puhul kasutatakse ainult teksti pikkust kestuse hindamiseks.\n\nSMS: seadetes antud SMS-loaga algab vaigistamine kohe SMS-i saabumisel, enne teavitust ja seega enne, kui prillid lugema hakkavad. Ilma selleta võib vaigistamine jõuda kohale pärast ettelugemist.\nWhatsApp ja Messenger: teavitusest varasemat signaali ei ole ning Meta AI saab selle samal ajal kui Volumes. Ettelugemise algus võib seega jääda valjuks; ükski rakendus ei saa garanteerida, et jõuab esimesena kohale.</string>
+    <string name="auto_enable">Luba automaatne vaigistamine</string>
+    <string name="target_label">Helitugevus ettelugemise ajal</string>
+    <string name="only_bluetooth">Ainult Bluetooth-prillidega</string>
+
+    <string name="access_button">Anna teavitustele juurdepääs</string>
+    <string name="access_fallback">Ava Seaded &gt; Rakendused &gt; Eriline juurdepääs &gt; Teavitustele juurdepääs ja luba seejärel Volumes.</string>
+    <string name="access_granted">Teavitustele juurdepääs: antud. Vaigistamine saab sissetulevaid sõnumeid tuvastada.</string>
+    <string name="access_not_granted">Teavitustele juurdepääs: veel andmata. Ilma selleta ei näe rakendus sõnumite saabumist (simulatsioon töötab endiselt).</string>
+
+    <string name="sms_button">Luba SMS-i tuvastamine</string>
+    <string name="sms_already">SMS-i tuvastamine on juba lubatud.</string>
+    <string name="sms_granted">SMS-i tuvastamine: lubatud. Vaigistamine algab kohe SMS-i saabumisel, enne kui prillid selle ette loevad. SMS-i sisu ei loeta kunagi.</string>
+    <string name="sms_not_granted">SMS-i tuvastamine: veel lubamata. Ilma selleta algab SMS-i vaigistamine alles teavituse juures ja võib jõuda kohale pärast ettelugemist. Seda luba kasutatakse ainult helitugevuse õigeaegseks vähendamiseks: SMS-i sisu ei loeta, salvestata ega kuvata kunagi.</string>
+
+    <string name="simulate_button">Simuleeri sõnumit (6 s vaigistamine)</string>
+    <string name="simulation_label">Simulatsioon</string>
+    <string name="simulate_no_bluetooth">Ühtegi Bluetooth-seadet pole ühendatud: ühenda prillid või tühista valik “Ainult Bluetooth-prillidega”.</string>
+    <string name="simulate_failed">Vaigistamist ei saanud rakendada.</string>
+
+    <string name="journal_title">Diagnostikapäevik (täpsed ajad ja vahed — mitte kunagi sisu)</string>
+    <string name="journal_empty">Veel pole vaigistamist olnud.</string>
+    <string name="hyperos_note">Redmi puhul on hilinemise vältimiseks hädavajalik: aku “Piiranguteta” ja Volumes\'i automaatne käivitamine, muidu viivitab HyperOS kuulajat ja vaigistamine jõuab kohale pärast ettelugemist. Kui teavitustele juurdepääs lükatakse tagasi piiratud seadete teatega: Seaded &gt; Rakendused &gt; Volumes &gt; ⋮ &gt; “Luba piiratud seaded”, tule seejärel tagasi ja anna juurdepääs.</string>
+
+    <string name="volume_refused">Telefon keeldub praegu sellest seadmest (režiim “Ära sega”?).</string>
+    <string name="no_default_sound">Selle testi jaoks ei leitud vaikimisi heli.</string>
+    <string name="test_sound_failed">Testiheli ei saanud esitada.</string>
+
+    <string name="source_sms_broadcast">SMS-i edastus</string>
+    <string name="source_notification">teavitus</string>
+    <string name="source_simulation">simulatsioon</string>
+    <string name="simulation_suffix"> (simulatsioon)</string>
+    <string name="extension_suffix">, pikendatud</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) sündmus kell %3$s: vaigistamine jäeti vahele, Bluetooth pole ühendatud</string>
+    <string name="journal_manual_new_reference">%1$s: helitugevust muudeti käsitsi, uus tase jäeti võrdlustasemeks</string>
+    <string name="journal_refused_duck">%1$s: telefon keeldus vaigistamisest</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s sündmus kell %4$s, Volumes sai selle kell %5$s, vaigistamine rakendati kell %6$s (sündmuse ja vaigistamise vahe %7$d ms)%8$s: %9$d%% %10$d s jooksul, taastamine kavandatud kell %11$s</string>
+    <string name="duck_toast">Helitugevus vähendati tasemele %1$d%% %2$d s jooksul</string>
+    <string name="journal_manual_restore_abandoned">Helitugevust muudeti vaigistamise ajal käsitsi: taastamisest loobuti, sinu tase jäetakse alles</string>
+    <string name="journal_restored">Helitugevus taastati kell %1$s (kavandatud kell %2$s)</string>
+    <string name="journal_refused_restore">Telefon keeldus taastamisest</string>
+</resources>

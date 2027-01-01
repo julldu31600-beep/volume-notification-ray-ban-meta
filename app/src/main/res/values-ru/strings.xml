@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Каждый ползунок управляет отдельным звуком телефона. Убавь уведомления, не трогая музыку или YouTube.</string>
+
+    <string name="language_title">Язык</string>
+    <string name="language_detected">Автоматически — язык телефона: %1$s</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_open">Открыть настройки</string>
+    <string name="back_button">Назад</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Для работы автоматического приглушения нужно разрешение. Нажми, чтобы открыть Настройки.</string>
+
+    <string name="stream_notifications">Уведомления</string>
+    <string name="stream_notifications_desc">Сообщения, электронная почта, оповещения приложений</string>
+    <string name="stream_media">Медиа</string>
+    <string name="stream_media_desc">Музыка, YouTube, видео, игры</string>
+    <string name="stream_ringtone">Мелодия звонка</string>
+    <string name="stream_ringtone_desc">Входящие звонки</string>
+    <string name="stream_alarm">Будильник</string>
+    <string name="stream_alarm_desc">Будильники и таймеры</string>
+    <string name="stream_calls">Звонки</string>
+    <string name="stream_calls_desc">Голос во время телефонного разговора</string>
+
+    <string name="test_button">Тест</string>
+    <string name="refresh_button">Обновить</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Телефон в беззвучном режиме: уведомления и мелодия звонка не издадут звука, что бы ни показывал ползунок.</string>
+    <string name="mode_vibrate">Телефон в режиме вибрации: уведомления и мелодия звонка вибрируют без звонка.</string>
+    <string name="mode_normal">Телефон в звуковом режиме.</string>
+
+    <string name="output_bluetooth">Аудиовыход: Bluetooth. Ползунки управляют звуком в этом устройстве.</string>
+    <string name="output_bluetooth_named">Аудиовыход: Bluetooth — %1$s. Ползунки управляют звуком в этом устройстве.</string>
+    <string name="output_wired">Аудиовыход: подключена проводная гарнитура.</string>
+    <string name="output_speaker">Аудиовыход: динамик телефона.</string>
+
+    <string name="note">Полезно знать: на некоторых телефонах производитель связывает уведомления и мелодию звонка. Если после обновления перемещение одного двигает другой, телефон держит их вместе, и ни одно приложение не может их разделить. Медиа, однако, остаётся независимым каналом.\n\nBluetooth: ползунки управляют активным выходом, включая очки, а кнопка «Тест» воспроизводит звук через этот выход. Некоторые устройства Bluetooth синхронизируют собственную громкость с медиаканалом (абсолютная громкость): музыка и очки могут тогда двигаться вместе, но уведомления по-прежнему можно настраивать отдельно.</string>
+
+    <string name="auto_title">Автоматическое приглушение для сообщений</string>
+    <string name="auto_desc">Когда приходит сообщение, громкость сама снижается, пока очки его озвучивают, а затем возвращается к прежнему уровню. Музыка или YouTube тоже становится тише на эти несколько секунд. Содержимое сообщений никогда не читается, не сохраняется и не отображается: для SMS используется только событие поступления; для других приложений — только длина текста, чтобы оценить длительность.\n\nSMS: с разрешением на SMS в Настройках приглушение начинается сразу при поступлении SMS, до уведомления и, следовательно, до начала озвучивания очками. Без него приглушение может сработать после озвучивания.\nWhatsApp и Messenger: сигнала раньше уведомления не существует, а Meta AI получает его одновременно с Volumes. Первая часть озвучивания поэтому может остаться громкой; ни одно приложение не может гарантировать, что успеет первым.</string>
+    <string name="auto_enable">Включить автоматическое приглушение</string>
+    <string name="target_label">Громкость во время озвучивания</string>
+    <string name="only_bluetooth">Только с очками Bluetooth</string>
+
+    <string name="access_button">Предоставить доступ к уведомлениям</string>
+    <string name="access_fallback">Открой Настройки &gt; Приложения &gt; Специальный доступ &gt; Доступ к уведомлениям, затем включи Volumes.</string>
+    <string name="access_granted">Доступ к уведомлениям: предоставлен. Приглушение может обнаруживать входящие сообщения.</string>
+    <string name="access_not_granted">Доступ к уведомлениям: ещё не предоставлен. Без него приложение не видит поступления сообщений (симуляция по-прежнему работает).</string>
+
+    <string name="sms_button">Разрешить обнаружение SMS</string>
+    <string name="sms_already">Обнаружение SMS уже разрешено.</string>
+    <string name="sms_granted">Обнаружение SMS: разрешено. Приглушение начинается сразу при поступлении SMS, до озвучивания очками. Содержимое SMS никогда не читается.</string>
+    <string name="sms_not_granted">Обнаружение SMS: ещё не разрешено. Без него приглушение для SMS начинается только при уведомлении и может сработать после озвучивания. Это разрешение используется только для своевременного снижения громкости: содержимое SMS никогда не читается, не сохраняется и не отображается.</string>
+
+    <string name="simulate_button">Смоделировать сообщение (приглушение на 6 с)</string>
+    <string name="simulation_label">Симуляция</string>
+    <string name="simulate_no_bluetooth">Нет подключённого устройства Bluetooth: подключи свои очки или сними флажок «Только с очками Bluetooth».</string>
+    <string name="simulate_failed">Не удалось применить приглушение.</string>
+
+    <string name="journal_title">Диагностический журнал (точные времена и интервалы — никогда содержимое)</string>
+    <string name="journal_empty">Приглушений пока не было.</string>
+    <string name="hyperos_note">На Redmi важно, чтобы не опаздывать: батарея «Без ограничений» и автозапуск для Volumes, иначе HyperOS задерживает приёмник, и приглушение срабатывает после озвучивания. Если доступ к уведомлениям отклонён с сообщением об ограниченных настройках: Настройки &gt; Приложения &gt; Volumes &gt; ⋮ &gt; «Разрешить ограниченные настройки», затем вернись и предоставь доступ.</string>
+
+    <string name="volume_refused">Телефон пока отклоняет эту настройку (режим «Не беспокоить»?).</string>
+    <string name="no_default_sound">Звук по умолчанию для этого теста не найден.</string>
+    <string name="test_sound_failed">Не удалось воспроизвести тестовый звук.</string>
+
+    <string name="source_sms_broadcast">рассылка SMS</string>
+    <string name="source_notification">уведомление</string>
+    <string name="source_simulation">симуляция</string>
+    <string name="simulation_suffix"> (симуляция)</string>
+    <string name="extension_suffix">, продлено</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) событие в %3$s: приглушение пропущено, Bluetooth не подключён</string>
+    <string name="journal_manual_new_reference">%1$s: громкость изменена вручную, новый уровень сохранён как опорный</string>
+    <string name="journal_refused_duck">%1$s: телефон отклонил приглушение</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s событие в %4$s, получено Volumes в %5$s, приглушение применено в %6$s (интервал событие→приглушение %7$d мс)%8$s: %9$d%% на %10$d с, восстановление запланировано на %11$s</string>
+    <string name="duck_toast">Громкость снижена до %1$d%% на %2$d с</string>
+    <string name="journal_manual_restore_abandoned">Громкость изменена вручную во время приглушения: восстановление отменено, твой уровень сохранён</string>
+    <string name="journal_restored">Громкость восстановлена в %1$s (запланировано на %2$s)</string>
+    <string name="journal_refused_restore">Телефон отклонил восстановление</string>
+</resources>

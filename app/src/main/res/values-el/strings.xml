@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ελληνικά. Από την v1.4, η γλώσσα είναι πάντα αυτόματη:
+     η εφαρμογή ακολουθεί το τηλέφωνο, εφεδρικά τα αγγλικά. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Κάθε ρυθμιστικό ελέγχει διαφορετικό ήχο του τηλεφώνου. Χαμηλώστε τις ειδοποιήσεις χωρίς να αγγίξετε τη μουσική ή το YouTube.</string>
+
+    <string name="language_title">Γλώσσα</string>
+    <string name="language_detected">Αυτόματα — γλώσσα τηλεφώνου: %1$s</string>
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_open">Άνοιγμα ρυθμίσεων</string>
+    <string name="back_button">Πίσω</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Η αυτόματη μείωση χρειάζεται άδεια για να λειτουργήσει. Πατήστε για να ανοίξετε τις Ρυθμίσεις.</string>
+
+    <string name="stream_notifications">Ειδοποιήσεις</string>
+    <string name="stream_notifications_desc">Μηνύματα, e-mail, ειδοποιήσεις εφαρμογών</string>
+    <string name="stream_media">Πολυμέσα</string>
+    <string name="stream_media_desc">Μουσική, YouTube, βίντεο, παιχνίδια</string>
+    <string name="stream_ringtone">Ήχος κλήσης</string>
+    <string name="stream_ringtone_desc">Εισερχόμενες κλήσεις</string>
+    <string name="stream_alarm">Ξυπνητήρι</string>
+    <string name="stream_alarm_desc">Ξυπνητήρια και χρονόμετρα</string>
+    <string name="stream_calls">Κλήσεις</string>
+    <string name="stream_calls_desc">Φωνή κατά τη διάρκεια τηλεφωνικής κλήσης</string>
+
+    <string name="test_button">Δοκιμή</string>
+    <string name="refresh_button">Ανανέωση</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Το τηλέφωνο είναι σε αθόρυβη λειτουργία: οι ειδοποιήσεις και ο ήχος κλήσης δεν θα ακουστούν, ό,τι κι αν δείχνει το ρυθμιστικό.</string>
+    <string name="mode_vibrate">Το τηλέφωνο είναι σε λειτουργία δόνησης: οι ειδοποιήσεις και ο ήχος κλήσης δονούνται χωρίς να χτυπούν.</string>
+    <string name="mode_normal">Το τηλέφωνο είναι σε λειτουργία ήχου.</string>
+
+    <string name="output_bluetooth">Έξοδος ήχου: Bluetooth. Τα ρυθμιστικά ελέγχουν τον ήχο σε αυτή τη συσκευή.</string>
+    <string name="output_bluetooth_named">Έξοδος ήχου: Bluetooth — %1$s. Τα ρυθμιστικά ελέγχουν τον ήχο σε αυτή τη συσκευή.</string>
+    <string name="output_wired">Έξοδος ήχου: ενσύρματο ακουστικό συνδεδεμένο.</string>
+    <string name="output_speaker">Έξοδος ήχου: ηχείο τηλεφώνου.</string>
+
+    <string name="note">Καλό να ξέρετε: σε ορισμένα τηλέφωνα, ο κατασκευαστής συνδέει τις ειδοποιήσεις και τον ήχο κλήσης. Αν η μετακίνηση του ενός μετακινεί και το άλλο μετά από ανανέωση, το τηλέφωνο τα κρατά μαζί και καμία εφαρμογή δεν μπορεί να τα χωρίσει. Τα πολυμέσα, όμως, παραμένουν ανεξάρτητα.\n\nBluetooth: τα ρυθμιστικά ελέγχουν την ενεργή έξοδο, συμπεριλαμβανομένων των γυαλιών, και το κουμπί Δοκιμή παίζει μέσω αυτής της εξόδου. Ορισμένες συσκευές Bluetooth συγχρονίζουν τη δική τους ένταση με τη ροή πολυμέσων (απόλυτη ένταση): η μουσική και τα γυαλιά μπορούν τότε να κινούνται μαζί, αλλά οι ειδοποιήσεις παραμένουν ρυθμιζόμενες ξεχωριστά.</string>
+
+    <string name="auto_title">Αυτόματη μείωση για μηνύματα</string>
+    <string name="auto_desc">Όταν φτάνει ένα μήνυμα, η ένταση πέφτει μόνη της ενώ τα γυαλιά το διαβάζουν, και μετά επιστρέφει εκεί που ήταν. Η μουσική ή το YouTube χαμηλώνει επίσης κατά αυτά τα λίγα δευτερόλεπτα. Το περιεχόμενο του μηνύματος δεν διαβάζεται, δεν αποθηκεύεται και δεν εμφανίζεται ποτέ: για SMS χρησιμοποιείται μόνο το συμβάν άφιξης· για άλλες εφαρμογές, μόνο το μήκος του κειμένου για την εκτίμηση της διάρκειας.\n\nSMS: με την άδεια SMS στις Ρυθμίσεις, η μείωση ξεκινά μόλις φτάσει το SMS, πριν από την ειδοποίηση και επομένως πριν αρχίσουν να διαβάζουν τα γυαλιά. Χωρίς αυτήν, η μείωση μπορεί να φτάσει μετά την ανάγνωση.\nWhatsApp και Messenger: δεν υπάρχει σήμα νωρίτερα από την ειδοποίηση, και το Meta AI τη λαμβάνει ταυτόχρονα με το Volumes. Το πρώτο μέρος της ανάγνωσης μπορεί επομένως να παραμείνει δυνατό· καμία εφαρμογή δεν μπορεί να εγγυηθεί ότι θα προλάβει πρώτη.</string>
+    <string name="auto_enable">Ενεργοποίηση αυτόματης μείωσης</string>
+    <string name="target_label">Ένταση κατά την ανάγνωση</string>
+    <string name="only_bluetooth">Μόνο με γυαλιά Bluetooth</string>
+
+    <string name="access_button">Παραχώρηση πρόσβασης στις ειδοποιήσεις</string>
+    <string name="access_fallback">Ανοίξτε Ρυθμίσεις &gt; Εφαρμογές &gt; Ειδική πρόσβαση &gt; Πρόσβαση στις ειδοποιήσεις και ενεργοποιήστε το Volumes.</string>
+    <string name="access_granted">Πρόσβαση στις ειδοποιήσεις: παραχωρήθηκε. Η μείωση μπορεί να εντοπίζει εισερχόμενα μηνύματα.</string>
+    <string name="access_not_granted">Πρόσβαση στις ειδοποιήσεις: δεν έχει παραχωρηθεί ακόμη. Χωρίς αυτήν, η εφαρμογή δεν μπορεί να δει τα μηνύματα που φτάνουν (η προσομοίωση εξακολουθεί να λειτουργεί).</string>
+
+    <string name="sms_button">Να επιτρέπεται ο εντοπισμός SMS</string>
+    <string name="sms_already">Ο εντοπισμός SMS επιτρέπεται ήδη.</string>
+    <string name="sms_granted">Εντοπισμός SMS: επιτρέπεται. Η μείωση ξεκινά μόλις φτάσει το SMS, πριν το διαβάσουν τα γυαλιά. Το περιεχόμενο των SMS δεν διαβάζεται ποτέ.</string>
+    <string name="sms_not_granted">Εντοπισμός SMS: δεν επιτρέπεται ακόμη. Χωρίς αυτόν, η μείωση για SMS ξεκινά μόνο με την ειδοποίηση και μπορεί να φτάσει μετά την ανάγνωση. Αυτή η άδεια χρησιμοποιείται μόνο για να χαμηλώσει την ένταση εγκαίρως: το περιεχόμενο των SMS δεν διαβάζεται, δεν αποθηκεύεται και δεν εμφανίζεται ποτέ.</string>
+
+    <string name="simulate_button">Προσομοίωση μηνύματος (μείωση 6 δευτ.)</string>
+    <string name="simulation_label">Προσομοίωση</string>
+    <string name="simulate_no_bluetooth">Δεν υπάρχει συνδεδεμένη συσκευή Bluetooth: συνδέστε τα γυαλιά σας ή καταργήστε την επιλογή «Μόνο με γυαλιά Bluetooth».</string>
+    <string name="simulate_failed">Η μείωση δεν μπόρεσε να εφαρμοστεί.</string>
+
+    <string name="journal_title">Ημερολόγιο διάγνωσης (ακριβείς ώρες και διαστήματα — ποτέ περιεχόμενο)</string>
+    <string name="journal_empty">Καμία μείωση ακόμη.</string>
+    <string name="hyperos_note">Σε Redmi, απαραίτητο για να μην καθυστερεί: μπαταρία «Χωρίς περιορισμούς» και αυτόματη εκκίνηση για το Volumes, αλλιώς το HyperOS καθυστερεί τον ακροατή και η μείωση φτάνει μετά την ανάγνωση. Αν η πρόσβαση στις ειδοποιήσεις απορριφθεί με μήνυμα για περιορισμένες ρυθμίσεις: Ρυθμίσεις &gt; Εφαρμογές &gt; Volumes &gt; ⋮ &gt; «Να επιτρέπονται οι περιορισμένες ρυθμίσεις», και μετά επιστρέψτε και παραχωρήστε πρόσβαση.</string>
+
+    <string name="volume_refused">Το τηλέφωνο αρνείται αυτή τη ρύθμιση προς το παρόν (λειτουργία Μην ενοχλείτε;).</string>
+    <string name="no_default_sound">Δεν βρέθηκε προεπιλεγμένος ήχος για αυτή τη δοκιμή.</string>
+    <string name="test_sound_failed">Δεν ήταν δυνατή η αναπαραγωγή του ήχου δοκιμής.</string>
+
+    <string name="source_sms_broadcast">εκπομπή SMS</string>
+    <string name="source_notification">ειδοποίηση</string>
+    <string name="source_simulation">προσομοίωση</string>
+    <string name="simulation_suffix"> (προσομοίωση)</string>
+    <string name="extension_suffix">, παρατάθηκε</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) συμβάν στις %3$s: η μείωση παραλείφθηκε, δεν υπάρχει συνδεδεμένο Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: η ένταση άλλαξε χειροκίνητα, το νέο επίπεδο κρατήθηκε ως αναφορά</string>
+    <string name="journal_refused_duck">%1$s: το τηλέφωνο αρνήθηκε τη μείωση</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s συμβάν στις %4$s, ελήφθη από το Volumes στις %5$s, η μείωση εφαρμόστηκε στις %6$s (διάστημα συμβάν→μείωση %7$d ms)%8$s: %9$d%% για %10$d δευτ., η επαναφορά προγραμματίστηκε στις %11$s</string>
+    <string name="duck_toast">Η ένταση χαμηλώθηκε στο %1$d%% για %2$d δευτ.</string>
+    <string name="journal_manual_restore_abandoned">Η ένταση άλλαξε χειροκίνητα κατά τη μείωση: η επαναφορά εγκαταλείφθηκε, το επίπεδό σας διατηρείται</string>
+    <string name="journal_restored">Η ένταση επαναφέρθηκε στις %1$s (προγραμματισμένη για %2$s)</string>
+    <string name="journal_refused_restore">Το τηλέφωνο αρνήθηκε την επαναφορά</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Katrs slīdnis kontrolē citu tālruņa skaņu. Samaziniet paziņojumus, neaiztiekot mūziku vai YouTube.</string>
+
+    <string name="language_title">Valoda</string>
+    <string name="language_detected">Automātiski — tālruņa valoda: %1$s</string>
+    <string name="settings_title">Iestatījumi</string>
+    <string name="settings_open">Atvērt iestatījumus</string>
+    <string name="back_button">Atpakaļ</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automātiskajai klusināšanai darbībai nepieciešama atļauja. Pieskarieties, lai atvērtu iestatījumus.</string>
+
+    <string name="stream_notifications">Paziņojumi</string>
+    <string name="stream_notifications_desc">Ziņojumi, e-pasti, lietotņu brīdinājumi</string>
+    <string name="stream_media">Multivide</string>
+    <string name="stream_media_desc">Mūzika, YouTube, video, spēles</string>
+    <string name="stream_ringtone">Zvana signāls</string>
+    <string name="stream_ringtone_desc">Ienākošie zvani</string>
+    <string name="stream_alarm">Modinātājs</string>
+    <string name="stream_alarm_desc">Modinātāji un taimeri</string>
+    <string name="stream_calls">Zvani</string>
+    <string name="stream_calls_desc">Balss tālruņa zvana laikā</string>
+
+    <string name="test_button">Pārbaudīt</string>
+    <string name="refresh_button">Atsvaidzināt</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Tālrunis ir klusuma režīmā: paziņojumi un zvana signāls neradīs skaņu neatkarīgi no slīdņa stāvokļa.</string>
+    <string name="mode_vibrate">Tālrunis ir vibrācijas režīmā: paziņojumi un zvana signāls vibrē, nezvanot.</string>
+    <string name="mode_normal">Tālrunis ir skaņas režīmā.</string>
+
+    <string name="output_bluetooth">Audio izvade: Bluetooth. Slīdņi kontrolē skaņu šajā ierīcē.</string>
+    <string name="output_bluetooth_named">Audio izvade: Bluetooth — %1$s. Slīdņi kontrolē skaņu šajā ierīcē.</string>
+    <string name="output_wired">Audio izvade: pievienotas vadu austiņas.</string>
+    <string name="output_speaker">Audio izvade: tālruņa skaļrunis.</string>
+
+    <string name="note">Labi zināt: dažos tālruņos ražotājs saista paziņojumus un zvana signālu. Ja viena pārvietošana pēc atsvaidzināšanas pārvieto arī otru, tālrunis tos tur kopā un neviena lietotne nevar tos atdalīt. Multivide tomēr paliek neatkarīga.\n\nBluetooth: slīdņi kontrolē aktīvo izvadi, tostarp brilles, un poga Pārbaudīt atskaņo skaņu caur šo izvadi. Dažas Bluetooth ierīces sinhronizē savu skaļumu ar multivides plūsmu (absolūtais skaļums): mūzika un brilles tad var mainīties kopā, bet paziņojumus joprojām var regulēt atsevišķi.</string>
+
+    <string name="auto_title">Ziņojumu automātiskā klusināšana</string>
+    <string name="auto_desc">Kad pienāk ziņojums, skaļums pats samazinās, kamēr brilles to nolasa, un pēc tam atgriežas iepriekšējā līmenī. Arī mūzika vai YouTube šajās dažās sekundēs kļūst klusāka. Ziņojuma saturs nekad netiek lasīts, saglabāts vai parādīts: SMS gadījumā tiek izmantots tikai pienākšanas notikums; citām lietotnēm tikai teksta garums, lai novērtētu ilgumu.\n\nSMS: ar SMS atļauju iestatījumos klusināšana sākas, tiklīdz SMS pienāk, pirms paziņojuma un tātad pirms briļļu lasīšanas sākuma. Bez tās klusināšana var iestāties pēc nolasīšanas.\nWhatsApp un Messenger: nav signāla, kas būtu agrāks par paziņojumu, un Meta AI to saņem vienlaikus ar Volumes. Nolasīšanas sākums tāpēc var palikt skaļš; neviena lietotne nevar garantēt, ka būs pirmā.</string>
+    <string name="auto_enable">Iespējot automātisko klusināšanu</string>
+    <string name="target_label">Skaļums nolasīšanas laikā</string>
+    <string name="only_bluetooth">Tikai ar Bluetooth brillēm</string>
+
+    <string name="access_button">Piešķirt piekļuvi paziņojumiem</string>
+    <string name="access_fallback">Atveriet Iestatījumi &gt; Lietotnes &gt; Īpašā piekļuve &gt; Piekļuve paziņojumiem, pēc tam iespējojiet Volumes.</string>
+    <string name="access_granted">Piekļuve paziņojumiem: piešķirta. Klusināšana var noteikt ienākošos ziņojumus.</string>
+    <string name="access_not_granted">Piekļuve paziņojumiem: vēl nav piešķirta. Bez tās lietotne nevar redzēt ziņojumu pienākšanu (simulācija joprojām darbojas).</string>
+
+    <string name="sms_button">Atļaut SMS noteikšanu</string>
+    <string name="sms_already">SMS noteikšana jau ir atļauta.</string>
+    <string name="sms_granted">SMS noteikšana: atļauta. Klusināšana sākas, tiklīdz SMS pienāk, pirms brilles to nolasa. SMS saturs nekad netiek lasīts.</string>
+    <string name="sms_not_granted">SMS noteikšana: vēl nav atļauta. Bez tās SMS klusināšana sākas tikai pie paziņojuma un var iestāties pēc nolasīšanas. Šī atļauja tiek izmantota tikai skaļuma laicīgai samazināšanai: SMS saturs nekad netiek lasīts, saglabāts vai parādīts.</string>
+
+    <string name="simulate_button">Simulēt ziņojumu (6 s klusināšana)</string>
+    <string name="simulation_label">Simulācija</string>
+    <string name="simulate_no_bluetooth">Nav pievienota neviena Bluetooth ierīce: pievienojiet brilles vai noņemiet atzīmi “Tikai ar Bluetooth brillēm”.</string>
+    <string name="simulate_failed">Klusināšanu neizdevās piemērot.</string>
+
+    <string name="journal_title">Diagnostikas žurnāls (precīzi laiki un intervāli — nekad saturs)</string>
+    <string name="journal_empty">Vēl nav bijis nevienas klusināšanas.</string>
+    <string name="hyperos_note">Redmi tālrunī, lai nenokavētu, būtiski: akumulatora iestatījums “Bez ierobežojumiem” un Volumes automātiskā palaišana, citādi HyperOS aizkavē klausītāju un klusināšana iestājas pēc nolasīšanas. Ja piekļuve paziņojumiem tiek atteikta ar ziņojumu par ierobežotiem iestatījumiem: Iestatījumi &gt; Lietotnes &gt; Volumes &gt; ⋮ &gt; “Atļaut ierobežotos iestatījumus”, pēc tam atgriezieties un piešķiriet piekļuvi.</string>
+
+    <string name="volume_refused">Tālrunis pašlaik atsakās no šī iestatījuma (režīms “Netraucēt”?).</string>
+    <string name="no_default_sound">Šai pārbaudei netika atrasta noklusējuma skaņa.</string>
+    <string name="test_sound_failed">Neizdevās atskaņot pārbaudes skaņu.</string>
+
+    <string name="source_sms_broadcast">SMS pārraide</string>
+    <string name="source_notification">paziņojums</string>
+    <string name="source_simulation">simulācija</string>
+    <string name="simulation_suffix"> (simulācija)</string>
+    <string name="extension_suffix">, pagarināta</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) notikums plkst. %3$s: klusināšana izlaista, Bluetooth nav pievienots</string>
+    <string name="journal_manual_new_reference">%1$s: skaļums mainīts manuāli, jaunais līmenis saglabāts kā atskaites līmenis</string>
+    <string name="journal_refused_duck">%1$s: tālrunis atteicās no klusināšanas</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s notikums plkst. %4$s, Volumes saņēma plkst. %5$s, klusināšana piemērota plkst. %6$s (intervāls notikums→klusināšana %7$d ms)%8$s: %9$d%% %10$d s, atjaunošana plānota plkst. %11$s</string>
+    <string name="duck_toast">Skaļums samazināts līdz %1$d%% uz %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Skaļums klusināšanas laikā mainīts manuāli: atjaunošana atcelta, jūsu līmenis saglabāts</string>
+    <string name="journal_restored">Skaļums atjaunots plkst. %1$s (plānots plkst. %2$s)</string>
+    <string name="journal_refused_restore">Tālrunis atteicās no atjaunošanas</string>
+</resources>

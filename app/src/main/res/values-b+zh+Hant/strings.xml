@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">每個滑桿控制手機的一種聲音。調低通知音量，不影響音樂或 YouTube。</string>
+
+    <string name="language_title">語言</string>
+    <string name="language_detected">自動 — 手機語言：%1$s</string>
+    <string name="settings_title">設定</string>
+    <string name="settings_open">開啟設定</string>
+    <string name="back_button">返回</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">自動降低音量需要一項權限才能運作。點按開啟設定。</string>
+
+    <string name="stream_notifications">通知</string>
+    <string name="stream_notifications_desc">訊息、電子郵件、應用程式提醒</string>
+    <string name="stream_media">媒體</string>
+    <string name="stream_media_desc">音樂、YouTube、影片、遊戲</string>
+    <string name="stream_ringtone">鈴聲</string>
+    <string name="stream_ringtone_desc">來電</string>
+    <string name="stream_alarm">鬧鐘</string>
+    <string name="stream_alarm_desc">鬧鐘和計時器</string>
+    <string name="stream_calls">通話</string>
+    <string name="stream_calls_desc">電話通話中的語音</string>
+
+    <string name="test_button">測試</string>
+    <string name="refresh_button">重新整理</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">手機處於靜音模式：無論滑桿顯示多少，通知和鈴聲都不會發出聲音。</string>
+    <string name="mode_vibrate">手機處於震動模式：通知和鈴聲只震動，不響鈴。</string>
+    <string name="mode_normal">手機處於響鈴模式。</string>
+
+    <string name="output_bluetooth">音訊輸出：Bluetooth。滑桿控制該裝置中的聲音。</string>
+    <string name="output_bluetooth_named">音訊輸出：Bluetooth — %1$s。滑桿控制該裝置中的聲音。</string>
+    <string name="output_wired">音訊輸出：已連接有線耳機。</string>
+    <string name="output_speaker">音訊輸出：手機喇叭。</string>
+
+    <string name="note">須知：在某些手機上，製造商將通知與鈴聲連結。如果重新整理後移動一個滑桿另一個也隨之移動，代表手機將它們綁定在一起，任何應用程式都無法將它們分開。不過，媒體保持獨立。\n\nBluetooth：滑桿控制目前輸出，包括眼鏡，測試按鈕透過該輸出播放。某些 Bluetooth 裝置會將自身音量與媒體串流同步（絕對音量）：此時音樂和眼鏡可能一起變化，但通知仍可單獨調整。</string>
+
+    <string name="auto_title">訊息自動降低音量</string>
+    <string name="auto_desc">訊息到達時，眼鏡朗讀期間音量會自動降低，之後恢復到原水準。在這幾秒內，音樂或 YouTube 也會變小。訊息內容絕不會被讀取、儲存或顯示：對於 SMS，只使用到達事件；對於其他應用程式，只使用文字長度來估算持續時間。\n\nSMS：在設定中授予 SMS 權限後，SMS 一到達、通知出現之前，也就是眼鏡開始朗讀之前，就會開始降低音量。沒有該權限時，降低音量可能在朗讀之後才生效。\nWhatsApp 和 Messenger：沒有比通知更早的訊號，Meta AI 與 Volumes 同時收到通知。因此朗讀的開頭部分可能仍然很大聲；任何應用程式都無法保證搶先一步。</string>
+    <string name="auto_enable">啟用自動降低音量</string>
+    <string name="target_label">朗讀期間的音量</string>
+    <string name="only_bluetooth">僅配合 Bluetooth 眼鏡</string>
+
+    <string name="access_button">授予通知存取權限</string>
+    <string name="access_fallback">開啟設定 &gt; 應用程式 &gt; 特殊存取權限 &gt; 通知存取權限，然後啟用 Volumes。</string>
+    <string name="access_granted">通知存取權限：已授予。降低音量功能可以偵測傳入訊息。</string>
+    <string name="access_not_granted">通知存取權限：尚未授予。沒有它，應用程式無法看到訊息到達（模擬仍可使用）。</string>
+
+    <string name="sms_button">允許 SMS 偵測</string>
+    <string name="sms_already">已允許 SMS 偵測。</string>
+    <string name="sms_granted">SMS 偵測：已允許。SMS 一到達、眼鏡朗讀之前就會開始降低音量。SMS 內容絕不會被讀取。</string>
+    <string name="sms_not_granted">SMS 偵測：尚未允許。沒有它，SMS 降低音量只能在通知時開始，可能在朗讀之後才生效。此權限僅用於及時降低音量：SMS 內容絕不會被讀取、儲存或顯示。</string>
+
+    <string name="simulate_button">模擬一則訊息（降低 6 秒）</string>
+    <string name="simulation_label">模擬</string>
+    <string name="simulate_no_bluetooth">未連接 Bluetooth 裝置：請連接您的眼鏡，或取消勾選「僅配合 Bluetooth 眼鏡」。</string>
+    <string name="simulate_failed">無法套用降低音量。</string>
+
+    <string name="journal_title">診斷記錄（精確時間和間隔 — 絕不包含內容）</string>
+    <string name="journal_empty">尚無降低音量記錄。</string>
+    <string name="hyperos_note">在 Redmi 上，為避免遲到至關重要：為 Volumes 設定電池「無限制」和自動啟動，否則 HyperOS 會延遲監聽器，導致降低音量在朗讀之後才生效。如果通知存取權限因受限設定的訊息被拒絕：設定 &gt; 應用程式 &gt; Volumes &gt; ⋮ &gt; 「允許受限設定」，然後返回並授予存取權限。</string>
+
+    <string name="volume_refused">手機目前拒絕此設定（勿擾模式？）。</string>
+    <string name="no_default_sound">找不到此測試的預設聲音。</string>
+    <string name="test_sound_failed">無法播放測試聲音。</string>
+
+    <string name="source_sms_broadcast">SMS 廣播</string>
+    <string name="source_notification">通知</string>
+    <string name="source_simulation">模擬</string>
+    <string name="simulation_suffix"> （模擬）</string>
+    <string name="extension_suffix">，已延長</string>
+    <string name="journal_no_bluetooth">%1$s（%2$s）事件於 %3$s：略過降低音量，未連接 Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s：音量已手動更改，新水準保留為參考</string>
+    <string name="journal_refused_duck">%1$s：手機拒絕了降低音量</string>
+    <string name="journal_duck">%1$s（%2$s）%3$s 事件於 %4$s，Volumes 於 %5$s 收到，降低音量於 %6$s 套用（事件→降低間隔 %7$d ms）%8$s：%9$d%% 持續 %10$d 秒，恢復排定於 %11$s</string>
+    <string name="duck_toast">音量已降低至 %1$d%%，持續 %2$d 秒</string>
+    <string name="journal_manual_restore_abandoned">降低音量期間手動更改了音量：已放棄恢復，保留您的水準</string>
+    <string name="journal_restored">音量已於 %1$s 恢復（排定於 %2$s）</string>
+    <string name="journal_refused_restore">手機拒絕了恢復</string>
+</resources>

@@ -41,7 +41,7 @@ final class DuckManager {
     /** Libellé de source dans la langue affichée (le code reçu, lui,
      *  ne change pas : "broadcast SMS", "notification", "simulation"). */
     private static String sourceLabel(Context context, String source) {
-        Context localized = Lang.wrap(context);
+        Context localized = context;
         if ("broadcast SMS".equals(source)) {
             return localized.getString(R.string.source_sms_broadcast);
         }
@@ -85,7 +85,7 @@ final class DuckManager {
             long callbackTime = System.currentTimeMillis();
             if (Prefs.onlyBluetooth(context) && !bluetoothConnected(context)) {
                 if (!simulated) {
-                    Prefs.journal(context, Lang.wrap(context).getString(
+                    Prefs.journal(context, context.getString(
                             R.string.journal_no_bluetooth,
                             appLabel, sourceLabel(context, source),
                             Prefs.time(context, eventTimeMillis)));
@@ -110,7 +110,7 @@ final class DuckManager {
                     // Julien a touché au volume pendant la baisse : son niveau
                     // actuel devient la nouvelle référence à restaurer.
                     original = current;
-                    Prefs.journal(context, Lang.wrap(context).getString(
+                    Prefs.journal(context, context.getString(
                             R.string.journal_manual_new_reference, appLabel));
                 } else {
                     original = prefs.getInt(Prefs.DUCK_ORIGINAL, current);
@@ -125,7 +125,7 @@ final class DuckManager {
             try {
                 audio.setStreamVolume(AudioManager.STREAM_MUSIC, applied, 0);
             } catch (SecurityException e) {
-                Prefs.journal(context, Lang.wrap(context).getString(
+                Prefs.journal(context, context.getString(
                         R.string.journal_refused_duck, appLabel));
                 return null;
             }
@@ -145,7 +145,7 @@ final class DuckManager {
 
             int remaining = (int) Math.max(1, Math.round((deadline - now) / 1000f));
             long appliedTime = System.currentTimeMillis();
-            Context localized = Lang.wrap(context);
+            Context localized = context;
             Prefs.journal(context, localized.getString(
                     R.string.journal_duck,
                     appLabel, sourceLabel(context, source),
@@ -190,18 +190,18 @@ final class DuckManager {
             if (current != applied) {
                 // Julien a réglé le volume lui-même pendant la baisse :
                 // on n'écrase pas son choix.
-                Prefs.journal(context, Lang.wrap(context).getString(
+                Prefs.journal(context, context.getString(
                         R.string.journal_manual_restore_abandoned));
                 return;
             }
             try {
                 audio.setStreamVolume(AudioManager.STREAM_MUSIC, original, 0);
-                Prefs.journal(context, Lang.wrap(context).getString(
+                Prefs.journal(context, context.getString(
                         R.string.journal_restored,
                         Prefs.time(context, System.currentTimeMillis()),
                         Prefs.time(context, deadline)));
             } catch (SecurityException e) {
-                Prefs.journal(context, Lang.wrap(context).getString(
+                Prefs.journal(context, context.getString(
                         R.string.journal_refused_restore));
             }
         }

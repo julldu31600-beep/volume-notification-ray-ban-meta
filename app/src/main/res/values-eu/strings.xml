@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Irristagailu bakoitzak telefonoaren soinu desberdin bat kontrolatzen du. Jaitsi jakinarazpenak musika edo YouTube ukitu gabe.</string>
+
+    <string name="language_title">Hizkuntza</string>
+    <string name="language_detected">Automatikoa — telefonoaren hizkuntza: %1$s</string>
+    <string name="settings_title">Ezarpenak</string>
+    <string name="settings_open">Ireki ezarpenak</string>
+    <string name="back_button">Atzera</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Atenuazio automatikoak baimen bat behar du funtzionatzeko. Ukitu ezarpenak irekitzeko.</string>
+
+    <string name="stream_notifications">Jakinarazpenak</string>
+    <string name="stream_notifications_desc">Mezuak, mezu elektronikoak, aplikazioen abisuak</string>
+    <string name="stream_media">Multimedia</string>
+    <string name="stream_media_desc">Musika, YouTube, bideoak, jokoak</string>
+    <string name="stream_ringtone">Dei-tonua</string>
+    <string name="stream_ringtone_desc">Sarrerako deiak</string>
+    <string name="stream_alarm">Alarma</string>
+    <string name="stream_alarm_desc">Alarmak eta tenporizadoreak</string>
+    <string name="stream_calls">Deiak</string>
+    <string name="stream_calls_desc">Ahotsa telefono-dei batean</string>
+
+    <string name="test_button">Probatu</string>
+    <string name="refresh_button">Freskatu</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefonoa isiltasun-moduan: jakinarazpenek eta dei-tonuak ez dute soinurik egingo, irristagailuak dioena dioela ere.</string>
+    <string name="mode_vibrate">Telefonoa bibrazio-moduan: jakinarazpenak eta dei-tonua bibratzen dira jo gabe.</string>
+    <string name="mode_normal">Telefonoa soinu-moduan.</string>
+
+    <string name="output_bluetooth">Audio-irteera: Bluetooth. Irristagailuek gailu horretako soinua kontrolatzen dute.</string>
+    <string name="output_bluetooth_named">Audio-irteera: Bluetooth — %1$s. Irristagailuek gailu horretako soinua kontrolatzen dute.</string>
+    <string name="output_wired">Audio-irteera: kable bidezko entzungailuak konektatuta.</string>
+    <string name="output_speaker">Audio-irteera: telefonoaren bozgorailua.</string>
+
+    <string name="note">Jakin beharrekoa: telefono batzuetan, fabrikatzaileak jakinarazpenak eta dei-tonua lotzen ditu. Bat mugitzeak freskatu ondoren bestea ere mugitzen badu, telefonoak elkarrekin mantentzen ditu eta aplikazio batek ere ezin ditu bereizi. Multimedia, ordea, independente mantentzen da.\n\nBluetooth: irristagailuek irteera aktiboa kontrolatzen dute, betaurrekoak barne, eta Probatu botoiak irteera horretatik erreproduzitzen du. Bluetooth gailu batzuek beren bolumena multimedia-fluxuarekin sinkronizatzen dute (bolumen absolutua): musika eta betaurrekoak orduan elkarrekin mugi daitezke, baina jakinarazpenak bereiz doitu daitezke oraindik.</string>
+
+    <string name="auto_title">Mezuetarako atenuazio automatikoa</string>
+    <string name="auto_desc">Mezu bat iristen denean, bolumena berez jaisten da betaurrekoek irakurtzen duten bitartean, eta gero zegoen lekura itzultzen da. Musika edo YouTube ere jaisten da segundo gutxi horietan. Mezuaren edukia ez da inoiz irakurtzen, gordetzen edo erakusten: SMS baterako, iriste-gertaera bakarrik erabiltzen da; beste aplikazio batzuetarako, testuaren luzera bakarrik erabiltzen da iraupena kalkulatzeko.\n\nSMS: ezarpenetako SMS baimenarekin, atenuazioa SMSa iristen den bezain laster hasten da, jakinarazpenaren aurretik eta, beraz, betaurrekoak irakurtzen hasi aurretik. Baimenik gabe, atenuazioa irakurketaren ondoren irits daiteke.\nWhatsApp eta Messenger: ez dago jakinarazpena baino lehenagoko seinalerik, eta Meta AI-k Volumes-ek aldi berean jasotzen du. Irakurketaren lehen zatia, beraz, ozen gera daiteke; aplikazio batek ere ezin du bermatu lehen iristea.</string>
+    <string name="auto_enable">Gaitu atenuazio automatikoa</string>
+    <string name="target_label">Bolumena irakurketan</string>
+    <string name="only_bluetooth">Bluetooth betaurrekoekin bakarrik</string>
+
+    <string name="access_button">Eman jakinarazpenetarako sarbidea</string>
+    <string name="access_fallback">Ireki Ezarpenak &gt; Aplikazioak &gt; Sarbide berezia &gt; Jakinarazpenetarako sarbidea, eta gaitu Volumes.</string>
+    <string name="access_granted">Jakinarazpenetarako sarbidea: emanda. Atenuazioak sarrerako mezuak detekta ditzake.</string>
+    <string name="access_not_granted">Jakinarazpenetarako sarbidea: oraindik eman gabe. Hori gabe, aplikazioak ezin du ikusi mezuak iristen (simulazioak funtzionatzen jarraitzen du).</string>
+
+    <string name="sms_button">Baimendu SMS detekzioa</string>
+    <string name="sms_already">SMS detekzioa dagoeneko baimenduta dago.</string>
+    <string name="sms_granted">SMS detekzioa: baimenduta. Atenuazioa SMSa iristen den bezain laster hasten da, betaurrekoek irakurri aurretik. SMSaren edukia ez da inoiz irakurtzen.</string>
+    <string name="sms_not_granted">SMS detekzioa: oraindik baimendu gabe. Hori gabe, SMSaren atenuazioa jakinarazpenarekin bakarrik hasten da eta irakurketaren ondoren irits daiteke. Baimen hau bolumena garaiz jaisteko bakarrik erabiltzen da: SMSaren edukia ez da inoiz irakurtzen, gordetzen edo erakusten.</string>
+
+    <string name="simulate_button">Simulatu mezu bat (6 s-ko atenuazioa)</string>
+    <string name="simulation_label">Simulazioa</string>
+    <string name="simulate_no_bluetooth">Ez dago Bluetooth gailurik konektatuta: konektatu betaurrekoak edo desmarkatu “Bluetooth betaurrekoekin bakarrik”.</string>
+    <string name="simulate_failed">Ezin izan da atenuazioa aplikatu.</string>
+
+    <string name="journal_title">Diagnostiko-egunkaria (ordu eta tarte zehatzak — inoiz ez edukia)</string>
+    <string name="journal_empty">Oraindik atenuaziorik ez.</string>
+    <string name="hyperos_note">Redmi batean, berandu ez iristeko funtsezkoa: bateria “Mugarik gabe” eta Volumes-en abiarazte automatikoa; bestela HyperOS-ek entzulea atzeratzen du eta atenuazioa irakurketaren ondoren iristen da. Jakinarazpenetarako sarbidea ezarpen mugatuei buruzko mezu batekin ukatzen bada: Ezarpenak &gt; Aplikazioak &gt; Volumes &gt; ⋮ &gt; “Baimendu ezarpen mugatuak”, gero itzuli eta eman sarbidea.</string>
+
+    <string name="volume_refused">Telefonoak ezarpen hau ukatzen du momentuz (Ez molestatu modua?).</string>
+    <string name="no_default_sound">Ez da soinu lehenetsirik aurkitu proba honetarako.</string>
+    <string name="test_sound_failed">Ezin izan da proba-soinua erreproduzitu.</string>
+
+    <string name="source_sms_broadcast">SMS igorpena</string>
+    <string name="source_notification">jakinarazpena</string>
+    <string name="source_simulation">simulazioa</string>
+    <string name="simulation_suffix"> (simulazioa)</string>
+    <string name="extension_suffix">, luzatua</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) gertaera %3$s orduan: atenuazioa saltatu da, Bluetooth konektatu gabe</string>
+    <string name="journal_manual_new_reference">%1$s: bolumena eskuz aldatu da, maila berria erreferentzia gisa gorde da</string>
+    <string name="journal_refused_duck">%1$s: telefonoak atenuazioa ukatu du</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s gertaera %4$s orduan, Volumes-ek %5$s orduan jaso du, atenuazioa %6$s orduan aplikatu da (gertaera→atenuazio tartea %7$d ms)%8$s: %9$d%% %10$d s-z, leheneratzea %11$s orduan programatuta</string>
+    <string name="duck_toast">Bolumena %1$d%%-ra jaitsi da %2$d s-z</string>
+    <string name="journal_manual_restore_abandoned">Bolumena eskuz aldatu da atenuazioan: leheneratzea bertan behera utzi da, zure maila mantentzen da</string>
+    <string name="journal_restored">Bolumena %1$s orduan leheneratu da (%2$s orduan programatuta)</string>
+    <string name="journal_refused_restore">Telefonoak leheneratzea ukatu du</string>
+</resources>

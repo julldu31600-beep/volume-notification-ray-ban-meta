@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Română. De la v1.4, limba este întotdeauna automată:
+     aplicația urmează telefonul, rezerva este engleza. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Fiecare cursor controlează un sunet diferit al telefonului. Reduceți notificările fără a atinge muzica sau YouTube.</string>
+
+    <string name="language_title">Limbă</string>
+    <string name="language_detected">Automat — limba telefonului: %1$s</string>
+    <string name="settings_title">Setări</string>
+    <string name="settings_open">Deschide setările</string>
+    <string name="back_button">Înapoi</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Reducerea automată are nevoie de o permisiune pentru a funcționa. Atingeți pentru a deschide Setările.</string>
+
+    <string name="stream_notifications">Notificări</string>
+    <string name="stream_notifications_desc">Mesaje, e-mailuri, alerte ale aplicațiilor</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Muzică, YouTube, videoclipuri, jocuri</string>
+    <string name="stream_ringtone">Sonerie</string>
+    <string name="stream_ringtone_desc">Apeluri primite</string>
+    <string name="stream_alarm">Alarmă</string>
+    <string name="stream_alarm_desc">Alarme și cronometre</string>
+    <string name="stream_calls">Apeluri</string>
+    <string name="stream_calls_desc">Vocea în timpul unui apel telefonic</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Reîmprospătare</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefonul este în modul silențios: notificările și soneria nu vor emite niciun sunet, indiferent ce arată cursorul.</string>
+    <string name="mode_vibrate">Telefonul este în modul vibrații: notificările și soneria vibrează fără să sune.</string>
+    <string name="mode_normal">Telefonul este în modul sunet.</string>
+
+    <string name="output_bluetooth">Ieșire audio: Bluetooth. Cursoarele controlează sunetul în acel dispozitiv.</string>
+    <string name="output_bluetooth_named">Ieșire audio: Bluetooth — %1$s. Cursoarele controlează sunetul în acel dispozitiv.</string>
+    <string name="output_wired">Ieșire audio: căști cu fir conectate.</string>
+    <string name="output_speaker">Ieșire audio: difuzorul telefonului.</string>
+
+    <string name="note">Bine de știut: pe unele telefoane, producătorul leagă notificările și soneria. Dacă mutarea uneia o mută și pe cealaltă după o reîmprospătare, telefonul le ține împreună și nicio aplicație nu le poate separa. Media, însă, rămâne independentă.\n\nBluetooth: cursoarele controlează ieșirea activă, inclusiv ochelarii, iar butonul Test redă prin acea ieșire. Unele dispozitive Bluetooth își sincronizează propriul volum cu fluxul media (volum absolut): muzica și ochelarii se pot mișca atunci împreună, dar notificările rămân reglabile separat.</string>
+
+    <string name="auto_title">Reducere automată pentru mesaje</string>
+    <string name="auto_desc">Când sosește un mesaj, volumul scade singur în timp ce ochelarii îl citesc, apoi revine unde era. Muzica sau YouTube se reduce și ea în acele câteva secunde. Conținutul mesajului nu este niciodată citit, stocat sau afișat: pentru un SMS se folosește doar evenimentul sosirii; pentru alte aplicații, doar lungimea textului pentru a estima durata.\n\nSMS: cu permisiunea SMS din Setări, reducerea începe imediat ce sosește SMS-ul, înainte de notificare și deci înainte ca ochelarii să înceapă să citească. Fără ea, reducerea poate sosi după citire.\nWhatsApp și Messenger: nu există niciun semnal mai devreme decât notificarea, iar Meta AI o primește în același timp cu Volumes. Prima parte a citirii poate rămâne deci tare; nicio aplicație nu poate garanta că ajunge prima.</string>
+    <string name="auto_enable">Activează reducerea automată</string>
+    <string name="target_label">Volum în timpul citirii</string>
+    <string name="only_bluetooth">Doar cu ochelari Bluetooth</string>
+
+    <string name="access_button">Acordă accesul la notificări</string>
+    <string name="access_fallback">Deschideți Setări &gt; Aplicații &gt; Acces special &gt; Acces la notificări, apoi activați Volumes.</string>
+    <string name="access_granted">Acces la notificări: acordat. Reducerea poate detecta mesajele primite.</string>
+    <string name="access_not_granted">Acces la notificări: neacordat încă. Fără el, aplicația nu poate vedea mesajele care sosesc (simularea funcționează în continuare).</string>
+
+    <string name="sms_button">Permite detectarea SMS</string>
+    <string name="sms_already">Detectarea SMS este deja permisă.</string>
+    <string name="sms_granted">Detectare SMS: permisă. Reducerea începe imediat ce sosește SMS-ul, înainte ca ochelarii să îl citească. Conținutul SMS nu este niciodată citit.</string>
+    <string name="sms_not_granted">Detectare SMS: nepermisă încă. Fără ea, reducerea pentru SMS începe doar la notificare și poate sosi după citire. Această permisiune este folosită doar pentru a reduce volumul la timp: conținutul SMS nu este niciodată citit, stocat sau afișat.</string>
+
+    <string name="simulate_button">Simulează un mesaj (reducere 6 s)</string>
+    <string name="simulation_label">Simulare</string>
+    <string name="simulate_no_bluetooth">Niciun dispozitiv Bluetooth conectat: conectați-vă ochelarii sau debifați „Doar cu ochelari Bluetooth”.</string>
+    <string name="simulate_failed">Reducerea nu a putut fi aplicată.</string>
+
+    <string name="journal_title">Jurnal de diagnostic (ore și intervale precise — niciodată conținut)</string>
+    <string name="journal_empty">Nicio reducere încă.</string>
+    <string name="hyperos_note">Pe un Redmi, esențial pentru a nu întârzia: baterie „Fără restricții” și pornire automată pentru Volumes, altfel HyperOS întârzie ascultătorul și reducerea sosește după citire. Dacă accesul la notificări este refuzat cu un mesaj despre setări restricționate: Setări &gt; Aplicații &gt; Volumes &gt; ⋮ &gt; „Permite setările restricționate”, apoi reveniți și acordați accesul.</string>
+
+    <string name="volume_refused">Telefonul refuză această setare deocamdată (modul Nu deranja?).</string>
+    <string name="no_default_sound">Nu s-a găsit niciun sunet implicit pentru acest test.</string>
+    <string name="test_sound_failed">Sunetul de test nu a putut fi redat.</string>
+
+    <string name="source_sms_broadcast">difuzare SMS</string>
+    <string name="source_notification">notificare</string>
+    <string name="source_simulation">simulare</string>
+    <string name="simulation_suffix"> (simulare)</string>
+    <string name="extension_suffix">, prelungit</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) eveniment la %3$s: reducere omisă, niciun Bluetooth conectat</string>
+    <string name="journal_manual_new_reference">%1$s: volum modificat manual, noul nivel păstrat ca referință</string>
+    <string name="journal_refused_duck">%1$s: telefonul a refuzat reducerea</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s eveniment la %4$s, primit de Volumes la %5$s, reducere aplicată la %6$s (interval eveniment→reducere %7$d ms)%8$s: %9$d%% timp de %10$d s, restaurare programată la %11$s</string>
+    <string name="duck_toast">Volum redus la %1$d%% timp de %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volum modificat manual în timpul reducerii: restaurare abandonată, nivelul dumneavoastră este păstrat</string>
+    <string name="journal_restored">Volum restaurat la %1$s (programat pentru %2$s)</string>
+    <string name="journal_refused_restore">Telefonul a refuzat restaurarea</string>
+</resources>

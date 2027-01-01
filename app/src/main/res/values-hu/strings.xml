@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Magyar. Az 1.4-es verzió óta a nyelv mindig automatikus:
+     az alkalmazás a telefont követi, tartalék az angol. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Minden csúszka más telefonhangot vezérel. Halkítsa le az értesítéseket a zene vagy a YouTube érintése nélkül.</string>
+
+    <string name="language_title">Nyelv</string>
+    <string name="language_detected">Automatikus — a telefon nyelve: %1$s</string>
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_open">Beállítások megnyitása</string>
+    <string name="back_button">Vissza</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Az automatikus halkításhoz engedély szükséges a működéshez. Koppintson a Beállítások megnyitásához.</string>
+
+    <string name="stream_notifications">Értesítések</string>
+    <string name="stream_notifications_desc">Üzenetek, e-mailek, alkalmazásriasztások</string>
+    <string name="stream_media">Média</string>
+    <string name="stream_media_desc">Zene, YouTube, videók, játékok</string>
+    <string name="stream_ringtone">Csengőhang</string>
+    <string name="stream_ringtone_desc">Bejövő hívások</string>
+    <string name="stream_alarm">Ébresztő</string>
+    <string name="stream_alarm_desc">Ébresztők és időzítők</string>
+    <string name="stream_calls">Hívások</string>
+    <string name="stream_calls_desc">Hang telefonhívás közben</string>
+
+    <string name="test_button">Teszt</string>
+    <string name="refresh_button">Frissítés</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">A telefon néma módban van: az értesítések és a csengőhang nem adnak hangot, bármit mutat is a csúszka.</string>
+    <string name="mode_vibrate">A telefon rezgő módban van: az értesítések és a csengőhang csengés nélkül rezegnek.</string>
+    <string name="mode_normal">A telefon hangos módban van.</string>
+
+    <string name="output_bluetooth">Hangkiadás: Bluetooth. A csúszkák az adott eszköz hangját vezérlik.</string>
+    <string name="output_bluetooth_named">Hangkiadás: Bluetooth — %1$s. A csúszkák az adott eszköz hangját vezérlik.</string>
+    <string name="output_wired">Hangkiadás: vezetékes headset csatlakoztatva.</string>
+    <string name="output_speaker">Hangkiadás: telefon hangszórója.</string>
+
+    <string name="note">Jó tudni: egyes telefonokon a gyártó összekapcsolja az értesítéseket és a csengőhangot. Ha az egyik mozgatása frissítés után a másikat is mozgatja, a telefon együtt tartja őket, és egyetlen alkalmazás sem tudja szétválasztani őket. A média azonban független marad.\n\nBluetooth: a csúszkák az aktív kimenetet vezérlik, a szemüveget is beleértve, és a Teszt gomb ezen a kimeneten játszik le. Egyes Bluetooth-eszközök szinkronizálják saját hangerejüket a médiafolyammal (abszolút hangerő): a zene és a szemüveg ekkor együtt mozoghat, de az értesítések külön állíthatók maradnak.</string>
+
+    <string name="auto_title">Automatikus halkítás üzenetekhez</string>
+    <string name="auto_desc">Amikor üzenet érkezik, a hangerő magától lecsökken, miközben a szemüveg felolvassa, majd visszatér oda, ahol volt. A zene vagy a YouTube is lehalkul ez alatt a néhány másodperc alatt. Az üzenet tartalmát soha nem olvassa el, nem tárolja és nem jeleníti meg: SMS esetén csak az érkezési eseményt használja; más alkalmazásoknál csak a szöveg hosszát az időtartam becsléséhez.\n\nSMS: a Beállításokban adott SMS-engedéllyel a halkítás azonnal elindul, amint az SMS megérkezik, az értesítés előtt, tehát mielőtt a szemüveg olvasni kezdene. Enélkül a halkítás a felolvasás után érkezhet.\nWhatsApp és Messenger: nincs az értesítésnél korábbi jel, és a Meta AI ugyanakkor kapja meg, mint a Volumes. A felolvasás első része ezért hangos maradhat; egyetlen alkalmazás sem garantálhatja, hogy elsőként ér oda.</string>
+    <string name="auto_enable">Automatikus halkítás engedélyezése</string>
+    <string name="target_label">Hangerő felolvasás közben</string>
+    <string name="only_bluetooth">Csak Bluetooth-szemüveggel</string>
+
+    <string name="access_button">Értesítési hozzáférés megadása</string>
+    <string name="access_fallback">Nyissa meg a Beállítások &gt; Alkalmazások &gt; Speciális hozzáférés &gt; Értesítési hozzáférés menüt, majd engedélyezze a Volumes alkalmazást.</string>
+    <string name="access_granted">Értesítési hozzáférés: megadva. A halkítás észlelni tudja a bejövő üzeneteket.</string>
+    <string name="access_not_granted">Értesítési hozzáférés: még nincs megadva. Enélkül az alkalmazás nem látja az érkező üzeneteket (a szimuláció továbbra is működik).</string>
+
+    <string name="sms_button">SMS-észlelés engedélyezése</string>
+    <string name="sms_already">Az SMS-észlelés már engedélyezve van.</string>
+    <string name="sms_granted">SMS-észlelés: engedélyezve. A halkítás azonnal elindul, amint az SMS megérkezik, mielőtt a szemüveg felolvasná. Az SMS tartalmát soha nem olvassa el.</string>
+    <string name="sms_not_granted">SMS-észlelés: még nincs engedélyezve. Enélkül az SMS halkítása csak az értesítéskor indul, és a felolvasás után érkezhet. Ez az engedély csak a hangerő időben történő csökkentésére szolgál: az SMS tartalmát soha nem olvassa el, nem tárolja és nem jeleníti meg.</string>
+
+    <string name="simulate_button">Üzenet szimulálása (6 mp halkítás)</string>
+    <string name="simulation_label">Szimuláció</string>
+    <string name="simulate_no_bluetooth">Nincs csatlakoztatott Bluetooth-eszköz: csatlakoztassa a szemüvegét, vagy törölje a „Csak Bluetooth-szemüveggel” jelölést.</string>
+    <string name="simulate_failed">A halkítást nem sikerült alkalmazni.</string>
+
+    <string name="journal_title">Diagnosztikai napló (pontos idők és eltérések — soha tartalom)</string>
+    <string name="journal_empty">Még nincs halkítás.</string>
+    <string name="hyperos_note">Redmin elengedhetetlen, hogy ne késsen: akkumulátor „Nincs korlátozás” és automatikus indítás a Volumes számára, különben a HyperOS késlelteti a figyelőt, és a halkítás a felolvasás után érkezik. Ha az értesítési hozzáférést korlátozott beállításokról szóló üzenettel utasítja el: Beállítások &gt; Alkalmazások &gt; Volumes &gt; ⋮ &gt; „Korlátozott beállítások engedélyezése”, majd térjen vissza, és adja meg a hozzáférést.</string>
+
+    <string name="volume_refused">A telefon egyelőre elutasítja ezt a beállítást (Ne zavarjanak mód?).</string>
+    <string name="no_default_sound">Ehhez a teszthez nem található alapértelmezett hang.</string>
+    <string name="test_sound_failed">A teszthangot nem sikerült lejátszani.</string>
+
+    <string name="source_sms_broadcast">SMS-sugárzás</string>
+    <string name="source_notification">értesítés</string>
+    <string name="source_simulation">szimuláció</string>
+    <string name="simulation_suffix"> (szimuláció)</string>
+    <string name="extension_suffix">, meghosszabbítva</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) esemény %3$s-kor: halkítás kihagyva, nincs csatlakoztatott Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: a hangerő kézzel módosítva, az új szint referenciaként megőrizve</string>
+    <string name="journal_refused_duck">%1$s: a telefon elutasította a halkítást</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s esemény %4$s-kor, a Volumes %5$s-kor kapta meg, halkítás alkalmazva %6$s-kor (esemény→halkítás eltérés %7$d ms)%8$s: %9$d%% %10$d mp-ig, visszaállítás ütemezve %11$s-ra</string>
+    <string name="duck_toast">Hangerő %1$d%%-ra csökkentve %2$d mp-ig</string>
+    <string name="journal_manual_restore_abandoned">A hangerő kézzel módosítva halkítás közben: visszaállítás elhagyva, az Ön szintje marad</string>
+    <string name="journal_restored">Hangerő visszaállítva %1$s-kor (%2$s-ra ütemezve)</string>
+    <string name="journal_refused_restore">A telefon elutasította a visszaállítást</string>
+</resources>

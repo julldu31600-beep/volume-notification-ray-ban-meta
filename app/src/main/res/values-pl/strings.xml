@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Każdy suwak steruje innym dźwiękiem telefonu. Ścisz powiadomienia, nie ruszając muzyki ani YouTube.</string>
+
+    <string name="language_title">Język</string>
+    <string name="language_detected">Automatycznie — język telefonu: %1$s</string>
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_open">Otwórz ustawienia</string>
+    <string name="back_button">Wstecz</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatyczne ściszenie potrzebuje uprawnienia, aby działać. Stuknij, aby otworzyć Ustawienia.</string>
+
+    <string name="stream_notifications">Powiadomienia</string>
+    <string name="stream_notifications_desc">Wiadomości, e-maile, alerty aplikacji</string>
+    <string name="stream_media">Multimedia</string>
+    <string name="stream_media_desc">Muzyka, YouTube, filmy, gry</string>
+    <string name="stream_ringtone">Dzwonek</string>
+    <string name="stream_ringtone_desc">Połączenia przychodzące</string>
+    <string name="stream_alarm">Budzik</string>
+    <string name="stream_alarm_desc">Alarmy i minutniki</string>
+    <string name="stream_calls">Połączenia</string>
+    <string name="stream_calls_desc">Głos podczas rozmowy telefonicznej</string>
+
+    <string name="test_button">Testuj</string>
+    <string name="refresh_button">Odśwież</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefon w trybie cichym: powiadomienia i dzwonek nie wydadzą żadnego dźwięku, niezależnie od ustawienia suwaka.</string>
+    <string name="mode_vibrate">Telefon w trybie wibracji: powiadomienia i dzwonek wibrują bez dzwonienia.</string>
+    <string name="mode_normal">Telefon w trybie dźwięku.</string>
+
+    <string name="output_bluetooth">Wyjście audio: Bluetooth. Suwaki sterują dźwiękiem w tym urządzeniu.</string>
+    <string name="output_bluetooth_named">Wyjście audio: Bluetooth — %1$s. Suwaki sterują dźwiękiem w tym urządzeniu.</string>
+    <string name="output_wired">Wyjście audio: podłączony przewodowy zestaw słuchawkowy.</string>
+    <string name="output_speaker">Wyjście audio: głośnik telefonu.</string>
+
+    <string name="note">Warto wiedzieć: w niektórych telefonach producent łączy powiadomienia z dzwonkiem. Jeśli po odświeżeniu przesunięcie jednego przesuwa drugi, telefon trzyma je razem i żadna aplikacja nie może ich rozdzielić. Multimedia pozostają natomiast niezależne.\n\nBluetooth: suwaki sterują aktywnym wyjściem, w tym okularami, a przycisk Testuj odtwarza dźwięk przez to wyjście. Niektóre urządzenia Bluetooth synchronizują własną głośność z kanałem multimediów (głośność bezwzględna): muzyka i okulary mogą wtedy poruszać się razem, ale powiadomienia nadal można regulować osobno.</string>
+
+    <string name="auto_title">Automatyczne ściszenie dla wiadomości</string>
+    <string name="auto_desc">Gdy przychodzi wiadomość, głośność sama spada, gdy okulary ją odczytują, a potem wraca do poprzedniego poziomu. Muzyka lub YouTube również cichnie na te kilka sekund. Treść wiadomości nigdy nie jest odczytywana, zapisywana ani wyświetlana: w przypadku SMS-a używane jest tylko zdarzenie nadejścia; w innych aplikacjach tylko długość tekstu, aby oszacować czas trwania.\n\nSMS: przy uprawnieniu SMS w Ustawieniach ściszenie zaczyna się, gdy tylko SMS nadejdzie, przed powiadomieniem, a więc przed rozpoczęciem odczytu przez okulary. Bez niego ściszenie może nastąpić po odczycie.\nWhatsApp i Messenger: nie ma sygnału wcześniejszego niż powiadomienie, a Meta AI otrzymuje je w tym samym czasie co Volumes. Pierwsza część odczytu może więc pozostać głośna; żadna aplikacja nie może zagwarantować, że zdąży wcześniej.</string>
+    <string name="auto_enable">Włącz automatyczne ściszenie</string>
+    <string name="target_label">Głośność podczas odczytu</string>
+    <string name="only_bluetooth">Tylko z okularami Bluetooth</string>
+
+    <string name="access_button">Przyznaj dostęp do powiadomień</string>
+    <string name="access_fallback">Otwórz Ustawienia &gt; Aplikacje &gt; Dostęp specjalny &gt; Dostęp do powiadomień, a następnie włącz Volumes.</string>
+    <string name="access_granted">Dostęp do powiadomień: przyznany. Ściszenie może wykrywać przychodzące wiadomości.</string>
+    <string name="access_not_granted">Dostęp do powiadomień: jeszcze nieprzyznany. Bez niego aplikacja nie widzi nadchodzących wiadomości (symulacja nadal działa).</string>
+
+    <string name="sms_button">Zezwól na wykrywanie SMS-ów</string>
+    <string name="sms_already">Wykrywanie SMS-ów jest już dozwolone.</string>
+    <string name="sms_granted">Wykrywanie SMS-ów: dozwolone. Ściszenie zaczyna się, gdy tylko SMS nadejdzie, przed odczytem przez okulary. Treść SMS-ów nigdy nie jest odczytywana.</string>
+    <string name="sms_not_granted">Wykrywanie SMS-ów: jeszcze niedozwolone. Bez niego ściszenie dla SMS-a zaczyna się dopiero przy powiadomieniu i może nastąpić po odczycie. To uprawnienie służy wyłącznie do ściszenia głośności na czas: treść SMS-ów nigdy nie jest odczytywana, zapisywana ani wyświetlana.</string>
+
+    <string name="simulate_button">Symuluj wiadomość (ściszenie na 6 s)</string>
+    <string name="simulation_label">Symulacja</string>
+    <string name="simulate_no_bluetooth">Brak połączonego urządzenia Bluetooth: połącz okulary albo odznacz „Tylko z okularami Bluetooth”.</string>
+    <string name="simulate_failed">Nie udało się zastosować ściszenia.</string>
+
+    <string name="journal_title">Dziennik diagnostyczny (dokładne czasy i odstępy — nigdy treść)</string>
+    <string name="journal_empty">Brak ściszeń.</string>
+    <string name="hyperos_note">Na Redmi niezbędne, aby się nie spóźnić: bateria „Bez ograniczeń” i autostart dla Volumes, w przeciwnym razie HyperOS opóźnia odbiornik i ściszenie następuje po odczycie. Jeśli dostęp do powiadomień zostanie odrzucony z komunikatem o ograniczonych ustawieniach: Ustawienia &gt; Aplikacje &gt; Volumes &gt; ⋮ &gt; „Zezwól na ograniczone ustawienia”, potem wróć i przyznaj dostęp.</string>
+
+    <string name="volume_refused">Telefon odrzuca to ustawienie na razie (tryb Nie przeszkadzać?).</string>
+    <string name="no_default_sound">Nie znaleziono domyślnego dźwięku do tego testu.</string>
+    <string name="test_sound_failed">Nie udało się odtworzyć dźwięku testowego.</string>
+
+    <string name="source_sms_broadcast">transmisja SMS</string>
+    <string name="source_notification">powiadomienie</string>
+    <string name="source_simulation">symulacja</string>
+    <string name="simulation_suffix"> (symulacja)</string>
+    <string name="extension_suffix">, przedłużone</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) zdarzenie o %3$s: ściszenie pominięte, brak połączonego Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: głośność zmieniona ręcznie, nowy poziom zachowany jako odniesienie</string>
+    <string name="journal_refused_duck">%1$s: telefon odrzucił ściszenie</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s zdarzenie o %4$s, odebrane przez Volumes o %5$s, ściszenie zastosowane o %6$s (odstęp zdarzenie→ściszenie %7$d ms)%8$s: %9$d%% przez %10$d s, przywrócenie zaplanowane na %11$s</string>
+    <string name="duck_toast">Głośność ściszona do %1$d%% na %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Głośność zmieniona ręcznie podczas ściszenia: przywracanie przerwane, twój poziom zostaje zachowany</string>
+    <string name="journal_restored">Głośność przywrócona o %1$s (zaplanowano na %2$s)</string>
+    <string name="journal_refused_restore">Telefon odrzucił przywrócenie</string>
+</resources>

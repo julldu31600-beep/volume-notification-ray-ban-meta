@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Elke schuifregelaar bedient een ander geluid van de telefoon. Verlaag meldingen zonder de muziek of YouTube aan te raken.</string>
+
+    <string name="language_title">Taal</string>
+    <string name="language_detected">Automatisch — telefoontaal: %1$s</string>
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_open">Instellingen openen</string>
+    <string name="back_button">Terug</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">De automatische verlaging heeft een toestemming nodig om te werken. Tik om Instellingen te openen.</string>
+
+    <string name="stream_notifications">Meldingen</string>
+    <string name="stream_notifications_desc">Berichten, e-mails, waarschuwingen van apps</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Muziek, YouTube, video\'s, games</string>
+    <string name="stream_ringtone">Beltoon</string>
+    <string name="stream_ringtone_desc">Inkomende oproepen</string>
+    <string name="stream_alarm">Wekker</string>
+    <string name="stream_alarm_desc">Wekkers en timers</string>
+    <string name="stream_calls">Gesprekken</string>
+    <string name="stream_calls_desc">Stem tijdens een telefoongesprek</string>
+
+    <string name="test_button">Testen</string>
+    <string name="refresh_button">Vernieuwen</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefoon in stille modus: meldingen en beltoon maken geen geluid, wat de schuifregelaar ook aangeeft.</string>
+    <string name="mode_vibrate">Telefoon in trilmodus: meldingen en beltoon trillen zonder te rinkelen.</string>
+    <string name="mode_normal">Telefoon in geluidsmodus.</string>
+
+    <string name="output_bluetooth">Audio-uitvoer: Bluetooth. De schuifregelaars bedienen het geluid in dat apparaat.</string>
+    <string name="output_bluetooth_named">Audio-uitvoer: Bluetooth — %1$s. De schuifregelaars bedienen het geluid in dat apparaat.</string>
+    <string name="output_wired">Audio-uitvoer: bedrade headset aangesloten.</string>
+    <string name="output_speaker">Audio-uitvoer: luidspreker van de telefoon.</string>
+
+    <string name="note">Goed om te weten: op sommige telefoons koppelt de fabrikant meldingen en beltoon aan elkaar. Als de andere na vernieuwen meebeweegt wanneer je er een verplaatst, houdt de telefoon ze samen en kan geen enkele app ze scheiden. Media blijft daarentegen onafhankelijk.\n\nBluetooth: de schuifregelaars bedienen de actieve uitvoer, inclusief de bril, en de knop Testen speelt het geluid via die uitvoer af. Sommige Bluetooth-apparaten synchroniseren hun eigen volume met het mediakanaal (absoluut volume): muziek en bril kunnen dan samen bewegen, maar meldingen blijven apart instelbaar.</string>
+
+    <string name="auto_title">Automatische verlaging voor berichten</string>
+    <string name="auto_desc">Wanneer een bericht aankomt, daalt het volume vanzelf terwijl de bril het voorleest en keert het daarna terug naar de vorige waarde. Ook muziek of YouTube wordt tijdens die paar seconden zachter. De inhoud van berichten wordt nooit gelezen, opgeslagen of weergegeven: bij een SMS wordt alleen de aankomstgebeurtenis gebruikt; bij andere apps alleen de tekstlengte om de duur te schatten.\n\nSMS: met de SMS-toestemming in Instellingen begint de verlaging zodra de SMS aankomt, vóór de melding en dus vóór de bril begint voor te lezen. Zonder die toestemming kan de verlaging pas na het voorlezen komen.\nWhatsApp en Messenger: er is geen signaal vóór de melding, en Meta AI ontvangt die tegelijk met Volumes. Het eerste deel van het voorlezen kan daardoor luid blijven; geen enkele app kan garanderen eerder te zijn.</string>
+    <string name="auto_enable">Automatische verlaging inschakelen</string>
+    <string name="target_label">Volume tijdens het voorlezen</string>
+    <string name="only_bluetooth">Alleen met Bluetooth-bril</string>
+
+    <string name="access_button">Toegang tot meldingen verlenen</string>
+    <string name="access_fallback">Open Instellingen &gt; Apps &gt; Speciale toegang &gt; Toegang tot meldingen en schakel Volumes in.</string>
+    <string name="access_granted">Toegang tot meldingen: verleend. De verlaging kan binnenkomende berichten detecteren.</string>
+    <string name="access_not_granted">Toegang tot meldingen: nog niet verleend. Zonder die toegang kan de app aankomende berichten niet zien (de simulatie werkt nog wel).</string>
+
+    <string name="sms_button">SMS-detectie toestaan</string>
+    <string name="sms_already">SMS-detectie is al toegestaan.</string>
+    <string name="sms_granted">SMS-detectie: toegestaan. De verlaging begint zodra de SMS aankomt, vóór de bril die voorleest. De inhoud van SMS-berichten wordt nooit gelezen.</string>
+    <string name="sms_not_granted">SMS-detectie: nog niet toegestaan. Zonder die toestemming begint de SMS-verlaging pas bij de melding en kan ze na het voorlezen komen. Deze toestemming dient alleen om het volume op tijd te verlagen: de inhoud van SMS-berichten wordt nooit gelezen, opgeslagen of weergegeven.</string>
+
+    <string name="simulate_button">Bericht simuleren (verlaging van 6 s)</string>
+    <string name="simulation_label">Simulatie</string>
+    <string name="simulate_no_bluetooth">Geen Bluetooth-apparaat verbonden: verbind je bril of vink “Alleen met Bluetooth-bril” uit.</string>
+    <string name="simulate_failed">De verlaging kon niet worden toegepast.</string>
+
+    <string name="journal_title">Diagnostisch logboek (exacte tijden en tussenpozen — nooit inhoud)</string>
+    <string name="journal_empty">Nog geen verlaging.</string>
+    <string name="hyperos_note">Op een Redmi essentieel om niet te laat te komen: batterij “Geen beperkingen” en automatisch starten voor Volumes, anders vertraagt HyperOS de ontvanger en komt de verlaging na het voorlezen. Als toegang tot meldingen wordt geweigerd met een bericht over beperkte instellingen: Instellingen &gt; Apps &gt; Volumes &gt; ⋮ &gt; “Beperkte instellingen toestaan”, ga dan terug en verleen de toegang.</string>
+
+    <string name="volume_refused">De telefoon weigert deze instelling voorlopig (modus Niet storen?).</string>
+    <string name="no_default_sound">Geen standaardgeluid gevonden voor deze test.</string>
+    <string name="test_sound_failed">Het testgeluid kon niet worden afgespeeld.</string>
+
+    <string name="source_sms_broadcast">SMS-broadcast</string>
+    <string name="source_notification">melding</string>
+    <string name="source_simulation">simulatie</string>
+    <string name="simulation_suffix"> (simulatie)</string>
+    <string name="extension_suffix">, verlengd</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) gebeurtenis om %3$s: verlaging overgeslagen, geen Bluetooth verbonden</string>
+    <string name="journal_manual_new_reference">%1$s: volume handmatig gewijzigd, nieuw niveau als referentie bewaard</string>
+    <string name="journal_refused_duck">%1$s: de telefoon heeft de verlaging geweigerd</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s gebeurtenis om %4$s, ontvangen door Volumes om %5$s, verlaging toegepast om %6$s (tussenpoos gebeurtenis→verlaging %7$d ms)%8$s: %9$d%% gedurende %10$d s, herstel gepland om %11$s</string>
+    <string name="duck_toast">Volume verlaagd tot %1$d%% gedurende %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volume handmatig gewijzigd tijdens de verlaging: herstel afgebroken, jouw niveau blijft behouden</string>
+    <string name="journal_restored">Volume hersteld om %1$s (gepland voor %2$s)</string>
+    <string name="journal_refused_restore">De telefoon heeft het herstel geweigerd</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Cada control deslizante controla un son diferente do teléfono. Baixa as notificacións sen tocar a música nin YouTube.</string>
+
+    <string name="language_title">Idioma</string>
+    <string name="language_detected">Automático — idioma do teléfono: %1$s</string>
+    <string name="settings_title">Axustes</string>
+    <string name="settings_open">Abrir os axustes</string>
+    <string name="back_button">Atrás</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">A atenuación automática necesita un permiso para funcionar. Toca para abrir os axustes.</string>
+
+    <string name="stream_notifications">Notificacións</string>
+    <string name="stream_notifications_desc">Mensaxes, correos, avisos de aplicacións</string>
+    <string name="stream_media">Multimedia</string>
+    <string name="stream_media_desc">Música, YouTube, vídeos, xogos</string>
+    <string name="stream_ringtone">Ton de chamada</string>
+    <string name="stream_ringtone_desc">Chamadas entrantes</string>
+    <string name="stream_alarm">Alarma</string>
+    <string name="stream_alarm_desc">Alarmas e temporizadores</string>
+    <string name="stream_calls">Chamadas</string>
+    <string name="stream_calls_desc">Voz durante unha chamada</string>
+
+    <string name="test_button">Probar</string>
+    <string name="refresh_button">Actualizar</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Teléfono en modo silencioso: as notificacións e o ton de chamada non farán ningún son, diga o que diga o control.</string>
+    <string name="mode_vibrate">Teléfono en modo vibración: as notificacións e o ton de chamada vibran sen soar.</string>
+    <string name="mode_normal">Teléfono en modo son.</string>
+
+    <string name="output_bluetooth">Saída de audio: Bluetooth. Os controis regulan o son nese dispositivo.</string>
+    <string name="output_bluetooth_named">Saída de audio: Bluetooth — %1$s. Os controis regulan o son nese dispositivo.</string>
+    <string name="output_wired">Saída de audio: auriculares con cable conectados.</string>
+    <string name="output_speaker">Saída de audio: altofalante do teléfono.</string>
+
+    <string name="note">Convén saber: nalgúns teléfonos, o fabricante vincula as notificacións e o ton de chamada. Se mover un move o outro despois de actualizar, o teléfono mantenos xuntos e ningunha aplicación pode separalos. O multimedia, en cambio, segue sendo independente.\n\nBluetooth: os controis regulan a saída activa, lentes incluídas, e o botón Probar reproduce por esa saída. Algúns dispositivos Bluetooth sincronizan o seu volume co fluxo multimedia (volume absoluto): a música e as lentes poden entón moverse xuntas, pero as notificacións seguen podendo axustarse por separado.</string>
+
+    <string name="auto_title">Atenuación automática para mensaxes</string>
+    <string name="auto_desc">Cando chega unha mensaxe, o volume baixa só mentres as lentes a len e despois volve a onde estaba. A música ou YouTube tamén se atenúa durante eses poucos segundos. O contido da mensaxe nunca se le, se garda nin se mostra: para un SMS, só se usa o evento de chegada; para outras aplicacións, só se usa a lonxitude do texto para estimar a duración.\n\nSMS: co permiso de SMS nos axustes, a atenuación comeza en canto chega o SMS, antes da notificación e, polo tanto, antes de que as lentes comecen a ler. Sen el, a atenuación pode chegar despois da lectura.\nWhatsApp e Messenger: non hai ningún sinal anterior á notificación, e Meta AI recíbea ao mesmo tempo que Volumes. A primeira parte da lectura pode, polo tanto, seguir soando forte; ningunha aplicación pode garantir chegar primeiro.</string>
+    <string name="auto_enable">Activar a atenuación automática</string>
+    <string name="target_label">Volume durante a lectura</string>
+    <string name="only_bluetooth">Só con lentes Bluetooth</string>
+
+    <string name="access_button">Conceder acceso ás notificacións</string>
+    <string name="access_fallback">Abre Axustes &gt; Aplicacións &gt; Acceso especial &gt; Acceso ás notificacións e activa Volumes.</string>
+    <string name="access_granted">Acceso ás notificacións: concedido. A atenuación pode detectar as mensaxes entrantes.</string>
+    <string name="access_not_granted">Acceso ás notificacións: aínda non concedido. Sen el, a aplicación non pode ver a chegada de mensaxes (a simulación segue funcionando).</string>
+
+    <string name="sms_button">Permitir a detección de SMS</string>
+    <string name="sms_already">A detección de SMS xa está permitida.</string>
+    <string name="sms_granted">Detección de SMS: permitida. A atenuación comeza en canto chega o SMS, antes de que as lentes o lean. O contido do SMS nunca se le.</string>
+    <string name="sms_not_granted">Detección de SMS: aínda non permitida. Sen ela, a atenuación do SMS só comeza coa notificación e pode chegar despois da lectura. Este permiso só se usa para baixar o volume a tempo: o contido do SMS nunca se le, se garda nin se mostra.</string>
+
+    <string name="simulate_button">Simular unha mensaxe (atenuación de 6 s)</string>
+    <string name="simulation_label">Simulación</string>
+    <string name="simulate_no_bluetooth">Ningún dispositivo Bluetooth conectado: conecta as lentes ou desmarca “Só con lentes Bluetooth”.</string>
+    <string name="simulate_failed">Non se puido aplicar a atenuación.</string>
+
+    <string name="journal_title">Rexistro de diagnóstico (horas e intervalos precisos — nunca o contido)</string>
+    <string name="journal_empty">Aínda ningunha atenuación.</string>
+    <string name="hyperos_note">Nun Redmi, esencial para non chegar tarde: batería “Sen restricións” e inicio automático para Volumes; se non, HyperOS atrasa o escoitador e a atenuación chega despois da lectura. Se o acceso ás notificacións se rexeita cunha mensaxe sobre os axustes restrinxidos: Axustes &gt; Aplicacións &gt; Volumes &gt; ⋮ &gt; “Permitir axustes restrinxidos”, despois volve e concede o acceso.</string>
+
+    <string name="volume_refused">O teléfono rexeita este axuste polo momento (modo Non molestar?).</string>
+    <string name="no_default_sound">Non se atopou ningún son predeterminado para esta proba.</string>
+    <string name="test_sound_failed">Non se puido reproducir o son de proba.</string>
+
+    <string name="source_sms_broadcast">difusión SMS</string>
+    <string name="source_notification">notificación</string>
+    <string name="source_simulation">simulación</string>
+    <string name="simulation_suffix"> (simulación)</string>
+    <string name="extension_suffix">, ampliada</string>
+    <string name="journal_no_bluetooth">Evento %1$s (%2$s) ás %3$s: atenuación omitida, ningún Bluetooth conectado</string>
+    <string name="journal_manual_new_reference">%1$s: volume cambiado manualmente, novo nivel conservado como referencia</string>
+    <string name="journal_refused_duck">%1$s: o teléfono rexeitou a atenuación</string>
+    <string name="journal_duck">Evento %1$s (%2$s)%3$s ás %4$s, recibido por Volumes ás %5$s, atenuación aplicada ás %6$s (intervalo evento→atenuación %7$d ms)%8$s: %9$d%% durante %10$d s, restauración programada ás %11$s</string>
+    <string name="duck_toast">Volume baixado ao %1$d%% durante %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Volume cambiado manualmente durante a atenuación: restauración abandonada, consérvase o teu nivel</string>
+    <string name="journal_restored">Volume restaurado ás %1$s (programado para as %2$s)</string>
+    <string name="journal_refused_restore">O teléfono rexeitou a restauración</string>
+</resources>

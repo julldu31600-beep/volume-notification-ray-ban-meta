@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Čeština. Od verze 1.4 je jazyk vždy automatický:
+     aplikace sleduje telefon, záložní je angličtina. -->
+<resources>
+    <string name="app_name">Volumes</string>
+
+    <string name="intro">Každý posuvník ovládá jiný zvuk telefonu. Snižte oznámení, aniž byste se dotkli hudby nebo YouTube.</string>
+
+    <string name="language_title">Jazyk</string>
+    <string name="language_detected">Automaticky — jazyk telefonu: %1$s</string>
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_open">Otevřít nastavení</string>
+    <string name="back_button">Zpět</string>
+    <string name="version_label">Volumes %1$s</string>
+    <string name="permission_warning">Automatické ztlumení potřebuje ke svému fungování oprávnění. Klepnutím otevřete Nastavení.</string>
+
+    <string name="stream_notifications">Oznámení</string>
+    <string name="stream_notifications_desc">Zprávy, e-maily, upozornění aplikací</string>
+    <string name="stream_media">Média</string>
+    <string name="stream_media_desc">Hudba, YouTube, videa, hry</string>
+    <string name="stream_ringtone">Vyzvánění</string>
+    <string name="stream_ringtone_desc">Příchozí hovory</string>
+    <string name="stream_alarm">Budík</string>
+    <string name="stream_alarm_desc">Budíky a časovače</string>
+    <string name="stream_calls">Hovory</string>
+    <string name="stream_calls_desc">Hlas během telefonního hovoru</string>
+
+    <string name="test_button">Test</string>
+    <string name="refresh_button">Obnovit</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="stream_value">%1$d%%  (%2$d/%3$d)</string>
+
+    <string name="mode_silent">Telefon je v tichém režimu: oznámení a vyzvánění nevydají žádný zvuk, ať posuvník ukazuje cokoli.</string>
+    <string name="mode_vibrate">Telefon je v režimu vibrací: oznámení a vyzvánění vibrují bez zvonění.</string>
+    <string name="mode_normal">Telefon je v režimu zvuku.</string>
+
+    <string name="output_bluetooth">Zvukový výstup: Bluetooth. Posuvníky ovládají zvuk v tomto zařízení.</string>
+    <string name="output_bluetooth_named">Zvukový výstup: Bluetooth — %1$s. Posuvníky ovládají zvuk v tomto zařízení.</string>
+    <string name="output_wired">Zvukový výstup: připojena kabelová sluchátka.</string>
+    <string name="output_speaker">Zvukový výstup: reproduktor telefonu.</string>
+
+    <string name="note">Dobré vědět: u některých telefonů výrobce propojuje oznámení a vyzvánění. Pokud posunutí jednoho posune po obnovení i druhé, telefon je drží pohromadě a žádná aplikace je nemůže oddělit. Média však zůstávají nezávislá.\n\nBluetooth: posuvníky ovládají aktivní výstup, včetně brýlí, a tlačítko Test přehrává přes tento výstup. Některá zařízení Bluetooth synchronizují vlastní hlasitost s mediálním tokem (absolutní hlasitost): hudba a brýle se pak mohou pohybovat společně, ale oznámení zůstávají nastavitelná samostatně.</string>
+
+    <string name="auto_title">Automatické ztlumení pro zprávy</string>
+    <string name="auto_desc">Když přijde zpráva, hlasitost sama klesne, zatímco ji brýle čtou, a pak se vrátí tam, kde byla. Během těchto několika sekund se ztlumí i hudba nebo YouTube. Obsah zprávy se nikdy nečte, neukládá ani nezobrazuje: u SMS se používá pouze událost příchodu; u ostatních aplikací pouze délka textu k odhadu trvání.\n\nSMS: s oprávněním pro SMS v Nastavení začne ztlumení, jakmile SMS dorazí, před oznámením, a tedy předtím, než brýle začnou číst. Bez něj může ztlumení dorazit až po přečtení.\nWhatsApp a Messenger: neexistuje signál dřívější než oznámení a Meta AI ho dostává ve stejnou dobu jako Volumes. První část čtení proto může zůstat hlasitá; žádná aplikace nemůže zaručit, že tam bude první.</string>
+    <string name="auto_enable">Povolit automatické ztlumení</string>
+    <string name="target_label">Hlasitost během čtení</string>
+    <string name="only_bluetooth">Pouze s brýlemi Bluetooth</string>
+
+    <string name="access_button">Udělit přístup k oznámením</string>
+    <string name="access_fallback">Otevřete Nastavení &gt; Aplikace &gt; Speciální přístup &gt; Přístup k oznámením a poté povolte Volumes.</string>
+    <string name="access_granted">Přístup k oznámením: udělen. Ztlumení dokáže rozpoznat příchozí zprávy.</string>
+    <string name="access_not_granted">Přístup k oznámením: zatím neudělen. Bez něj aplikace nevidí příchozí zprávy (simulace stále funguje).</string>
+
+    <string name="sms_button">Povolit rozpoznávání SMS</string>
+    <string name="sms_already">Rozpoznávání SMS je již povoleno.</string>
+    <string name="sms_granted">Rozpoznávání SMS: povoleno. Ztlumení začne, jakmile SMS dorazí, předtím, než ji brýle přečtou. Obsah SMS se nikdy nečte.</string>
+    <string name="sms_not_granted">Rozpoznávání SMS: zatím nepovoleno. Bez něj začne ztlumení u SMS až při oznámení a může dorazit až po přečtení. Toto oprávnění se používá pouze ke včasnému snížení hlasitosti: obsah SMS se nikdy nečte, neukládá ani nezobrazuje.</string>
+
+    <string name="simulate_button">Simulovat zprávu (ztlumení 6 s)</string>
+    <string name="simulation_label">Simulace</string>
+    <string name="simulate_no_bluetooth">Není připojeno žádné zařízení Bluetooth: připojte brýle, nebo zrušte zaškrtnutí „Pouze s brýlemi Bluetooth“.</string>
+    <string name="simulate_failed">Ztlumení se nepodařilo použít.</string>
+
+    <string name="journal_title">Diagnostický deník (přesné časy a prodlevy — nikdy obsah)</string>
+    <string name="journal_empty">Zatím žádné ztlumení.</string>
+    <string name="hyperos_note">Na Redmi je nezbytné, abyste nepřicházeli pozdě: baterie „Bez omezení“ a automatické spouštění pro Volumes, jinak HyperOS zpozdí posluchače a ztlumení dorazí až po přečtení. Pokud je přístup k oznámením odmítnut se zprávou o omezeném nastavení: Nastavení &gt; Aplikace &gt; Volumes &gt; ⋮ &gt; „Povolit omezené nastavení“, pak se vraťte a udělte přístup.</string>
+
+    <string name="volume_refused">Telefon toto nastavení prozatím odmítá (režim Nerušit?).</string>
+    <string name="no_default_sound">Pro tento test nebyl nalezen žádný výchozí zvuk.</string>
+    <string name="test_sound_failed">Testovací zvuk se nepodařilo přehrát.</string>
+
+    <string name="source_sms_broadcast">vysílání SMS</string>
+    <string name="source_notification">oznámení</string>
+    <string name="source_simulation">simulace</string>
+    <string name="simulation_suffix"> (simulace)</string>
+    <string name="extension_suffix">, prodlouženo</string>
+    <string name="journal_no_bluetooth">%1$s (%2$s) událost v %3$s: ztlumení přeskočeno, není připojeno Bluetooth</string>
+    <string name="journal_manual_new_reference">%1$s: hlasitost změněna ručně, nová úroveň ponechána jako reference</string>
+    <string name="journal_refused_duck">%1$s: telefon ztlumení odmítl</string>
+    <string name="journal_duck">%1$s (%2$s)%3$s událost v %4$s, přijato aplikací Volumes v %5$s, ztlumení použito v %6$s (prodleva událost→ztlumení %7$d ms)%8$s: %9$d%% na %10$d s, obnovení naplánováno na %11$s</string>
+    <string name="duck_toast">Hlasitost snížena na %1$d%% na %2$d s</string>
+    <string name="journal_manual_restore_abandoned">Hlasitost změněna ručně během ztlumení: obnovení opuštěno, vaše úroveň zůstává</string>
+    <string name="journal_restored">Hlasitost obnovena v %1$s (naplánováno na %2$s)</string>
+    <string name="journal_refused_restore">Telefon odmítl obnovení</string>
+</resources>
